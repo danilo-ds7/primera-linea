@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "Yada · Lector",
+    "slug": "yada-lector",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "yada",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#0b1024",
+    "description": "Conociendo al Dios de la Biblia, palabra por palabra.",
+    "ios": {
+      "bundleIdentifier": "cl.yada.lector",
+      "supportsTablet": true,
+      "usesAppleSignIn": true,
+      "infoPlist": { "ITSAppUsesNonExemptEncryption": false }
+    },
+    "android": {
+      "package": "cl.yada.lector",
+      "adaptiveIcon": {
+        "backgroundColor": "#0b1024",
+        "foregroundImage": "./assets/icon_adaptive_fg.png",
+        "backgroundImage": "./assets/icon_adaptive_bg.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/icon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0b1024",
+          "image": "./assets/splash_icon.png",
+          "imageWidth": 180
+        }
+      ],
+      "expo-font",
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "reactCompiler": true
+    }
+  }
+}

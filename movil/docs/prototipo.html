@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Prototipo · Yada Lector</title>
+<style>
+:root{--fondo:#0b1024;--tinta:#f1eee6;--tinta2:#c2c5d6;--acento:#e9c37a;--linea:rgba(255,255,255,.14)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at 70% 0%,#2a2f5e,#0b1024 60%);color:var(--tinta);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+header{padding:28px 24px 8px;max-width:1100px;margin:auto}
+h1{font:400 40px/1 Georgia,serif;margin:0}
+header p{color:var(--tinta2);margin:6px 0 0}
+main{display:grid;grid-template-columns:260px 1fr;gap:32px;max-width:1100px;margin:auto;padding:16px 24px 48px}
+nav{display:flex;flex-direction:column;gap:6px}
+nav h2{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta2);margin:14px 0 4px}
+nav a{color:var(--tinta);text-decoration:none;padding:9px 12px;border-radius:12px;border:1px solid transparent}
+nav a:hover{border-color:var(--linea)}
+nav a[aria-current="true"]{background:rgba(233,195,122,.16);border-color:var(--acento);color:var(--acento);font-weight:600}
+.escenario{display:flex;gap:28px;align-items:flex-start;flex-wrap:wrap}
+.telefono{width:390px;max-width:100%;border-radius:44px;padding:10px;background:#05070f;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.telefono img{display:block;width:100%;border-radius:34px}
+.info{flex:1;min-width:240px;display:grid;gap:12px}
+.info h3{font:400 30px/1.1 Georgia,serif;margin:0}
+.info p{margin:0;color:var(--tinta2)}
+.sig{display:flex;flex-wrap:wrap;gap:8px}
+.sig a{background:linear-gradient(140deg,#f3d69c,#d7a85a);color:#1a1406;text-decoration:none;font-weight:700;padding:12px 16px;border-radius:12px}
+.sig a.sec{background:none;color:var(--acento);border:1.5px solid var(--acento)}
+@media (max-width:760px){main{grid-template-columns:1fr} nav{flex-direction:row;flex-wrap:wrap} nav h2{width:100%}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Yada · Lector</h1>
+  <p>Prototipo navegable de la app móvil (390×844). Capturas reales de la app, hechas con la misma base de código de Expo.</p>
+</header>
+<main>
+  <nav id="nav" aria-label="Pantallas"></nav>
+  <section class="escenario" aria-live="polite">
+    <div class="telefono"><img id="img" alt=""></div>
+    <div class="info"><h3 id="tit"></h3><p id="desc"></p><div class="sig" id="sig"></div></div>
+  </section>
+</main>
+<script>
+const P = [
+  ['Bienvenida', [
+    ['onboarding-1','Bienvenida 1','«Escribe la cita»: el primer beneficio.',[['onboarding-2','Siguiente'],['inicio','Saltar',1]]],
+    ['onboarding-2','Bienvenida 2','«Toca la palabra»: el hebreo y el griego sin saber el idioma.',[['onboarding-3','Siguiente']]],
+    ['onboarding-3','Bienvenida 3','«Cuatro miradas y paralelos», también sin conexión.',[['inicio','Comenzar']]],
+  ]],
+  ['Tarea principal', [
+    ['inicio','Inicio','Portada, versículo del día, accesos rápidos y continuar estudio.',[['pasaje','Estudiar el versículo'],['estudiar','Buscar cita',1]]],
+    ['estudiar','Estudiar','Buscador, ejemplos y elección de libro y capítulo.',[['pasaje','Estudiar «Lv 23:4»'],['estudiar-error','Cita no válida',1],['capitulo','Elegir capítulo',1]]],
+    ['estudiar-error','Cita no reconocida','Estado de error con ejemplos para corregir.',[['estudiar','Corregir']]],
+    ['pasaje','Pasaje · Histórico','Texto RV1909 y la lectura histórica.',[['original','Ver el hebreo'],['lectura-filologica','Filológico',1],['lectura-teologica','Teológico',1],['lectura-literaria','Literario',1]]],
+    ['lectura-filologica','Pasaje · Filológico','Palabras clave del original; cada una abre su ficha.',[['palabra','Abrir mōʿēḏ'],['lectura-teologica','Teológico',1]]],
+    ['lectura-teologica','Pasaje · Teológico','Atributo de Dios revelado y su coherencia en toda la Escritura.',[['lectura-literaria','Literario'],['pasaje','Histórico',1]]],
+    ['lectura-literaria','Pasaje · Literario','Género, rasgos del versículo y formas literarias.',[['pasaje','Volver a Histórico']]],
+    ['original','Pasaje · Hebreo','Cada palabra del original es tocable y muestra su número Strong.',[['palabra','Tocar מוֹעֲדֵי']]],
+    ['palabra','Ficha de la palabra','Lema, forma, cómo la traduce Reina-Valera, origen y diccionario.',[['original','Cerrar']]],
+    ['capitulo','Capítulo completo','Juan 1: cada versículo se puede estudiar.',[['pasaje','Estudiar un versículo']]],
+  ]],
+  ['Cuenta y ajustes', [
+    ['guardados-vacio','Guardados (vacío)','Estado vacío con invitación a crear cuenta.',[['cuenta','Crear cuenta'],['estudiar','Buscar un pasaje',1]]],
+    ['ajustes','Ajustes','Modos con su escena, cuenta, copia sin conexión y acerca de.',[['inicio-claro','Modo Claro'],['inicio-medio','Modo Medio',1],['cuenta','Cuenta',1]]],
+    ['cuenta','Cuenta','Entrar o crear cuenta (correo, Google, Apple).',[['ajustes','Cerrar']]],
+  ]],
+  ['Modos', [
+    ['inicio-claro','Inicio · Claro','Mañana luminosa con acento tejélet.',[['pasaje-claro','Abrir pasaje']]],
+    ['pasaje-claro','Pasaje · Claro','El estudio en modo Claro.',[['inicio-medio','Modo Medio']]],
+    ['inicio-medio','Inicio · Medio','Atardecer en el desierto con acento terracota.',[['inicio','Modo Noche']]],
+  ]],
+];
+const todas = {}; P.forEach(([, l]) => l.forEach((x) => (todas[x[0]] = x)));
+const nav = document.getElementById('nav');
+P.forEach(([g, l]) => { const h = document.createElement('h2'); h.textContent = g; nav.append(h); l.forEach((x) => { const a = document.createElement('a'); a.href = '#' + x[0]; a.textContent = x[1]; a.dataset.id = x[0]; nav.append(a); }); });
+function ver() {
+  const id = (location.hash || '#onboarding-1').slice(1), x = todas[id] || todas['onboarding-1'];
+  document.getElementById('img').src = 'pantallas/' + x[0] + '.jpg';
+  document.getElementById('img').alt = 'Pantalla: ' + x[1];
+  document.getElementById('tit').textContent = x[1];
+  document.getElementById('desc').textContent = x[2];
+  const sig = document.getElementById('sig'); sig.textContent = '';
+  x[3].forEach(([d, t, sec]) => { const a = document.createElement('a'); a.href = '#' + d; a.textContent = t; if (sec) a.className = 'sec'; sig.append(a); });
+  nav.querySelectorAll('a').forEach((a) => a.setAttribute('aria-current', a.dataset.id === x[0] ? 'true' : 'false'));
+}
+addEventListener('hashchange', ver); ver();
+</script>
+</body>
+</html>

@@ -8,6 +8,8 @@ project:
   resources:
     - "robots.txt"
     - "app/**"
+    - "movil/docs/prototipo.html"
+    - "movil/docs/pantallas/**"
     - "datos/**"
     - "sincronia/**"
     - "atributos/pdf/**"

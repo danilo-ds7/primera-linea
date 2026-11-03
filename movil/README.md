@@ -1,0 +1,79 @@
+# Yada · Lector — app móvil (iOS y Android)
+
+> Conociendo al Dios de la Biblia, palabra por palabra.
+
+App nativa en **Expo (SDK 58) + Expo Router + TypeScript**. Escribes una cita y obtienes el texto (Reina-Valera 1909), el original hebreo o griego con cada palabra tocable, las cuatro lecturas (histórica, filológica, teológica y literaria) y los pasajes paralelos. Funciona sin conexión con todo lo ya abierto, tiene tres modos (Noche, Claro, Medio) y una cuenta opcional para sincronizar los estudios guardados.
+
+Usa **los mismos datos que la app web** del sitio (`app/` y `datos/` de este repositorio, publicados en GitHub Pages): no hay datos duplicados. Si el sitio se actualiza, la app móvil ve lo nuevo.
+
+## Probarla en tu celular con Expo Go
+
+1. Instala **Expo Go** en el celular (App Store o Google Play).
+2. En el Mac, dentro de esta carpeta:
+
+   ```bash
+   cd movil
+   npm install
+   npx expo start
+   ```
+
+3. Escanea el QR que aparece en la terminal: en iPhone con la **cámara**, en Android desde **Expo Go**. El celular y el Mac deben estar en la misma red Wi-Fi (si no, usa `npx expo start --tunnel`).
+
+Requisitos: Node.js 20 o superior. Expo Go debe ser la versión para SDK 58 (la que está hoy en las tiendas).
+
+## Activar la cuenta (opcional)
+
+Sin esto la app funciona como invitado y guarda todo en el teléfono.
+
+1. Crea un proyecto gratuito en [supabase.com](https://supabase.com).
+2. En **SQL Editor**, pega y ejecuta [`supabase/schema.sql`](supabase/schema.sql) (tabla `estudios` con seguridad por usuario y la función para eliminar la cuenta).
+3. Copia `.env.example` como `.env` y completa `EXPO_PUBLIC_SUPABASE_URL` y `EXPO_PUBLIC_SUPABASE_ANON_KEY` (Supabase → Settings → API).
+4. Para Google y Apple: actívalos en Supabase → Authentication → Providers y agrega `yada://cuenta` (y, en desarrollo, la URL `exp://…/--/cuenta` que muestra Expo) a las Redirect URLs.
+
+## Estructura
+
+```
+movil/
+├── src/app/                 # Rutas (Expo Router)
+│   ├── _layout.tsx          # fuentes, tema, sesión y stack
+│   ├── (tabs)/              # Inicio, Estudiar, Guardados, Ajustes + barra inferior
+│   ├── pasaje/[cita].tsx    # tarea principal: texto, original, 4 lecturas, paralelos
+│   ├── palabra/[strong].tsx # ficha de la palabra (hoja inferior)
+│   ├── cuenta.tsx           # entrar, crear cuenta, eliminar cuenta
+│   └── onboarding.tsx
+├── src/components/          # Boton, Campo, Chip, Tarjeta, Estados, Pantalla, Icono, BarraPestanas
+├── src/theme/tokens.ts      # colores (3 modos), tipografía, espaciado, radios (Fase 4)
+├── src/data/                # libros y citas, lectura de datos con copia sin conexión, estudio, morfología
+├── src/services/            # Supabase, sesión, recientes y guardados
+├── supabase/schema.sql
+├── assets/                  # ícono, splash, onboarding, estados vacíos, escenas (ver assets/README.md)
+├── docs/                    # Fases 2, 4 y 5, prototipo navegable y capturas
+└── tools/generar-assets.js  # regenera los assets
+```
+
+## Cómo funciona por dentro
+
+- **Datos:** `src/data/fuente.ts` lee los JSON del sitio (`BASE`). La primera vez los descarga y los guarda en el teléfono; después los usa de inmediato y los actualiza en segundo plano. Si el sitio cambia de dominio, se cambia solo `BASE` (o la variable `EXPO_PUBLIC_YADA_BASE`).
+- **Estudio:** `src/data/estudio.ts` es la misma lógica de la app web (palabras clave por frecuencia, atributo de Dios por números Strong, género literario por libro y tramo, fórmulas y merismos, paralelos del Treasury of Scripture Knowledge, resúmenes por capítulo).
+- **Diseño:** cambiar un color o un tamaño es cambiar `tokens.ts`. Los tres modos tienen su escena de fondo (`assets/escena_*.jpg`).
+
+## Comprobaciones
+
+```bash
+npm run typecheck                                  # TypeScript estricto, sin errores
+npx expo export --platform ios --platform android  # empaqueta la app
+```
+
+## Publicar en las tiendas (EAS)
+
+```bash
+npx eas-cli@latest login
+npx eas-cli@latest build --platform all   # compila en la nube (sin Xcode ni Android Studio)
+npx eas-cli@latest submit --platform all  # sube a App Store Connect y Google Play
+```
+
+Identificadores: `cl.yada.lector` (iOS y Android). Antes de publicar: cuentas de desarrollador de Apple y Google, política de privacidad en el sitio y capturas (las de `docs/pantallas/` sirven de base).
+
+## Backlog versión 2
+
+Hebreo y griego completos con transliteración en todas las versiones · resúmenes por capítulo para toda la Biblia · versiones con derechos vía API.Bible · más diccionarios en la ficha (BDB, Benner, Thayer, que ya están en la app web) · compartir versículo como imagen · audio narrado · notas propias en cada estudio guardado.

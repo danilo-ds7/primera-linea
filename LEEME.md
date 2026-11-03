@@ -64,3 +64,7 @@ El dominio primera-linea.cl se dio de baja en NIC Chile el 29/10/2026 por un rec
 (Comunicaciones Lanet S.A.); el sitio pasó a llamarse Yada («conocer», יָדַע) con el subtítulo
 «Conociendo al Dios de la Biblia». Si se inscribe un dominio nuevo (p. ej. yada.cl), configurarlo en
 Settings → Pages → Custom domain y actualizar `site-url` en `_quarto.yml`.
+
+## App móvil (iOS y Android)
+
+La carpeta `movil/` tiene la app nativa **Yada · Lector** en Expo (se prueba con Expo Go). Usa los mismos datos de `app/` y `datos/`, así que no hay que duplicar nada. Instrucciones en `movil/README.md`; el prototipo navegable se publica en `/movil/docs/prototipo.html`.
