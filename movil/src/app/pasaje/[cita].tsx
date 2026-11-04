@@ -111,8 +111,9 @@ export default function Pasaje() {
             {e.capitulo ? (
               e.versiculos.map((x) => (
                 <Pressable key={x.v} onPress={() => ir(`${e.r.libro} ${e.r.cap}:${x.v}`)} accessibilityRole="button" accessibilityLabel={`Estudiar el versículo ${x.v}`} style={({ pressed }) => [s.verso, pressed && { backgroundColor: c.acentoSuave }]}>
-                  <Texto style={vista === 'or' ? [e.he ? tipo.hebreo : tipo.griego, { fontSize: 22, lineHeight: 36, color: c.original, textAlign: e.he ? 'right' : 'left', writingDirection: e.he ? 'rtl' : 'ltr' }] : tipo.cita}>
-                    <Texto v="sobretitulo" style={{ color: c.acento }}>{`${x.v}  `}</Texto>
+                  <Texto style={vista === 'or' ? [e.he ? tipo.hebreo : tipo.griego, { fontSize: 22, lineHeight: 38, color: c.original, textAlign: e.he ? 'right' : 'left', writingDirection: e.he ? 'rtl' : 'ltr' }] : [tipo.cita, { fontSize: 21, lineHeight: 32 }]}>
+                    {/* El número va como fragmento dentro del párrafo: en iOS su altura de línea manda en todo el párrafo, por eso lleva la misma del texto. */}
+                    <Texto v="sobretitulo" style={{ color: c.acento, lineHeight: vista === 'or' ? 38 : 32 }}>{`${x.v}  `}</Texto>
                     {vista === 'or' ? x.original : x.texto}
                   </Texto>
                 </Pressable>
@@ -214,7 +215,7 @@ function Filologico({ e, onPalabra }: { e: Estudio; onPalabra: (t: Token) => voi
         <Pressable key={p.t[1]} onPress={() => onPalabra(p.t)} accessibilityRole="button" accessibilityLabel={`${p.e.l ?? p.t[0]}, ${p.e.x ?? ''}, Strong ${p.t[1]}`} style={({ pressed }) => [s.clave, { borderColor: c.linea, backgroundColor: pressed ? c.acentoSuave : 'transparent' }]}>
           <Texto style={[e.he ? tipo.hebreo : tipo.griego, { fontSize: 24, lineHeight: 36, color: c.original }]}>{e.capitulo ? p.e.l ?? p.t[0] : p.t[0].replace(/[׃׀,.;:·]+$/, '')}</Texto>
           <View style={{ flex: 1 }}>
-            <Texto v="titular">{p.e.x ?? ''} <Texto v="etiqueta" style={{ color: c.acento }}>{p.t[1]}</Texto></Texto>
+            <Texto v="titular">{p.e.x ?? ''} <Texto v="etiqueta" style={{ color: c.acento, lineHeight: 22 }}>{p.t[1]}</Texto></Texto>
             {p.e.es?.length ? <Texto v="cuerpoChico" tono="tinta2">Reina-Valera: {p.e.es.slice(0, 4).join(', ')}</Texto> : null}
             {p.n ? <Texto v="etiqueta" tono="tinta3">{p.n} veces en {e.he ? 'el AT hebreo' : 'el NT griego'}{e.capitulo ? ` · vv. ${p.vs.sort((a, b) => a - b).join(', ')}` : ''}</Texto> : null}
           </View>
