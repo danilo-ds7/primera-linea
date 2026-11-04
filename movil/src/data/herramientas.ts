@@ -68,7 +68,8 @@ export const citaDe = (h: { nl: number; cap: number; ver: number }) => `${ORDEN[
 
 // ---------- Concordancia por número Strong (ejemplos de uso) ----------
 type Concordancia = Record<string, [number, string[]]>;
-export async function usosDe(strong: string): Promise<{ total: number; citas: { nl: number; cap: number; ver: number }[] }> {
+export type Usos = { total: number; citas: { nl: number; cap: number; ver: number }[] };
+export async function usosDe(strong: string): Promise<Usos> {
   const pref = strong[0] === 'G' ? 'g' : 'h';
   try {
     const c = await datos<Concordancia>(`app/estudio/concordancia-${pref}.json`);

@@ -50,13 +50,19 @@ Pestaña **Herramientas** y barra de cada pasaje:
 - **Notas y resaltados** (`notas.tsx`, `services/marcas.ts`): cinco colores y nota por versículo, guardados en el teléfono.
 - **Estudio de palabra** (`palabra/[strong].tsx`): gráfico de cómo la traduce la RV1909 y ejemplos de uso en la Biblia (`app/estudio/concordancia-{h,g}.json`, generados con `scripts/concordancia.py`).
 
+## Análisis (minería de texto)
+
+Pestaña **Análisis**, con el marco «Arquitecturas de atención y Transformers» (Gómez, 2026), sobre un capítulo o un libro en **español (RV1909) y en el original** (hebreo o griego por lema): nube de palabras, barras de frecuencia o TF-IDF, n-gramas, red de co-ocurrencia, temas con LDA y, con Gemini, mapa de embeddings (t-SNE), clusters semánticos (estilo BERTopic) y mapa de atención. Cada análisis aparece solo si es coherente con el texto (mínimos de documentos, co-ocurrencias repetidas, atención por versículo).
+
+Motor: `src/data/mineria-core.ts` (funciones puras). La app web del sitio usa el mismo motor: `node scripts/mineria_web.mjs` genera `app/mineria-core.js`. Embeddings: `EXPO_PUBLIC_GEMINI_EMBED` (por defecto `gemini-embedding-001`).
+
 ## Estructura
 
 ```
 movil/
 ├── src/app/                 # Rutas (Expo Router)
 │   ├── _layout.tsx          # fuentes, tema, sesión y stack
-│   ├── (tabs)/              # Inicio, Estudiar, Herramientas, Guardados, Ajustes + barra inferior
+│   ├── (tabs)/              # Inicio, Estudiar, Análisis, Herramientas, Ajustes (+ Guardados) y barra inferior
 │   ├── pasaje/[cita].tsx    # tarea principal: texto, original, 4 lecturas, paralelos
 │   ├── palabra/[strong].tsx # ficha de la palabra (hoja inferior)
 │   ├── asistente.tsx · buscar.tsx · notas.tsx · comparar/ · temas/ · planes/  # herramientas

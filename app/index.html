@@ -9,6 +9,7 @@
 <meta name="theme-color" content="#2350b8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1422" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="mineria.css">
 <link rel="icon" href="iconos/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="iconos/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -267,7 +268,7 @@ main,.sec,.search,.hero,.lineas,.linea{grid-template-columns:minmax(0,1fr)}
 
 /* Pestañas principales: Estudio / Comparación */
 .vistas-in{max-width:760px;margin-inline:auto;padding:12px max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
-.vistas{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:4px;max-width:520px}
+.vistas{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:4px;max-width:520px}
 .vistas button{border:0;background:transparent;border-radius:10px;min-height:38px;font-weight:700;font-size:.9rem;color:var(--muted)}
 .vistas button[aria-selected="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
 @media (min-width:1100px){.vistas-in{max-width:760px}}
@@ -604,14 +605,15 @@ details.acc > .in{padding:0 16px 16px;display:grid;gap:10px}
 .vdia-acts .go{flex:1;min-height:50px;border-radius:999px;font-size:.98rem}
 .vdia-acts .icb{width:50px;height:50px;padding:0;flex:none}
 /* Accesos rápidos */
-.accesos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.accesos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
 .accesos > *{all:unset;box-sizing:border-box;cursor:pointer;display:grid;justify-items:center;gap:7px;font-size:.75rem;font-weight:700;color:var(--ink);text-align:center;min-height:44px;-webkit-tap-highlight-color:transparent}
 .accesos .bub{width:58px;height:58px;border-radius:20px;display:grid;place-items:center;background:color-mix(in srgb,var(--cc) 16%,var(--surface));border:1px solid color-mix(in srgb,var(--cc) 34%,transparent);transition:transform .15s,box-shadow .2s}
 .accesos > *:active .bub{transform:scale(.93)}
 .accesos > *:hover .bub{box-shadow:0 8px 22px color-mix(in srgb,var(--cc) 30%,transparent)}
 .accesos > *:focus-visible .bub{outline:2px solid var(--cc);outline-offset:3px}
 .accesos svg{width:23px;height:23px;fill:none;stroke:var(--cc);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.accesos [data-a="elegir"]{--cc:var(--c-hist)} .accesos [data-a="comparar"]{--cc:var(--c-filo)} .accesos [data-a="dic"]{--cc:var(--c-teo)} .accesos [data-a="sitio"]{--cc:var(--c-lit)}
+.accesos [data-a="elegir"]{--cc:var(--c-hist)} .accesos [data-a="mineria"]{--cc:var(--accent)} .accesos [data-a="comparar"]{--cc:var(--c-filo)} .accesos [data-a="dic"]{--cc:var(--c-teo)} .accesos [data-a="sitio"]{--cc:var(--c-lit)}
+@media (max-width:430px){.accesos .bub{width:50px;height:50px;border-radius:17px} .accesos > *{font-size:.7rem;letter-spacing:-.01em}}
 /* Entrada suave */
 @keyframes sube{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 #inicio:not([hidden]) > *{animation:sube .6s cubic-bezier(.2,.8,.2,1) both}
@@ -713,6 +715,7 @@ details.acc > .in{padding:0 16px 16px;display:grid;gap:10px}
   <div class="vistas" role="tablist" aria-label="Secciones">
     <button type="button" role="tab" id="v-estudio" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg><span>Estudio</span></button>
     <button type="button" role="tab" id="v-comparar" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg><span>Comparación<span class="lg"> filológica</span></span></button>
+    <button type="button" role="tab" id="v-mineria" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="7" r="2.2"/><circle cx="12" cy="17" r="2.6"/><path d="M8 7h7.8M7.2 7.8l3.7 7.2M16.9 9l-3.6 6"/></svg><span>Análisis</span></button>
   </div>
 </div>
 
@@ -734,10 +737,11 @@ details.acc > .in{padding:0 16px 16px;display:grid;gap:10px}
       </div>
     </article>
     <nav class="accesos" aria-label="Accesos rápidos">
-      <button type="button" data-a="elegir"><span class="bub"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>Elegir pasaje</button>
-      <button type="button" data-a="comparar"><span class="bub"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg></span>Comparación</button>
-      <a href="../diccionarios.html" data-a="dic"><span class="bub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M9 8h5M9 12h5"/></svg></span>Diccionarios</a>
-      <a href="../index.html" data-a="sitio"><span class="bub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></span>Sitio Yada</a>
+      <button type="button" data-a="elegir"><span class="bub"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>Elegir</button>
+      <button type="button" data-a="comparar"><span class="bub"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg></span>Comparar</button>
+      <button type="button" data-a="mineria"><span class="bub"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="7" r="2.2"/><circle cx="12" cy="17" r="2.6"/><path d="M8 7h7.8M7.2 7.8l3.7 7.2M16.9 9l-3.6 6"/></svg></span>Análisis</button>
+      <a href="../diccionarios.html" data-a="dic"><span class="bub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M9 8h5M9 12h5"/></svg></span>Léxicos</a>
+      <a href="../index.html" data-a="sitio"><span class="bub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></span>Sitio</a>
     </nav>
     <form class="inicio-in" id="f" autocomplete="off">
       <p class="saludo">¿Qué pasaje quieres estudiar?</p>
@@ -889,11 +893,15 @@ details.acc > .in{padding:0 16px 16px;display:grid;gap:10px}
     </div>
     <p class="nt" id="cmp-fuente"></p>
   </section>
+  <!-- Análisis: minería de texto (mineria.js) -->
+  <section id="mineria" hidden aria-label="Análisis"></section>
 </main>
 <p class="toast" id="toast" role="status" hidden></p>
 
 <script src="config.js"></script>
 <script src="diccionarios.js"></script>
+<script src="mineria-core.js"></script>
+<script src="mineria.js"></script>
 <script>
 (function(){
   var KEYS = ["historico","filologico","teologico","literario"];
@@ -1442,6 +1450,7 @@ details.acc > .in{padding:0 16px 16px;display:grid;gap:10px}
   function ruta(){
     var id=(location.hash||"").replace(/^#/,"");
     if(id==="comparar"){ verComparar(); return; }
+    if(/^analisis(\/|$)/.test(id)){ if(window.YadaMineria) window.YadaMineria.ver(id.length>9?decodeURIComponent(id.slice(9)):null); return; }
     if(/^e\//.test(id)){ var ref=decodeURIComponent(id.slice(2)); if(state.est && state.est.L && refPasaje(state.est)===ref){ verPantalla("pasaje"); } else { estudiar(ref); } return; }
     verInicio();
   }
@@ -2103,6 +2112,7 @@ details.acc > .in{padding:0 16px 16px;display:grid;gap:10px}
   // Accesos rápidos de Inicio
   document.querySelectorAll(".accesos button").forEach(function(b){ b.addEventListener("click", function(){
     if(b.dataset.a==="comparar"){ verComparar(); history.replaceState(null,"",location.pathname+location.search+"#comparar"); return; }
+    if(b.dataset.a==="mineria") return;
     var s=document.querySelector("#pk select"); if(s){ s.scrollIntoView({behavior:"smooth", block:"center"}); setTimeout(function(){ s.focus(); }, 350); }
   }); });
 
@@ -2114,6 +2124,8 @@ details.acc > .in{padding:0 16px 16px;display:grid;gap:10px}
   function marcarVista(v){
     $("v-estudio").setAttribute("aria-selected", v==="estudio"?"true":"false");
     $("v-comparar").setAttribute("aria-selected", v==="comparar"?"true":"false");
+    $("v-mineria").setAttribute("aria-selected", v==="mineria"?"true":"false");
+    if(v!=="mineria"){ $("mineria").hidden=true; document.body.classList.remove("min-view"); }
   }
   function verComparar(){
     marcarVista("comparar");

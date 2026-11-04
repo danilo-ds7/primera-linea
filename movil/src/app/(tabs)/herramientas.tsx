@@ -23,6 +23,7 @@ export default function Herramientas() {
     { titulo: 'Comparar versiones', texto: 'Doce versiones lado a lado, con el original.', icono: 'columnas', ruta: { pathname: '/comparar/[cita]', params: { cita: versiculoDelDia() } }, color: 'filologico' },
     { titulo: 'Explorador de temas', texto: 'Diccionarios bíblicos por tema, con sus citas.', icono: 'temas', ruta: '/temas', color: 'teologico' },
     { titulo: 'Planes de lectura', texto: 'Lectura diaria con tu avance guardado.', icono: 'calendario', ruta: '/planes', color: 'literario' },
+    { titulo: 'Guardados', texto: 'Los estudios que guardaste, en el teléfono o en tu cuenta.', icono: 'marcador', ruta: '/guardados', color: 'filologico' },
     { titulo: 'Notas y resaltados', texto: 'Los versículos que marcaste y tus notas.', icono: 'resaltar', ruta: '/notas', color: 'acento' },
   ];
   return (

@@ -4,7 +4,13 @@
 // 2. Publica el intermediario tools/apibible-worker.js (Cloudflare Workers, gratis) con tu clave como secreto,
 //    para que la clave no quede a la vista en el sitio público. Pega aquí su dirección en «proxy».
 // 3. Agrega en «biblias» el id de cada Biblia (lo muestra API.Bible), un nombre y el idioma (es, en).
+// IA (pestaña Minería de texto): dirección del Worker de movil/servidor/asistente-worker.js (Gemini; la clave queda como secreto).
 window.LECTOR_CONFIG = {
+  ia: {
+    proxy: "",            // por ejemplo "https://yada-asistente.TU-USUARIO.workers.dev"
+    modelo: "gemini-flash-latest",
+    embeddings: "gemini-embedding-001"
+  },
   apibible: {
     proxy: "",            // por ejemplo "https://lector-apibible.TU-USUARIO.workers.dev"
     biblias: [

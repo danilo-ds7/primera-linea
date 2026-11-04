@@ -11,11 +11,11 @@ import { Icono, NombreIcono } from './ui/Icono';
 import { ALTO_BARRA } from './ui/Pantalla';
 import { Texto } from './ui/Texto';
 
-const DESTINOS: { ruta: '/' | '/estudiar' | '/herramientas' | '/guardados' | '/ajustes'; nombre: string; icono: NombreIcono }[] = [
+const DESTINOS: { ruta: '/' | '/estudiar' | '/analisis' | '/herramientas' | '/ajustes'; nombre: string; icono: NombreIcono }[] = [
   { ruta: '/', nombre: 'Inicio', icono: 'inicio' },
   { ruta: '/estudiar', nombre: 'Estudiar', icono: 'cuatro' },
+  { ruta: '/analisis', nombre: 'Análisis', icono: 'mineria' },
   { ruta: '/herramientas', nombre: 'Herramientas', icono: 'herramientas' },
-  { ruta: '/guardados', nombre: 'Guardados', icono: 'marcador' },
   { ruta: '/ajustes', nombre: 'Ajustes', icono: 'ajustes' },
 ];
 

@@ -186,6 +186,7 @@ function HerramientasVerso({ cita, capitulo, nota, color }: { cita: string; capi
     ] : []),
     { k: 'comparar', nombre: 'Comparar', icono: 'columnas', on: () => router.push({ pathname: '/comparar/[cita]', params: { cita } }) },
     { k: 'asistente', nombre: 'Asistente', icono: 'chispa', on: () => router.push({ pathname: '/asistente', params: { cita } }) },
+    { k: 'analisis', nombre: 'Análisis', icono: 'mineria', on: () => router.navigate({ pathname: '/analisis', params: { q: cita.replace(/:\d+$/, '') } }) },
   ];
   return (
     <View style={{ gap: espacio.s }}>
@@ -193,7 +194,7 @@ function HerramientasVerso({ cita, capitulo, nota, color }: { cita: string; capi
         {acciones.map((a) => (
           <Pressable key={a.k} onPress={a.on} accessibilityRole="button" accessibilityLabel={a.nombre} style={({ pressed }) => [s.accion, { backgroundColor: a.activo ? c.acentoSuave : c.vidrio, borderColor: a.activo ? c.acento : c.linea, transform: [{ scale: pressed ? 0.95 : 1 }] }]}>
             <Icono nombre={a.icono} color={a.activo ? c.acento : c.tinta2} tam={22} />
-            <Texto v="etiqueta" style={{ color: a.activo ? c.acento : c.tinta2, fontFamily: fuentes.sansSemi }}>{a.nombre}</Texto>
+            <Texto v="etiqueta" numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8} style={{ color: a.activo ? c.acento : c.tinta2, fontFamily: fuentes.sansSemi, fontSize: 12 }}>{a.nombre}</Texto>
           </Pressable>
         ))}
       </View>
@@ -390,7 +391,7 @@ const s = StyleSheet.create({
   destaca: { borderRadius: radio.boton, padding: espacio.l, gap: espacio.s, marginBottom: espacio.m },
   forma: { padding: espacio.m, borderRadius: radio.boton, borderLeftWidth: 3, gap: 2 },
   filaPar: { flexDirection: 'row', alignItems: 'center', gap: espacio.s },
-  acciones: { flexDirection: 'row', gap: espacio.s },
+  acciones: { flexDirection: 'row', gap: 6 },
   accion: { flex: 1, minHeight: 64, borderRadius: radio.boton, borderWidth: 1, alignItems: 'center', justifyContent: 'center', gap: 4 },
   colores: { flexDirection: 'row', alignItems: 'center', gap: espacio.m, flexWrap: 'wrap' },
   color: { width: 44, height: 44, borderRadius: 22, borderWidth: 3 },

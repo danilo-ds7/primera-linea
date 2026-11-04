@@ -15,6 +15,7 @@ export default function Pestanas() {
     <Tabs tabBar={() => <BarraPestanas />} screenOptions={{ headerShown: false }}>
       <Tabs.Screen name="index" options={{ title: 'Inicio' }} />
       <Tabs.Screen name="estudiar" options={{ title: 'Estudiar' }} />
+      <Tabs.Screen name="analisis" options={{ title: 'Análisis' }} />
       <Tabs.Screen name="herramientas" options={{ title: 'Herramientas' }} />
       <Tabs.Screen name="guardados" options={{ title: 'Guardados' }} />
       <Tabs.Screen name="ajustes" options={{ title: 'Ajustes' }} />

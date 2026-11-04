@@ -5,7 +5,7 @@ export type NombreIcono =
   | 'inicio' | 'buscar' | 'libro' | 'marcador' | 'marcadorLleno' | 'ajustes' | 'flechaIzq' | 'flechaDer' | 'cerrar'
   | 'compartir' | 'reloj' | 'letra' | 'cruz' | 'lineas' | 'enlace' | 'columnas' | 'luna' | 'sol' | 'medio'
   | 'usuario' | 'nube' | 'chevron' | 'ok' | 'basura' | 'sitio' | 'cuatro'
-  | 'chispa' | 'lapiz' | 'calendario' | 'temas' | 'herramientas' | 'enviar' | 'resaltar';
+  | 'chispa' | 'lapiz' | 'calendario' | 'temas' | 'herramientas' | 'enviar' | 'resaltar' | 'mineria';
 
 export function Icono({ nombre, tam = 24, color, grosor = 1.8 }: { nombre: NombreIcono; tam?: number; color: string; grosor?: number }) {
   const p = { stroke: color, strokeWidth: grosor, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const, fill: 'none' };
@@ -42,6 +42,7 @@ export function Icono({ nombre, tam = 24, color, grosor = 1.8 }: { nombre: Nombr
       {nombre === 'calendario' && (<><Rect {...p} x={3} y={5} width={18} height={16} rx={2} /><Path {...p} d="M3 10h18M8 3v4M16 3v4M8 14h3M8 17h6" /></>)}
       {nombre === 'temas' && (<><Path {...p} d="M4 4h7l9 9-7 7-9-9z" /><Circle {...p} cx={8.5} cy={8.5} r={1.5} /></>)}
       {nombre === 'herramientas' && (<><Path {...p} d="M14.5 6.5a4 4 0 0 0 5 5L12 19a2.1 2.1 0 0 1-3-3z" /><Path {...p} d="M3 21l3-3M5 7l2-2 4 4-2 2z" /></>)}
+      {nombre === 'mineria' && (<><Circle {...p} cx={6} cy={6} r={2.2} /><Circle {...p} cx={18} cy={7} r={2.2} /><Circle {...p} cx={12} cy={17} r={2.6} /><Path {...p} d="M8 7l7.8 0M7.2 7.8l3.7 7.2M16.9 9l-3.6 6" /></>)}
       {nombre === 'enviar' && <Path {...p} d="M4 12l16-8-6 16-2.5-6.5z" />}
       {nombre === 'resaltar' && (<><Path {...p} d="M9 15l-5 5h6l2-2M9 15l7-7 3 3-7 7z" /><Path {...p} d="M14 6l2-2 4 4-2 2" /></>)}
     </Svg>

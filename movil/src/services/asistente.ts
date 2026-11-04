@@ -53,28 +53,61 @@ export async function contextoDe(cita: string): Promise<string> {
 }
 
 type Contenido = { role: 'user' | 'model'; parts: { text: string }[] };
+export const MODELO_EMB = process.env.EXPO_PUBLIC_GEMINI_EMBED || 'gemini-embedding-001';
 
-/** Envía la conversación y devuelve la respuesta del asistente. */
-export async function preguntar(mensajes: Mensaje[], contexto: string): Promise<string> {
-  if (!asistenteDisponible) throw new Error('El asistente aún no está activado.');
-  const sistema = contexto ? `${SISTEMA}\n\nDatos del pasaje abierto en la app:\n${contexto}` : SISTEMA;
-  const contents: Contenido[] = mensajes.map((m) => ({ role: m.rol === 'usuario' ? 'user' : 'model', parts: [{ text: m.texto }] }));
+async function pedir(cuerpoServidor: object, rutaGemini: string, cuerpoGemini: object): Promise<Record<string, unknown>> {
+  if (!asistenteDisponible) throw new Error('La IA aún no está activada (falta la clave de Gemini en movil/.env).');
   let res: Response;
   try {
     res = URL_SERVIDOR
-      ? await fetch(URL_SERVIDOR, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ sistema, contents, modelo: MODELO }) })
-      : await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${MODELO}:generateContent`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'x-goog-api-key': CLAVE },
-          body: JSON.stringify({ system_instruction: { parts: [{ text: sistema }] }, contents, generationConfig: { temperature: 0.4, maxOutputTokens: 1500 } }),
-        });
+      ? await fetch(URL_SERVIDOR, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(cuerpoServidor) })
+      : await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${rutaGemini}`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': CLAVE }, body: JSON.stringify(cuerpoGemini) });
   } catch {
-    throw new Error('Sin conexión: el asistente necesita internet.');
+    throw new Error('Sin conexión: la IA necesita internet.');
   }
   if (res.status === 429) throw new Error('Se alcanzó el límite gratuito de consultas por ahora. Intenta en unos minutos.');
-  if (!res.ok) throw new Error(`El asistente no respondió (${res.status}). Revisa la clave o el modelo en movil/.env.`);
-  const j = (await res.json()) as { candidates?: { content?: { parts?: { text?: string }[] } }[]; texto?: string };
+  if (!res.ok) throw new Error(`La IA no respondió (${res.status}). Revisa la clave o el modelo en movil/.env.`);
+  return (await res.json()) as Record<string, unknown>;
+}
+
+/** Llamada general al modelo de lenguaje (decodificador). Con json=true pide la respuesta como JSON. */
+export async function generar(sistema: string, contents: Contenido[], json = false): Promise<string> {
+  const generationConfig = { temperature: json ? 0.2 : 0.4, maxOutputTokens: json ? 4000 : 1500, ...(json ? { responseMimeType: 'application/json' } : {}) };
+  const j = (await pedir({ sistema, contents, modelo: MODELO, json }, `${MODELO}:generateContent`, { system_instruction: { parts: [{ text: sistema }] }, contents, generationConfig })) as { candidates?: { content?: { parts?: { text?: string }[] } }[]; texto?: string };
   const texto = j.texto ?? j.candidates?.[0]?.content?.parts?.map((p) => p.text ?? '').join('') ?? '';
-  if (!texto.trim()) throw new Error('El asistente no devolvió respuesta. Intenta reformular la pregunta.');
+  if (!texto.trim()) throw new Error('La IA no devolvió respuesta. Intenta de nuevo.');
   return texto.trim();
+}
+
+/** Pide JSON y lo interpreta (tolera texto alrededor del bloque). */
+export async function generarJson<T>(sistema: string, pedido: string): Promise<T> {
+  const t = await generar(sistema, [{ role: 'user', parts: [{ text: pedido }] }], true);
+  const a = t.indexOf('{'), b = t.lastIndexOf('}');
+  const bloque = a >= 0 && b > a ? t.slice(a, b + 1) : t;
+  try {
+    return JSON.parse(bloque) as T;
+  } catch {
+    throw new Error('La IA respondió en un formato que no se pudo leer. Intenta de nuevo.');
+  }
+}
+
+/** Embeddings (vectores de significado) de varios textos, en lotes de 100. */
+export async function embeddings(textos: string[]): Promise<number[][]> {
+  const out: number[][] = [];
+  for (let i = 0; i < textos.length; i += 100) {
+    const lote = textos.slice(i, i + 100).map((t) => t.slice(0, 6000) || ' ');
+    const j = (await pedir({ tipo: 'embed', textos: lote, modelo: MODELO_EMB }, `${MODELO_EMB}:batchEmbedContents`, {
+      requests: lote.map((t) => ({ model: `models/${MODELO_EMB}`, content: { parts: [{ text: t }] }, taskType: 'SEMANTIC_SIMILARITY' })),
+    })) as { embeddings?: { values: number[] }[]; vectores?: number[][] };
+    const v = j.vectores ?? j.embeddings?.map((e) => e.values) ?? [];
+    if (v.length !== lote.length) throw new Error('El servicio de embeddings no devolvió todos los vectores.');
+    out.push(...v);
+  }
+  return out;
+}
+
+/** Envía la conversación y devuelve la respuesta del asistente. */
+export async function preguntar(mensajes: Mensaje[], contexto: string): Promise<string> {
+  const sistema = contexto ? `${SISTEMA}\n\nDatos del pasaje abierto en la app:\n${contexto}` : SISTEMA;
+  return generar(sistema, mensajes.map((m) => ({ role: m.rol === 'usuario' ? 'user' : 'model', parts: [{ text: m.texto }] })));
 }

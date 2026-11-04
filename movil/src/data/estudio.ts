@@ -75,7 +75,7 @@ const antes = (a: number[], b: number[]) => a[0] < b[0] || (a[0] === b[0] && a[1
 const rango = (libro: string, a: number[], b: number[]) => `${libro} ${a[0]}:${a[1]}${a[0] === b[0] ? (a[1] === b[1] ? '' : `-${b[1]}`) : `-${b[0]}:${b[1]}`}`;
 export const textoTokens = (t: Token[]) => t.map((w, i) => w[0] + (w[3] || i === t.length - 1 ? '' : ' ')).join('');
 
-function esContenido(t: Token, he: boolean): boolean {
+export function esContenido(t: Token, he: boolean): boolean {
   if (!t[1]) return false;
   if (he) return /^(N[cg]|V|A)/.test(segPrincipal(t[2]));
   return /^(N-(?!PRI)|V-|A-)/.test(t[2] || '');

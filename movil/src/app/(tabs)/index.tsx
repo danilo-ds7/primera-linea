@@ -44,7 +44,7 @@ export default function Inicio() {
     { nombre: 'Comparar', icono: 'columnas', color: c.teologico, accion: () => router.push({ pathname: '/comparar/[cita]', params: { cita } }) },
     { nombre: 'Temas', icono: 'temas', color: c.literario, accion: () => router.push('/temas') },
     { nombre: 'Planes', icono: 'calendario', color: c.historico, accion: () => router.push('/planes') },
-    { nombre: 'Notas', icono: 'resaltar', color: c.filologico, accion: () => router.push('/notas') },
+    { nombre: 'Análisis', icono: 'mineria', color: c.filologico, accion: () => router.navigate('/analisis') },
     { nombre: 'Sitio Yada', icono: 'sitio', color: c.literario, accion: () => WebBrowser.openBrowserAsync(BASE) },
   ];
 
