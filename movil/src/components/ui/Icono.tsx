@@ -4,7 +4,8 @@ import Svg, { Circle, Path, Rect } from 'react-native-svg';
 export type NombreIcono =
   | 'inicio' | 'buscar' | 'libro' | 'marcador' | 'marcadorLleno' | 'ajustes' | 'flechaIzq' | 'flechaDer' | 'cerrar'
   | 'compartir' | 'reloj' | 'letra' | 'cruz' | 'lineas' | 'enlace' | 'columnas' | 'luna' | 'sol' | 'medio'
-  | 'usuario' | 'nube' | 'chevron' | 'ok' | 'basura' | 'sitio' | 'cuatro';
+  | 'usuario' | 'nube' | 'chevron' | 'ok' | 'basura' | 'sitio' | 'cuatro'
+  | 'chispa' | 'lapiz' | 'calendario' | 'temas' | 'herramientas' | 'enviar' | 'resaltar';
 
 export function Icono({ nombre, tam = 24, color, grosor = 1.8 }: { nombre: NombreIcono; tam?: number; color: string; grosor?: number }) {
   const p = { stroke: color, strokeWidth: grosor, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const, fill: 'none' };
@@ -36,6 +37,13 @@ export function Icono({ nombre, tam = 24, color, grosor = 1.8 }: { nombre: Nombr
       {nombre === 'basura' && <Path {...p} d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3" />}
       {nombre === 'sitio' && (<><Circle {...p} cx={12} cy={12} r={9} /><Path {...p} d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" /></>)}
       {nombre === 'cuatro' && (<><Rect {...p} x={3} y={3} width={8} height={8} rx={2} /><Rect {...p} x={13} y={3} width={8} height={8} rx={2} /><Rect {...p} x={3} y={13} width={8} height={8} rx={2} /><Rect {...p} x={13} y={13} width={8} height={8} rx={2} /></>)}
+      {nombre === 'chispa' && (<><Path {...p} d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z" /><Path {...p} d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z" /></>)}
+      {nombre === 'lapiz' && <Path {...p} d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4" />}
+      {nombre === 'calendario' && (<><Rect {...p} x={3} y={5} width={18} height={16} rx={2} /><Path {...p} d="M3 10h18M8 3v4M16 3v4M8 14h3M8 17h6" /></>)}
+      {nombre === 'temas' && (<><Path {...p} d="M4 4h7l9 9-7 7-9-9z" /><Circle {...p} cx={8.5} cy={8.5} r={1.5} /></>)}
+      {nombre === 'herramientas' && (<><Path {...p} d="M14.5 6.5a4 4 0 0 0 5 5L12 19a2.1 2.1 0 0 1-3-3z" /><Path {...p} d="M3 21l3-3M5 7l2-2 4 4-2 2z" /></>)}
+      {nombre === 'enviar' && <Path {...p} d="M4 12l16-8-6 16-2.5-6.5z" />}
+      {nombre === 'resaltar' && (<><Path {...p} d="M9 15l-5 5h6l2-2M9 15l7-7 3 3-7 7z" /><Path {...p} d="M14 6l2-2 4 4-2 2" /></>)}
     </Svg>
   );
 }

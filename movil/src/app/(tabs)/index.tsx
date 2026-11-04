@@ -38,9 +38,13 @@ export default function Inicio() {
   const fecha = new Date().toLocaleDateString('es-CL', { day: 'numeric', month: 'short' });
 
   const accesos: { nombre: string; icono: NombreIcono; color: string; accion: () => void }[] = [
-    { nombre: 'Buscar cita', icono: 'buscar', color: c.historico, accion: () => router.navigate('/estudiar') },
-    { nombre: 'Guardados', icono: 'marcador', color: c.filologico, accion: () => router.navigate('/guardados') },
-    { nombre: 'Diccionarios', icono: 'libro', color: c.teologico, accion: () => WebBrowser.openBrowserAsync(`${BASE}diccionarios.html`) },
+    { nombre: 'Buscar cita', icono: 'cuatro', color: c.historico, accion: () => router.navigate('/estudiar') },
+    { nombre: 'Asistente', icono: 'chispa', color: c.acento, accion: () => router.push({ pathname: '/asistente', params: { cita } }) },
+    { nombre: 'Buscar texto', icono: 'buscar', color: c.filologico, accion: () => router.push('/buscar') },
+    { nombre: 'Comparar', icono: 'columnas', color: c.teologico, accion: () => router.push({ pathname: '/comparar/[cita]', params: { cita } }) },
+    { nombre: 'Temas', icono: 'temas', color: c.literario, accion: () => router.push('/temas') },
+    { nombre: 'Planes', icono: 'calendario', color: c.historico, accion: () => router.push('/planes') },
+    { nombre: 'Notas', icono: 'resaltar', color: c.filologico, accion: () => router.push('/notas') },
     { nombre: 'Sitio Yada', icono: 'sitio', color: c.literario, accion: () => WebBrowser.openBrowserAsync(BASE) },
   ];
 
@@ -122,7 +126,7 @@ const s = StyleSheet.create({
   portada: { alignItems: 'center', gap: 2, paddingTop: espacio.l, paddingBottom: espacio.xl },
   sombra: { textShadowColor: 'rgba(0,0,0,0.35)', textShadowRadius: 18, textShadowOffset: { width: 0, height: 4 } },
   fila: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: espacio.s },
-  accesos: { flexDirection: 'row', justifyContent: 'space-between' },
+  accesos: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', rowGap: espacio.l },
   acceso: { width: '24%', alignItems: 'center', gap: 6, minHeight: 44 },
   burbuja: { width: 58, height: 58, borderRadius: 20, borderWidth: 1.5, alignItems: 'center', justifyContent: 'center' },
   sello: { width: 48, height: 48, borderRadius: radio.boton, alignItems: 'center', justifyContent: 'center' },

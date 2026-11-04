@@ -37,7 +37,7 @@ export function norm(s: string): string {
 
 /** Lee «Lv 23:4», «Levítico 23», «1 Juan 4:8» o «salmo 23». Devuelve null si no la reconoce. */
 export function leerCita(s: string): Referencia | null {
-  const m = /^\s*([1-3]?\s*[^\d:]+?)\s*(\d+)(?:\s*[:.,]\s*(\d+))?\s*$/.exec(s || '');
+  const m = /^\s*([1-3]?\s*[^\d:]+?)\s*(\d+)(?:\s*[:.,]\s*(\d+)(?:\s*[-–]\s*\d+)?)?\s*$/.exec(s || ''); // un rango «8:22-31» abre su primer versículo
   if (!m) return null;
   const nb = norm(m[1]).replace(/^([1-3])\s*/, '$1 ');
   let libro: string | undefined = ORDEN.find((x) => norm(x) === nb) ?? ABREV[nb];
@@ -52,8 +52,8 @@ export const esAT = (nl: number) => nl <= 39;
 
 /** Nombre legible de una referencia «libro:cap:ver» numérica, como las usa el Treasury of Scripture Knowledge. */
 export function nombreRef(s: string): string {
-  const [b, c, v] = s.split(':').map(Number);
-  return `${ORDEN[b - 1] ?? '?'} ${c}:${v}`;
+  const [b, c, v] = s.split(':');
+  return `${ORDEN[+b - 1] ?? '?'} ${c}:${v}`; // v puede ser un rango («22-31»)
 }
 
 // Paquetes por grupo de libros (igual que tools/empaquetar.py del sitio)

@@ -1,10 +1,11 @@
 // Pasaje: texto, original tocable, cuatro lecturas y pasajes paralelos. Es la tarea principal de la app.
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { ReactNode, useEffect, useState } from 'react';
-import { Animated, Pressable, Share, StyleSheet, View } from 'react-native';
+import { Animated, Pressable, Share, StyleSheet, TextInput, View } from 'react-native';
 
 import { Boton } from '@/components/ui/Boton';
 import { Chip } from '@/components/ui/Chip';
+import { Icono, NombreIcono } from '@/components/ui/Icono';
 import { AvisoConexion, EstadoVacio, Esqueleto } from '@/components/ui/Estados';
 import { Pantalla } from '@/components/ui/Pantalla';
 import { Tarjeta } from '@/components/ui/Tarjeta';
@@ -13,8 +14,9 @@ import { armarEstudio, Estudio, indiceCapitulos, moverPasaje, Paralelo, textoRV,
 import { SinConexion } from '@/data/fuente';
 import { leerCita, nombreRef, textoCita } from '@/data/libros';
 import { agregarReciente, guardar, quitar, useAlmacen } from '@/services/almacen';
+import { COLORES_MARCA, colorMarca, marcar, useMarcas } from '@/services/marcas';
 import { useTema } from '@/theme/ThemeProvider';
-import { espacio, movimiento, radio, tipo } from '@/theme/tokens';
+import { espacio, fuentes, movimiento, radio, tipo } from '@/theme/tokens';
 
 type Lectura = 'historico' | 'filologico' | 'teologico' | 'literario';
 const LECTURAS: { k: Lectura; nombre: string }[] = [
@@ -29,6 +31,7 @@ export default function Pasaje() {
   const router = useRouter();
   const { c } = useTema();
   const { guardados } = useAlmacen();
+  const { marcas } = useMarcas();
   const [res, setRes] = useState<{ clave: string; e?: Estudio; error?: 'red' | 'cita'; mensaje?: string } | null>(null);
   const [intento, setIntento] = useState(0);
   const [vista, setVista] = useState<'es' | 'or'>('es');
@@ -75,6 +78,7 @@ export default function Pasaje() {
       <View style={s.barra}>
         <Boton tipo="icono" icono="flechaIzq" etiqueta="Volver" onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))} />
         <View style={{ flex: 1 }} />
+        <Boton tipo="icono" icono="chispa" etiqueta="Preguntar al asistente" onPress={() => router.push({ pathname: '/asistente', params: { cita: citaTxt } })} />
         <Boton tipo="icono" icono={guardado ? 'marcadorLleno' : 'marcador'} etiqueta={guardado ? 'Quitar de guardados' : 'Guardar estudio'} onPress={() => (guardado ? quitar(citaTxt) : guardar(citaTxt))} />
         <Boton tipo="icono" icono="compartir" etiqueta="Compartir" onPress={() => Share.share({ message: `${citaTxt}${e?.texto ? ` — «${e.texto}» (RV1909)` : ''} · Estudiado con Yada` })} />
       </View>
@@ -110,7 +114,7 @@ export default function Pasaje() {
           <Tarjeta>
             {e.capitulo ? (
               e.versiculos.map((x) => (
-                <Pressable key={x.v} onPress={() => ir(`${e.r.libro} ${e.r.cap}:${x.v}`)} accessibilityRole="button" accessibilityLabel={`Estudiar el versículo ${x.v}`} style={({ pressed }) => [s.verso, pressed && { backgroundColor: c.acentoSuave }]}>
+                <Pressable key={x.v} onPress={() => ir(`${e.r.libro} ${e.r.cap}:${x.v}`)} accessibilityRole="button" accessibilityLabel={`Estudiar el versículo ${x.v}`} style={({ pressed }) => [s.verso, { backgroundColor: pressed ? c.acentoSuave : colorMarca(marcas[`${e.r.libro} ${e.r.cap}:${x.v}`]?.color) ?? 'transparent' }]}>
                   <Texto style={vista === 'or' ? [e.he ? tipo.hebreo : tipo.griego, { fontSize: 22, lineHeight: 38, color: c.original, textAlign: e.he ? 'right' : 'left', writingDirection: e.he ? 'rtl' : 'ltr' }] : [tipo.cita, { fontSize: 21, lineHeight: 32 }]}>
                     {/* El número va como fragmento dentro del párrafo: en iOS su altura de línea manda en todo el párrafo, por eso lleva la misma del texto. */}
                     <Texto v="sobretitulo" style={{ color: c.acento, lineHeight: vista === 'or' ? 38 : 32 }}>{`${x.v}  `}</Texto>
@@ -119,7 +123,9 @@ export default function Pasaje() {
                 </Pressable>
               ))
             ) : vista === 'es' ? (
-              <Texto v="cita" style={{ fontSize: 24, lineHeight: 34 }}>{e.texto}</Texto>
+              <View style={[s.verso, { backgroundColor: colorMarca(marcas[citaTxt]?.color) ?? 'transparent' }]}>
+                <Texto v="cita" style={{ fontSize: 24, lineHeight: 34 }}>{e.texto}</Texto>
+              </View>
             ) : (
               <View style={[s.original, { flexDirection: e.he ? 'row-reverse' : 'row' }]}>
                 {e.tokens.length ? e.tokens.map((t, i) => (
@@ -136,6 +142,8 @@ export default function Pasaje() {
             </Texto>
             {!e.capitulo ? <Boton tipo="texto" texto={`Leer y estudiar todo el capítulo ${e.r.cap}`} onPress={() => ir(`${e.r.libro} ${e.r.cap}`)} /> : null}
           </Tarjeta>
+
+          <HerramientasVerso cita={citaTxt} capitulo={e.capitulo} nota={marcas[citaTxt]?.nota ?? ''} color={marcas[citaTxt]?.color} />
 
           <Texto v="titulo2" accessibilityRole="header">Cuatro miradas</Texto>
           <View style={s.fila} accessibilityRole="tablist">
@@ -162,6 +170,59 @@ export default function Pasaje() {
         </>
       )}
     </Pantalla>
+  );
+}
+
+/** Barra de herramientas del pasaje: resaltar, nota, comparar versiones y asistente (como en Logos). */
+function HerramientasVerso({ cita, capitulo, nota, color }: { cita: string; capitulo: boolean; nota: string; color?: string }) {
+  const router = useRouter();
+  const { c } = useTema();
+  const [panel, setPanel] = useState<'color' | 'nota' | null>(null);
+  const [borrador, setBorrador] = useState<string | null>(null);
+  const acciones: { k: string; nombre: string; icono: NombreIcono; on: () => void; activo?: boolean }[] = [
+    ...(!capitulo ? [
+      { k: 'color', nombre: 'Resaltar', icono: 'resaltar' as NombreIcono, on: () => setPanel(panel === 'color' ? null : 'color'), activo: panel === 'color' || !!color },
+      { k: 'nota', nombre: 'Nota', icono: 'lapiz' as NombreIcono, on: () => { setBorrador(nota); setPanel(panel === 'nota' ? null : 'nota'); }, activo: panel === 'nota' || !!nota },
+    ] : []),
+    { k: 'comparar', nombre: 'Comparar', icono: 'columnas', on: () => router.push({ pathname: '/comparar/[cita]', params: { cita } }) },
+    { k: 'asistente', nombre: 'Asistente', icono: 'chispa', on: () => router.push({ pathname: '/asistente', params: { cita } }) },
+  ];
+  return (
+    <View style={{ gap: espacio.s }}>
+      <View style={s.acciones}>
+        {acciones.map((a) => (
+          <Pressable key={a.k} onPress={a.on} accessibilityRole="button" accessibilityLabel={a.nombre} style={({ pressed }) => [s.accion, { backgroundColor: a.activo ? c.acentoSuave : c.vidrio, borderColor: a.activo ? c.acento : c.linea, transform: [{ scale: pressed ? 0.95 : 1 }] }]}>
+            <Icono nombre={a.icono} color={a.activo ? c.acento : c.tinta2} tam={22} />
+            <Texto v="etiqueta" style={{ color: a.activo ? c.acento : c.tinta2, fontFamily: fuentes.sansSemi }}>{a.nombre}</Texto>
+          </Pressable>
+        ))}
+      </View>
+      {panel === 'color' ? (
+        <Tarjeta>
+          <Texto v="etiqueta" tono="tinta2">Color del resaltado</Texto>
+          <View style={s.colores}>
+            {COLORES_MARCA.map((x) => (
+              <Pressable key={x.id} onPress={() => { marcar(cita, { color: color === x.id ? null : x.id }); setPanel(null); }} accessibilityRole="button" accessibilityLabel={x.nombre} accessibilityState={{ selected: color === x.id }} style={[s.color, { backgroundColor: x.color, borderColor: color === x.id ? c.tinta : 'transparent' }]} />
+            ))}
+            {color ? <Boton tipo="texto" texto="Quitar" onPress={() => { marcar(cita, { color: null }); setPanel(null); }} /> : null}
+          </View>
+        </Tarjeta>
+      ) : null}
+      {panel === 'nota' ? (
+        <Tarjeta>
+          <Texto v="etiqueta" tono="tinta2">{`Tu nota sobre ${cita}`}</Texto>
+          <TextInput value={borrador ?? ''} onChangeText={setBorrador} multiline autoFocus placeholder="Lo que aprendiste, preguntas, conexiones…" placeholderTextColor={c.tinta3} maxFontSizeMultiplier={1.3} accessibilityLabel="Nota" style={[s.nota, { color: c.tinta, borderColor: c.linea, backgroundColor: c.superficie }]} />
+          <View style={{ flexDirection: 'row', gap: espacio.s }}>
+            <Boton texto="Guardar nota" onPress={() => { marcar(cita, { nota: borrador ?? '' }); setPanel(null); }} style={{ flex: 1 }} />
+            {nota ? <Boton tipo="secundario" texto="Borrar" onPress={() => { marcar(cita, { nota: null }); setPanel(null); }} /> : null}
+          </View>
+        </Tarjeta>
+      ) : nota ? (
+        <Pressable onPress={() => { setBorrador(nota); setPanel('nota'); }} accessibilityRole="button" accessibilityLabel="Editar nota">
+          <Tarjeta color={c.acento}><Texto v="sobretitulo" tono="tinta2">Tu nota</Texto><Texto>{nota}</Texto></Tarjeta>
+        </Pressable>
+      ) : null}
+    </View>
   );
 }
 
@@ -302,7 +363,7 @@ function FilaParalelo({ p, onPress }: { p: Paralelo; onPress: () => void }) {
   const { c } = useTema();
   const [texto, setTexto] = useState<string | null>(null);
   useEffect(() => {
-    const [b, cc, v] = p.ref.split(':').map(Number);
+    const [b, cc, v] = p.ref.split(':').map((x) => parseInt(x, 10));
     textoRV(b, cc, v).then(setTexto);
   }, [p.ref]);
   return (
@@ -329,4 +390,9 @@ const s = StyleSheet.create({
   destaca: { borderRadius: radio.boton, padding: espacio.l, gap: espacio.s, marginBottom: espacio.m },
   forma: { padding: espacio.m, borderRadius: radio.boton, borderLeftWidth: 3, gap: 2 },
   filaPar: { flexDirection: 'row', alignItems: 'center', gap: espacio.s },
+  acciones: { flexDirection: 'row', gap: espacio.s },
+  accion: { flex: 1, minHeight: 64, borderRadius: radio.boton, borderWidth: 1, alignItems: 'center', justifyContent: 'center', gap: 4 },
+  colores: { flexDirection: 'row', alignItems: 'center', gap: espacio.m, flexWrap: 'wrap' },
+  color: { width: 44, height: 44, borderRadius: 22, borderWidth: 3 },
+  nota: { minHeight: 110, borderRadius: radio.boton, borderWidth: 1, padding: espacio.m, fontFamily: fuentes.sans, fontSize: 16, lineHeight: 22, textAlignVertical: 'top' },
 });

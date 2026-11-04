@@ -30,21 +30,43 @@ Sin esto la app funciona como invitado y guarda todo en el teléfono.
 3. Copia `.env.example` como `.env` y completa `EXPO_PUBLIC_SUPABASE_URL` y `EXPO_PUBLIC_SUPABASE_ANON_KEY` (Supabase → Settings → API).
 4. Para Google y Apple: actívalos en Supabase → Authentication → Providers y agrega `yada://cuenta` (y, en desarrollo, la URL `exp://…/--/cuenta` que muestra Expo) a las Redirect URLs.
 
+## Activar el asistente IA (Gemini, nivel gratuito)
+
+1. Entra a [aistudio.google.com](https://aistudio.google.com) con tu Gmail → **Get API key** → **Create API key**.
+2. En `movil/.env` (copia de `.env.example`) pega la clave en `EXPO_PUBLIC_GEMINI_KEY`.
+3. Detén la app (`Ctrl+C`) y vuelve a escribir `npx expo start`.
+
+Así la clave queda dentro de la app: sirve para probar en Expo Go, no para publicar. **Para publicar**, la clave va en el servidor intermedio de [`servidor/`](servidor/asistente-worker.js) (Cloudflare Workers, gratis): `npx wrangler login`, `npx wrangler secret put GEMINI_KEY`, `npx wrangler deploy`; la dirección que entrega va en `EXPO_PUBLIC_ASISTENTE_URL` y se borra `EXPO_PUBLIC_GEMINI_KEY`. El modelo se cambia con `EXPO_PUBLIC_GEMINI_MODELO` (por defecto `gemini-flash-latest`). En el nivel gratuito, Google puede usar las consultas para mejorar sus productos.
+
+## Herramientas de estudio (tipo Logos)
+
+Pestaña **Herramientas** y barra de cada pasaje:
+
+- **Asistente IA** (`asistente.tsx`): conversa con el método de Yada; recibe el texto RV1909, el original con Strong, el género, el atributo y los paralelos del pasaje abierto.
+- **Buscar en la Biblia** (`buscar.tsx`): palabras o «frase exacta» en toda la RV1909, sin distinguir tildes, con filtro AT/NT.
+- **Comparar versiones** (`comparar/[cita].tsx`): 12 versiones de dominio público (RV1909, RV1862, VM, SSE, hebreo, griego bizantino, TR, Peshitta, KJV, ASV, DRC, Vulgata); en pantallas anchas, lado a lado.
+- **Explorador de temas** (`temas/`): diccionarios temáticos (Easton, Smith, Fausset, Hastings, Hawker, Nave, Torrey, Hitchcock) con sus citas tocables.
+- **Planes de lectura** (`planes/`): Biblia en un año, NT en 90 días, Evangelios en 30 días, Salmos y Proverbios en un mes, Fiestas santas; avance guardado.
+- **Notas y resaltados** (`notas.tsx`, `services/marcas.ts`): cinco colores y nota por versículo, guardados en el teléfono.
+- **Estudio de palabra** (`palabra/[strong].tsx`): gráfico de cómo la traduce la RV1909 y ejemplos de uso en la Biblia (`app/estudio/concordancia-{h,g}.json`, generados con `scripts/concordancia.py`).
+
 ## Estructura
 
 ```
 movil/
 ├── src/app/                 # Rutas (Expo Router)
 │   ├── _layout.tsx          # fuentes, tema, sesión y stack
-│   ├── (tabs)/              # Inicio, Estudiar, Guardados, Ajustes + barra inferior
+│   ├── (tabs)/              # Inicio, Estudiar, Herramientas, Guardados, Ajustes + barra inferior
 │   ├── pasaje/[cita].tsx    # tarea principal: texto, original, 4 lecturas, paralelos
 │   ├── palabra/[strong].tsx # ficha de la palabra (hoja inferior)
+│   ├── asistente.tsx · buscar.tsx · notas.tsx · comparar/ · temas/ · planes/  # herramientas
 │   ├── cuenta.tsx           # entrar, crear cuenta, eliminar cuenta
 │   └── onboarding.tsx
 ├── src/components/          # Boton, Campo, Chip, Tarjeta, Estados, Pantalla, Icono, BarraPestanas
 ├── src/theme/tokens.ts      # colores (3 modos), tipografía, espaciado, radios (Fase 4)
 ├── src/data/                # libros y citas, lectura de datos con copia sin conexión, estudio, morfología
 ├── src/services/            # Supabase, sesión, recientes y guardados
+├── servidor/              # Worker de Cloudflare para el asistente (guarda la clave de Gemini)
 ├── supabase/schema.sql
 ├── assets/                  # ícono, splash, onboarding, estados vacíos, escenas (ver assets/README.md)
 ├── docs/                    # Fases 2, 4 y 5, prototipo navegable y capturas
