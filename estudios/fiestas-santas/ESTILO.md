@@ -25,11 +25,9 @@ No se cambia el contenido, la estructura ni la exégesis; se cambia la voz.
    dar énfasis sin explicar. Si se afirma que algo es notable, hay que decir por qué o quitarlo.
 9. **Lenguaje de informe**: «se observa», «se constata», «resulta evidente», «es preciso», «permite», «evidencia
    que», «en el marco de», «a nivel de». Fuera.
-10. **Referencias al autor en tercera persona.** El sitio publica bajo el nombre de Danilo, así que «las
-    presentaciones de Danilo», «las láminas de Danilo» quedan raras. Reemplazar por primera persona
-    («en mis presentaciones anteriores», «cuando preparé las láminas de esta fiesta») o neutro
-    («las presentaciones de esta serie»). Lo mismo en títulos de subsección y en notas de tablas
-    («a partir de las presentaciones de Danilo» → «a partir de mis presentaciones anteriores»).
+10. **Referencias al autor.** Ni «las presentaciones de Danilo» ni «mis presentaciones»: forma neutra
+    («la presentación anterior de la serie», «las láminas de esta serie»), también en títulos, tablas y notas
+    (decisión del 02-12-2026). Las preguntas de reflexión van en «nosotros». Sin tuteo ni «usted».
 
 ## Cómo suena una persona — SIEMPRE en registro académico
 
@@ -60,7 +58,7 @@ significa: un académico real escribiendo con su propia voz, no un generador. Po
   los `\label`, los `\input`, las rutas de imágenes, los `\fotolado`, los comandos de Beamer.
 - La estructura de secciones y de láminas (mismo número y mismo orden). Los títulos pueden ajustarse si suenan
   a máquina, pero sin perder lo que anuncian.
-- La extensión total: puede bajar hasta un 10–15 % por eliminar redundancias, nunca subir. No se añade contenido
+- La extensión total: la meta es unas 25 % menos palabras de prosa (02-12-2026), nunca subir. No se añade contenido
   nuevo ni se quita ningún argumento, cita o precisión.
 - Las «Precisiones» (distinción entre texto explícito y tradición) se conservan íntegras en su sentido.
 
