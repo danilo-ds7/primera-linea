@@ -66,7 +66,7 @@ LUGARES = [
    ["La identificación tradicional del cruce, desde la Septuaginta («mar Rojo»), es el extremo norte del golfo de Suez. Nm 33:10 llama Yam Suf a este golfo después del cruce."],
    "La ciudad de Suez, en la entrada sur del Canal, es el gran puerto del golfo."),
  L("bardawil", "Laguna de Bardawil", [31.15, 33.20], "biblico", "Norte del Sinaí, Egipto", [],
-   ["Laguna costera separada del Mediterráneo por una barra de arena (el Sirbonis de los autores clásicos). Eissfeldt y el curso de Tierras Bíblicas la proponen para el cruce, por su cercanía a Baal-zefón. Hoffmeier lo descarta: la barra de arena no unió la laguna con tierra firme hasta unos mil años después, y no tiene sitios del II milenio."],
+   ["Laguna costera separada del Mediterráneo por una barra de arena (el Sirbonis de los autores clásicos). Eissfeldt la propone para el cruce, por su cercanía a Baal-zefón. Hoffmeier lo descarta: la barra de arena no unió la laguna con tierra firme hasta unos mil años después, y no tiene sitios del II milenio."],
    "Es una reserva natural; sus pescadores sacan doradas y lubinas a través de pasos abiertos en la barra."),
  L("nuweiba", "Nuweiba", [28.975, 34.655], "hoy", "Sur del Sinaí, Egipto", [],
    ["La hipótesis que sitúa el Sinaí en Arabia (Jebel al-Lawz) pone el cruce en esta playa del golfo de Áqaba, a unos 1,6 km de profundidad máxima en el estrecho. La mayoría de los estudiosos no la acepta: el recorrido no encaja con Ex 13–15."],

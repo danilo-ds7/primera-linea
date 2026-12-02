@@ -409,3 +409,11 @@ DATA = {"events": EVENTS, "refs": REFS, "bands": BANDS, "glos": GLOS, "eranames"
         "geo_propio": 1, "pic_marcador": "carta", "era_comun": 1}
 if (AQUI / "mapa" / "geo.json").exists():   # geografía del Mediterráneo (scripts/lineas_geo.py), en vez de la del Levante
     DATA["geo"] = json.loads((AQUI / "mapa" / "geo.json").read_text(encoding="utf-8"))
+
+# Texto vigente (02-12-2026): después de humanizar y revisar la línea, el texto publicado se editó en el HTML.
+# texto_vigente.json es una copia exacta de su objeto DATA; si existe, reemplaza al DATA armado arriba, para
+# que volver a generar la línea (scripts/lineas_generar.py) no borre esos cambios. Para editar textos: cambiar
+# el HTML y volver a copiar su DATA aquí (o borrar este archivo y llevar los cambios a hitos.py y voces).
+_VIGENTE = AQUI / "texto_vigente.json"
+if _VIGENTE.exists():
+    DATA = json.loads(_VIGENTE.read_text(encoding="utf-8"))

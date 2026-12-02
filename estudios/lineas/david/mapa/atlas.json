@@ -1,5 +1,5 @@
 {
-"nota": "Pasajes bíblicos: traducción propia desde el texto hebreo (BHS). Los hallazgos se presentan como datos con su interpretación separada; las identificaciones discutidas se señalan como tales. Fuentes principales: la biblioteca de Conociendo (Garfinkel, Ganor y Hasel 2018; Hoffmeier 2008; Hillel 2006; Curso «Explorando la Tierra Bíblica de Israel»).",
+"nota": "Pasajes bíblicos: traducción propia desde el texto hebreo (BHS). Los hallazgos se presentan como datos con su interpretación separada; las identificaciones discutidas se señalan como tales. Fuentes principales: la biblioteca de Conociendo (Garfinkel, Ganor y Hasel 2018; Hoffmeier 2008; Hillel 2006).",
 "lugares": [
 {
 "id": "belen",
@@ -32,10 +32,6 @@
 ],
 "hoy": "Ciudad palestina de unos 30 000 habitantes, a 9 km al sur de Jerusalén. La basílica de la Natividad (s. IV, reconstruida por Justiniano) y la Tumba de Raquel marcan su memoria bíblica; los «campos de los pastores» se visitan en Beit Sahur.",
 "bib": [
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 8: Rut la moabita llega a Belén",
-"«¿Por qué Belén? Dos tipos de consideraciones: a corto plazo, geografía; a largo plazo, genealogía.» Judá es la convergencia de agricultores sedentarios y pastores; Belén está en la frontera entre ambos mundos."
-],
 [
 "Garfinkel, Ganor y Hasel (2018). In the Footsteps of King David. Thames & Hudson",
 "El valle de Ela «se origina en las cercanías de Belén» y domina la ruta que sube «a Hebrón, Belén y Jerusalén» (cap. 1)."
@@ -106,12 +102,7 @@
 "El Curso cuenta Ramá entre los santuarios israelitas anteriores a Jerusalén (1 Sam 9), con Silo, Mizpa, Gilgal y Nob."
 ],
 "hoy": "Er-Ram es una localidad palestina junto a la carretera Jerusalén–Ramala; Nebi Samwil, al oeste, es un parque nacional con la mezquita-tumba de Samuel y vistas sobre Gabaón.",
-"bib": [
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 12: David trae el arca a Jerusalén",
-"Lista de los «centros de culto israelitas antes de Jerusalén»: Silo, Mizpa, Gilgal, Ramá, Nob, Gabaón."
-]
-],
+"bib": [],
 "he": "הָרָמָה"
 },
 {
@@ -183,10 +174,6 @@
 ],
 "hoy": "Valle agrícola entre la carretera 38 y Beit Shemesh; el arroyo seco se cruza junto al cerro de Khirbet Qeiyafa, y la tradición cristiana sitúa una «tumba de Goliat» en Khirbet Hanut.",
 "bib": [
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 9: La batalla de David y Goliat — la Sefelá",
-"«El valle de Ela conecta la ciudad filistea de Gat con la ciudad judaíta de Belén… tiene sentido que la batalla hubiera ocurrido aquí.»"
-],
 [
 "Garfinkel, Ganor y Hasel (2018). In the Footsteps of King David. Thames & Hudson",
 "Cap. 1, «A boy with a sling»: geografía del relato; «before us is a soldier's tale, recounted at night by the light of a fire»."
@@ -536,12 +523,7 @@
 "Tell Zif, 7 km al sureste de Hebrón, nombrado en las asas lmlk del s. VIII como uno de los cuatro centros administrativos de Judá. El desierto de Zif es la estepa al este, con cuevas y mesetas de laderas empinadas: los «refugios» de 1 Sam 23:14."
 ],
 "hoy": "Tell junto a la carretera 60 al sur de Hebrón, con vistas al desierto de Judá.",
-"bib": [
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 10: David elude a Saúl en el desierto",
-"Diapositivas «Tel Zif» y «El desierto de Zif: cuevas para esconderse»; midbar = tierra adonde se guían los rebaños."
-]
-]
+"bib": []
 },
 {
 "id": "maon",
@@ -567,12 +549,7 @@
 "Tell Ma‘in, al sur de Zif; el Curso identifica la «roca de la separación» con el monte Holed. Cada ciudad del sur tenía su propio desierto: el de Maón y el de Zif."
 ],
 "hoy": "Aldea de Ma‘in sobre el tell, al borde del desierto.",
-"bib": [
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 10: David elude a Saúl en el desierto",
-"Sela Hamahlekot = «la roca de la división», identificada con el monte Holed; Maón = «morada»."
-]
-]
+"bib": []
 },
 {
 "id": "carmel",
@@ -631,10 +608,6 @@
 ],
 "hoy": "Reserva natural y kibutz; cascadas, íbices, la sinagoga bizantina con mosaico y el balneario del mar Muerto.",
 "bib": [
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 10: David elude a Saúl en el desierto",
-"Ein = fuente, Gedi = cabra montés; viñas y alheña de Cnt 1:14; diapositivas de las cascadas."
-],
 [
 "Hillel, D. (2006). The Natural History of the Bible. Columbia University Press",
 "Ein Gedi como ejemplo de manantial en pleno desierto (notas al cap. 6)."
@@ -730,12 +703,7 @@
 "Fue también el punto de partida de la batalla en que se perdió el arca (1 Sam 4)."
 ],
 "hoy": "Parque nacional Yarkon–Afek, con la fortaleza otomana sobre el tell.",
-"bib": [
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 13: La llanura costera y los filisteos",
-"Afec y el Camino del Mar."
-]
-]
+"bib": []
 },
 {
 "id": "gezer",
@@ -802,10 +770,6 @@
 [
 "Hoffmeier, J. K. (2008). Arqueología de la Biblia. San Pablo",
 "Cap. 7: «David empezó reinando desde Hebrón, en el centro de Judá, con el apoyo de su propia tribu»."
-],
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 8: Rut la moabita llega a Belén",
-"Diapositivas «Tel Rumeida, Hebrón» y «Hebrón, primera capital de David»."
 ]
 ],
 "he": "חֶבְרוֹן"
@@ -872,10 +836,6 @@
 [
 "Garfinkel, Ganor y Hasel (2018). In the Footsteps of King David. Thames & Hudson",
 "Cap. 7: Quiriat-jearim como posible centro intermedio entre Jerusalén y Qeiyafa."
-],
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 12: David trae el arca a Jerusalén",
-"Itinerario del arca en diez estaciones."
 ]
 ]
 },
@@ -910,10 +870,6 @@
 ],
 "hoy": "Parque arqueológico «Ciudad de David» en Silwan, con el Área G (Estructura escalonada), el pozo de Warren, el túnel de Ezequías y el estanque de Siloé; también los Muros Anchos y el Ofel junto al monte del Templo.",
 "bib": [
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 11: David conquista la fortaleza de Sión",
-"Cinco razones para elegir Jerusalén: central, neutral, segura, habitable y sagrada; «sitio de dos tronos» (Sal 132; 122:5)."
-],
 [
 "Garfinkel, Ganor y Hasel (2018). In the Footsteps of King David. Thames & Hudson",
 "Cap. 2, pp. 29–30: Estructura escalonada, Gran Estructura de Piedra y Ofel; «no es posible decir inequívocamente que se haya descubierto en Jerusalén un edificio monumental del tiempo de David»."
@@ -958,10 +914,6 @@
 [
 "Hillel, D. (2006). The Natural History of the Bible. Columbia University Press",
 "Cap. 9, p. 184 y nota 11 (Gill 1991; Reich y Shukron 2002)."
-],
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 11: David conquista la fortaleza de Sión",
-"Sistema de agua cananeo: piscina de la Torre sobre la fuente de Gihón, c. 1800 a. e. c.; sentidos de tsinnor."
 ]
 ],
 "he": "גִּיחוֹן"
@@ -997,10 +949,6 @@
 ],
 "hoy": "Explanada de las Mezquitas (Haram esh-Sharif) con el Domo de la Roca (691) y Al-Aqsa; el Muro Occidental es el muro de contención herodiano. El Proyecto de Cribado del monte del Templo recupera hallazgos del relleno.",
 "bib": [
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 12: David trae el arca a Jerusalén",
-"Monte del Templo = Moriah; goren = era (Os 13:3); templo tripartito comparado con Ain Dara; dedicación «960 a. C.»."
-],
 [
 "Garfinkel, Ganor y Hasel (2018). In the Footsteps of King David. Thames & Hudson",
 "Cap. 8: las maquetas de Qeiyafa y los términos técnicos de 1 R 6–7."
@@ -1064,12 +1012,7 @@
 "La cuesta que sube desde el Cedrón al este de la ciudad, camino de Jericó y del Jordán: la ruta de la huida. En la cima estaba el lugar «donde se adoraba a Dios» (2 Sam 15:32). El «sepulcro de Absalón» del valle del Cedrón es un monumento herodiano, no el de 2 Sam 18:18."
 ],
 "hoy": "Mirador clásico sobre la Ciudad Vieja, con el cementerio judío, Getsemaní y las iglesias de la cima.",
-"bib": [
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 11: David conquista la fortaleza de Sión",
-"Topografía: monte de los Olivos a 835 m, la «silla de Jerusalén»."
-]
-]
+"bib": []
 },
 {
 "id": "bahurim",
@@ -1153,12 +1096,7 @@
 "Excavado por la expedición danesa (1926–1932) y por Finkelstein (1981–1984): asentamiento del Hierro I con almacenes y destrucción por fuego a mediados del s. XI, atribuida a los filisteos tras Eben-ezer. Excavaciones recientes (Stripling) buscan el emplazamiento del tabernáculo."
 ],
 "hoy": "Parque arqueológico Tel Shiloh con centro de visitantes.",
-"bib": [
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 12: David trae el arca a Jerusalén",
-"Silo, primera estación del itinerario del arca."
-]
-]
+"bib": []
 },
 {
 "id": "jezreel",
@@ -1180,12 +1118,7 @@
 "Tel Jezreel, en el borde sureste del valle, con la fuente de Ein Jezreel al pie; excavado por Ussishkin y Woodhead (1990–1996): recinto real de los omridas (s. IX)."
 ],
 "hoy": "Tell junto al kibutz Yizre'el, con la fuente y vistas a Gilboa.",
-"bib": [
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 7: Débora, Barac y Jael en el valle de Jezreel",
-"Las ciudades importantes están en el borde del valle; la fuente de Jezreel = Ein Yizrael."
-]
-]
+"bib": []
 },
 {
 "id": "sunem",
@@ -1207,12 +1140,7 @@
 "Aldea al pie del monte Moré, frente a Gilboa a través del valle; también la ciudad de la sunamita de Eliseo (2 R 4)."
 ],
 "hoy": "Aldea árabe de Sulam, junto a Afula.",
-"bib": [
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 7: Débora, Barac y Jael en el valle de Jezreel",
-"1 Sam 28:3–7: filisteos en Sunem, Israel en Gilboa."
-]
-]
+"bib": []
 },
 {
 "id": "endor",
@@ -1363,10 +1291,6 @@
 "hoy": "Cerros sobre el río Zarqa (Jaboc), en Jordania, con restos helenísticos.",
 "bib": [
 [
-"Curso «Explorando la Tierra Bíblica de Israel», clase 11: David conquista la fortaleza de Sión",
-"«Dos reinos antes de la monarquía unida»: Mahanaim, capital del norte; Hebrón, del sur."
-],
-[
 "Garfinkel, Ganor y Hasel (2018). In the Footsteps of King David. Thames & Hudson",
 "Cap. 7: los duales Majanaim, Beerotaim, Saaraim."
 ]
@@ -1424,12 +1348,7 @@
 "Los vados de la llanura de Jericó (Adam/Damiya al norte, los vados de Gilgal al sur) son el paso natural entre Jerusalén y Galaad; aquí cruzó Josué y aquí Judá recibió a David."
 ],
 "hoy": "Zona de Qasr el-Yahud (lugar del bautismo) y el puente Allenby.",
-"bib": [
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 11: David conquista la fortaleza de Sión",
-"Ruta E–O: Rabá-Amón → Jericó → Jerusalén → Jafa."
-]
-]
+"bib": []
 },
 {
 "id": "abel",
@@ -1488,10 +1407,6 @@
 [
 "Hoffmeier, J. K. (2008). Arqueología de la Biblia. San Pablo",
 "Cap. 7, «La dinastía de David»: «si David solo hubiera sido un cacique sin importancia, los monarcas posteriores no habrían mencionado su nombre de una manera tan honorífica»."
-],
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 11: David conquista la fortaleza de Sión",
-"Estela de Tel Dan, «Casa de David», única mención a David fuera de la Biblia."
 ]
 ]
 },
@@ -1520,10 +1435,6 @@
 [
 "Hillel, D. (2006). The Natural History of the Bible. Columbia University Press",
 "Cap. 8, «The Maritime Domain», pp. 171–173: cedros, balsas por mar y el pago en trigo y aceite."
-],
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 21: Tiro y Sidón",
-"«Tiro: aliado de David y Salomón» (2 Sam 5:11–12; 1 R 5:1)."
 ]
 ]
 },
@@ -1606,12 +1517,7 @@
 "Dt 3:11 recordaba aquí «la cama de hierro de Og»."
 ],
 "hoy": "Ciudadela de Amán con el Museo Arqueológico de Jordania.",
-"bib": [
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 5: Transjordania",
-"Dt 3:11: la cama de hierro de Og en Rabá; Rabá-Amón como extremo de la ruta E–O."
-]
-]
+"bib": []
 },
 {
 "id": "gesur",
@@ -1664,10 +1570,6 @@
 [
 "MacArthur, J. Biblia de Estudio MacArthur",
 "Nota a 1 Sam 22:3–4."
-],
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 8: Rut la moabita llega a Belén",
-"Moab como refugio de los padres de David."
 ]
 ]
 },
@@ -1908,10 +1810,6 @@
 "site": "ela",
 "bib": [
 [
-"Curso «Explorando la Tierra Bíblica de Israel», clase 9: La batalla de David y Goliat — la Sefelá",
-"El valle de Ela conecta Gat con Belén."
-],
-[
 "Garfinkel, Ganor y Hasel (2018). In the Footsteps of King David. Thames & Hudson",
 "Cap. 1: «la ruta principal de la llanura costera a la montaña»."
 ]
@@ -2104,12 +2002,7 @@
 ]
 ],
 "site": "moab_mizpa",
-"bib": [
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 8: Rut la moabita llega a Belén",
-"Moab como refugio de los padres de David."
-]
-]
+"bib": []
 },
 {
 "n": 8,
@@ -2195,12 +2088,7 @@
 ]
 ],
 "site": "maon",
-"bib": [
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 10: David elude a Saúl en el desierto",
-"Los refugios del desierto: mesetas con laderas empinadas."
-]
-]
+"bib": []
 },
 {
 "n": 10,
@@ -2232,12 +2120,7 @@
 ]
 ],
 "site": "engadi",
-"bib": [
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 10: David elude a Saúl en el desierto",
-"Caída de 1200 m en 22 km; wadis como cañones individuales."
-]
-]
+"bib": []
 },
 {
 "n": 11,
@@ -2465,10 +2348,6 @@
 "site": "jerusalen",
 "bib": [
 [
-"Curso «Explorando la Tierra Bíblica de Israel», clase 11: David conquista la fortaleza de Sión",
-"Cinco razones para elegir Jerusalén."
-],
-[
 "Garfinkel, Ganor y Hasel (2018). In the Footsteps of King David. Thames & Hudson",
 "Cap. 2: Estructura escalonada y Gran Estructura de Piedra."
 ]
@@ -2504,12 +2383,7 @@
 ]
 ],
 "site": "quiriat",
-"bib": [
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 12: David trae el arca a Jerusalén",
-"Itinerario del arca; Obed-edom geteo como levita portero."
-]
-]
+"bib": []
 },
 {
 "n": 18,
@@ -2557,12 +2431,7 @@
 ]
 ],
 "site": "mahanaim",
-"bib": [
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 11: David conquista la fortaleza de Sión",
-"Mahanaim, en Galaad, junto al Jaboc."
-]
-]
+"bib": []
 },
 {
 "n": 19,
@@ -2645,10 +2514,6 @@
 ],
 "site": "moriah",
 "bib": [
-[
-"Curso «Explorando la Tierra Bíblica de Israel», clase 12: David trae el arca a Jerusalén",
-"Monte del Templo = Moriah; la era de Ornán."
-],
 [
 "Kelley, J. L. (2019). The Church of the Holy Sepulchre. Archaeopress",
 "El traslado del nombre Sion a la colina occidental."

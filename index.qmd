@@ -325,7 +325,7 @@ Para compartir un estudio, comentar un pasaje o invitarme a tu comunidad.
 </div>
 <div class="chans">
 <div class="chan"><span>Instagram</span><span class="v"><a href="https://www.instagram.com/danilo_gomez_correa/">&#64;danilo_gomez_correa</a></span></div>
-<div class="chan"><span>Correo</span><span class="v">tu-correo@ejemplo.com</span></div>
+<div class="chan"><span>Correo</span><span class="v"><a href="mailto:danilogomezcorrea@gmail.com">danilogomezcorrea@gmail.com</a></span></div>
 </div>
 :::
 ::::

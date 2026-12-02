@@ -147,7 +147,6 @@ FUENTES = {
  "hoffmeier97": F("Hoffmeier, Israel in Egypt", 1, "Primera parte del trabajo de Hoffmeier: la estancia en Egipto y el éxodo a la luz de la egiptología (nombres, oficios, geografía del delta oriental).", "Hoffmeier, J. K. (1997). Israel in Egypt: The evidence for the authenticity of the Exodus tradition. Oxford University Press."),
  "baker": F("Baker, Trasfondo arqueológico del santuario", 7, "Tesis doctoral sobre el tabernáculo. Compara la Morada con el campamento de Ramsés II en Qadesh y con los santuarios portátiles egipcios; concluye que el diseño refleja el Egipto del Imperio Nuevo. Es una lectura apologética, que expone también la datación temprana y la tardía.", "Baker, L. S., Jr. (2019). Archaeological backgrounds of the sanctuary [Tesis doctoral, Andrews University]."),
  "hillel": F("Hillel, Historia natural de la Biblia", 6, "Lectura ambiental y naturalista de la Biblia hebrea. Explica plagas, cruce del mar, codornices y agua de la roca con fenómenos naturales; es escéptico sobre las cifras y sobre el maná. Se usa para el medio físico, separando sus datos de sus conjeturas.", "Hillel, D. (2006). The natural history of the Bible: An environmental exploration of the Hebrew scriptures. Columbia University Press."),
- "curso": F("Curso «Explorando la Tierra Bíblica de Israel»", 0, "Curso de geografía bíblica (clases 4 y 5: la narración del Éxodo, de Egipto a Cades y de Cades al monte Nebo). Presenta las dos fechas del éxodo y varias rutas, y prefiere la laguna de Bardawil para el cruce.", "Curso «Explorando la Tierra Bíblica de Israel» [Apuntes de clase, clases 4 y 5]. (s. f.)."),
  "kitchen": F("Kitchen, Fiabilidad del AT", 0, "Kitchen reúne datos egipcios (precio de esclavos, nombres, tratados, el tabernáculo) a favor de un trasfondo del II milenio para el éxodo, que él fecha en el s. XIII.", "Kitchen, K. A. (2003). On the reliability of the Old Testament. Eerdmans."),
  "bietak": F("Bietak, Avaris", 1, "Manfred Bietak excavó Tell el-Dab‘a desde 1966: la Avaris de los hicsos, con población de origen cananeo, y después Perunefer, puerto y base militar de la dinastía XVIII. Junto a ella, en Qantir, estuvo Pi-Ramsés.", "Bietak, M. (1996). Avaris, the capital of the Hyksos: Recent excavations at Tell el-Dab‘a. British Museum Press."),
  "hayes": F("Hayes, Papiro Brooklyn 35.1446", 1, "Lista de sirvientes de una casa egipcia (c. 1800–1740 a. e. c.) con unos cuarenta nombres semitas. Entre las mujeres figura una Šp-ra, que Albright relacionó con Sifrá (Ex 1:15). Es un dato de época anterior que muestra nombres semitas en Egipto, no una mención de la partera.", "Hayes, W. C. (1955). A papyrus of the late Middle Kingdom in the Brooklyn Museum (Papyrus Brooklyn 35.1446). The Brooklyn Museum."),
@@ -232,7 +231,7 @@ SITES = {
  "timsah": [30.565, 32.29, "Lago Timsah", "Lago del istmo de Suez, junto a Ismailía; candidato antiguo al cruce del mar."],
  "amargos": [30.33, 32.38, "Lagos Amargos", "Gran y Pequeño Lago Amargo, hoy atravesados por el Canal de Suez; candidato al cruce (Hillel)."],
  "golfosuez": [29.93, 32.56, "Golfo de Suez", "Extremo norte del golfo de Suez, junto a la ciudad de Suez; candidato tradicional al cruce."],
- "bardawil": [31.15, 33.20, "Lago Bardawil", "Laguna costera del norte del Sinaí (Sirbonis), separada del mar por una barra de arena; candidato al cruce (Eissfeldt; el curso de Tierras Bíblicas)."],
+ "bardawil": [31.15, 33.20, "Lago Bardawil", "Laguna costera del norte del Sinaí (Sirbonis), separada del mar por una barra de arena; candidato al cruce (Eissfeldt)."],
  "nuweiba": [28.975, 34.655, "Nuweiba", "Playa del golfo de Áqaba; la hipótesis que sitúa el Sinaí en Arabia (Jebel al-Lawz) pone allí el cruce."],
  "mara": [29.876, 32.648, "Mara", "‘Ayun Musa («fuentes de Moisés»), al sureste de Suez: una de las propuestas para Mara; otras son Bir el-Mura y ‘Ain Hawara."],
  "elim": [29.27, 32.98, "Elim", "Wadi Gharandel, oasis de palmeras en la costa occidental del Sinaí: identificación tradicional. Ubicación aproximada."],
@@ -347,3 +346,11 @@ for nombre, d in (("voces.json", VOCES), ("bib_atlas.json", BIB)):   # copia de 
 DATA = {"events": EVENTS, "refs": REFS, "bands": BANDS, "glos": GLOS, "eranames": ERAS, "sites": SITES, "altars": ALTARS,
         "labw": LABW, "portada_spec": META["portada_spec"], "tikz_colores": META["tikz_colores"],
         "portada_tres": [[c, a, l, t, ids[k]] for c, a, l, t, k in META["portada_tres"]], "portada_cap": META["portada_cap"]}
+
+# Texto vigente (02-12-2026): después de humanizar y revisar la línea, el texto publicado se editó en el HTML.
+# texto_vigente.json es una copia exacta de su objeto DATA; si existe, reemplaza al DATA armado arriba, para
+# que volver a generar la línea (scripts/lineas_generar.py) no borre esos cambios. Para editar textos: cambiar
+# el HTML y volver a copiar su DATA aquí (o borrar este archivo y llevar los cambios a hitos.py y voces).
+_VIGENTE = AQUI / "texto_vigente.json"
+if _VIGENTE.exists():
+    DATA = json.loads(_VIGENTE.read_text(encoding="utf-8"))

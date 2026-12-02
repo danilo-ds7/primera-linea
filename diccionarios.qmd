@@ -1,13 +1,13 @@
 ---
 title: "Diccionarios bíblicos"
-subtitle: "Busca un tema y lee el artículo de cada diccionario, en español o en el inglés original."
+subtitle: "Cada tema con el artículo de cada diccionario, en español o en el inglés original."
 ---
 
 ```{=html}
 <div class="dt">
   <label class="dt-buscar">
     <span class="visually-hidden">Buscar un tema</span>
-    <input id="dt-q" type="search" placeholder="Busca un tema: Pascua, templo, Jericó, misericordia…" autocomplete="off">
+    <input id="dt-q" type="search" placeholder="Buscar un tema: Pascua, templo, Jericó, misericordia…" autocomplete="off">
   </label>
   <p class="dt-nota" id="dt-estado">Cargando el índice…</p>
   <div class="dt-res" id="dt-res" role="list"></div>
@@ -50,7 +50,7 @@ subtitle: "Busca un tema y lee el artículo de cada diccionario, en español o e
   var q=document.getElementById("dt-q"), res=document.getElementById("dt-res"), est=document.getElementById("dt-estado"), art=document.getElementById("dt-art");
   function buscar(){
     var t=norm(q.value.trim()); res.textContent=""; art.hidden=true; res.hidden=false;
-    if(!I) return; if(t.length<2){ est.textContent=I.indice.length+" artículos traducidos. Escribe al menos dos letras."; return; }
+    if(!I) return; if(t.length<2){ est.textContent=I.indice.length+" artículos traducidos. La búsqueda empieza con dos letras."; return; }
     var grupos={};
     I.indice.forEach(function(x){ var es=norm(x[2]), en=norm(x[1]); if(es.indexOf(t)>=0||en.indexOf(t)>=0){ var k=x[2].toUpperCase(); (grupos[k]=grupos[k]||[]).push(x); } });
     var ks=Object.keys(grupos).sort(function(a,b){ var A=norm(a).indexOf(t)===0, B=norm(b).indexOf(t)===0; return (B-A)||a.localeCompare(b,"es"); }).slice(0,60);

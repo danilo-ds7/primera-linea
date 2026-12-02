@@ -103,8 +103,6 @@ rep("center:[38,33],zoom:5", f"center:{json.dumps(META['atlas_centro'])},zoom:5"
 rep("ATL.ev={bbox:[29.4,37.6,30.8,47.2],viaje:1}", f"ATL.ev={{bbox:{json.dumps(META['atlas_bbox'])},viaje:1}}")
 rep("en unos cien años de vida en camino.", META["tramos_total"])
 rep("nota:'Ruta alternativa por el Éufrates, Carquemis, Alepo y el valle del Orontes.'", "nota:t.altnota||'Ruta alternativa.'")
-rep("<p class=\"pp-cit\" style=\"padding:0 14px 12px\">— Curso «Explorando la Tierra Bíblica de Israel»</p>",
-    "<p class=\"pp-cit\" style=\"padding:0 14px 12px\">— ${esc(r.fuente||'Curso «Explorando la Tierra Bíblica de Israel»')}</p>")
 rep("${A?'Altar de Abraham':'Lugar'}", f"${{A?'{META['altar_rotulo']}':'Lugar'}}")
 # rótulos de mapa propios de la línea (golfos, desiertos, pueblos) en los mapas SVG de respaldo
 rep("const LAB_W=[", "const LAB_W=[...(DATA.labw||[]),")

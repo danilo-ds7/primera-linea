@@ -511,7 +511,7 @@ def lamina_corte(m):
         A(f"\\node[text=ink,font=\\scshape\\fontsize{{6.8}}{{7.5}}\\selectfont,anchor=south] at ({x},{Y2(h)+.08:.2f}) {{{t}}};")
     A(f"\\filldraw[fill=land2,draw=earth,line width=.4pt] (11.3,{Y2(745):.2f}) rectangle (11.7,{Y2(745)+.12:.2f}) (11.35,{Y2(745)+.12:.2f}) rectangle (11.65,{Y2(745)+.22:.2f}); \\fill[terra] (11.5,{Y2(745)+.22:.2f}) .. controls (11.62,{Y2(745)+.36:.2f}) .. (11.5,{Y2(745)+.5:.2f}) .. controls (11.38,{Y2(745)+.36:.2f}) .. cycle; \\node[text=terra,font=\\itshape\\fontsize{{6}}{{6.5}}\\selectfont,anchor=north] at (11.5,{Y2(745)-.08:.2f}) {{altar de David (2 Sam 24:25)}};")
     A(f"\\node[text=muted,font=\\fontsize{{6}}{{6.5}}\\selectfont,anchor=west] at (.6,{y1-.15}) {{S}}; \\node[text=muted,font=\\fontsize{{6}}{{6.5}}\\selectfont,anchor=east] at (14.4,{y1-.15}) {{N}};")
-    A("\\node[text=muted,font=\\itshape\\fontsize{6.3}{7}\\selectfont,anchor=south west] at (.45,.2) {Elaboración propia a partir de Hillel (2006), Garfinkel–Ganor–Hasel (2018) y el Curso Tierras Bíblicas, clases 11–12.};")
+    A("\\node[text=muted,font=\\itshape\\fontsize{6.3}{7}\\selectfont,anchor=south west] at (.45,.2) {Elaboración propia a partir de Hillel (2006) y Garfinkel–Ganor–Hasel (2018).};")
     A("\\end{tikzpicture}")
     return "\n".join(L), round(W / H, 4)
 
