@@ -218,8 +218,9 @@
   function ver(q) {
     raiz = raiz || $("mineria");
     if (!raiz) return;
-    ["inicio", "pasaje", "estudio", "comparar"].forEach(function (id) { var x = $(id); if (x) x.hidden = true; });
+    ["inicio", "pasaje", "estudio", "comparar", "asistente"].forEach(function (id) { var x = $(id); if (x) x.hidden = true; });
     var vol = $("volver"); if (vol) vol.hidden = true;
+    var va = $("v-asistente"); if (va) va.setAttribute("aria-selected", "false"); document.body.classList.remove("as-view");
     ["v-estudio", "v-comparar"].forEach(function (id) { var x = $(id); if (x) x.setAttribute("aria-selected", "false"); });
     $("v-mineria").setAttribute("aria-selected", "true");
     document.body.classList.remove("home-view", "cmp-view"); document.body.classList.add("min-view");

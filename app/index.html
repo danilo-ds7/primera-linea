@@ -10,6 +10,7 @@
 <meta name="theme-color" content="#0f1422" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="mineria.css">
+<link rel="stylesheet" href="asistente.css">
 <link rel="icon" href="iconos/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="iconos/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -268,7 +269,7 @@ main,.sec,.search,.hero,.lineas,.linea{grid-template-columns:minmax(0,1fr)}
 
 /* Pestañas principales: Estudio / Comparación */
 .vistas-in{max-width:760px;margin-inline:auto;padding:12px max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
-.vistas{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:4px;max-width:520px}
+.vistas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:4px;max-width:520px}
 .vistas button{border:0;background:transparent;border-radius:10px;min-height:38px;font-weight:700;font-size:.9rem;color:var(--muted)}
 .vistas button[aria-selected="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
 @media (min-width:1100px){.vistas-in{max-width:760px}}
@@ -716,6 +717,7 @@ details.acc > .in{padding:0 16px 16px;display:grid;gap:10px}
     <button type="button" role="tab" id="v-estudio" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg><span>Estudio</span></button>
     <button type="button" role="tab" id="v-comparar" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg><span>Comparación<span class="lg"> filológica</span></span></button>
     <button type="button" role="tab" id="v-mineria" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="7" r="2.2"/><circle cx="12" cy="17" r="2.6"/><path d="M8 7h7.8M7.2 7.8l3.7 7.2M16.9 9l-3.6 6"/></svg><span>Análisis</span></button>
+    <button type="button" role="tab" id="v-asistente" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg><span>Preguntar</span></button>
   </div>
 </div>
 
@@ -740,6 +742,7 @@ details.acc > .in{padding:0 16px 16px;display:grid;gap:10px}
       <button type="button" data-a="elegir"><span class="bub"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>Elegir</button>
       <button type="button" data-a="comparar"><span class="bub"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg></span>Comparar</button>
       <button type="button" data-a="mineria"><span class="bub"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="7" r="2.2"/><circle cx="12" cy="17" r="2.6"/><path d="M8 7h7.8M7.2 7.8l3.7 7.2M16.9 9l-3.6 6"/></svg></span>Análisis</button>
+      <button type="button" data-a="preguntar"><span class="bub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/></svg></span>Preguntar</button>
       <a href="../diccionarios.html" data-a="dic"><span class="bub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M9 8h5M9 12h5"/></svg></span>Léxicos</a>
       <a href="../index.html" data-a="sitio"><span class="bub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></span>Sitio</a>
     </nav>
@@ -895,6 +898,8 @@ details.acc > .in{padding:0 16px 16px;display:grid;gap:10px}
   </section>
   <!-- Análisis: minería de texto (mineria.js) -->
   <section id="mineria" hidden aria-label="Análisis"></section>
+  <!-- Preguntar: asistente de estudio con IA (asistente.js) -->
+  <section id="asistente" hidden aria-label="Asistente de estudio"></section>
 </main>
 <p class="toast" id="toast" role="status" hidden></p>
 
@@ -902,6 +907,7 @@ details.acc > .in{padding:0 16px 16px;display:grid;gap:10px}
 <script src="diccionarios.js"></script>
 <script src="mineria-core.js"></script>
 <script src="mineria.js"></script>
+<script src="asistente.js"></script>
 <script>
 (function(){
   var KEYS = ["historico","filologico","teologico","literario"];
@@ -1450,6 +1456,7 @@ details.acc > .in{padding:0 16px 16px;display:grid;gap:10px}
   function ruta(){
     var id=(location.hash||"").replace(/^#/,"");
     if(id==="comparar"){ verComparar(); return; }
+    if(/^preguntar(\/|$)/.test(id)){ if(window.YadaAsistente) window.YadaAsistente.ver(id.length>10?decodeURIComponent(id.slice(10)):null); return; }
     if(/^analisis(\/|$)/.test(id)){ if(window.YadaMineria) window.YadaMineria.ver(id.length>9?decodeURIComponent(id.slice(9)):null); return; }
     if(/^e\//.test(id)){ var ref=decodeURIComponent(id.slice(2)); if(state.est && state.est.L && refPasaje(state.est)===ref){ verPantalla("pasaje"); } else { estudiar(ref); } return; }
     verInicio();
@@ -2125,7 +2132,9 @@ details.acc > .in{padding:0 16px 16px;display:grid;gap:10px}
     $("v-estudio").setAttribute("aria-selected", v==="estudio"?"true":"false");
     $("v-comparar").setAttribute("aria-selected", v==="comparar"?"true":"false");
     $("v-mineria").setAttribute("aria-selected", v==="mineria"?"true":"false");
+    var va=$("v-asistente"); if(va) va.setAttribute("aria-selected", v==="asistente"?"true":"false");
     if(v!=="mineria"){ $("mineria").hidden=true; document.body.classList.remove("min-view"); }
+    if(v!=="asistente" && $("asistente")){ $("asistente").hidden=true; document.body.classList.remove("as-view"); }
   }
   function verComparar(){
     marcarVista("comparar");
