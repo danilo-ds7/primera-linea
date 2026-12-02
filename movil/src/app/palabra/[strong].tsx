@@ -104,6 +104,8 @@ export default function Palabra() {
             <Texto v="etiqueta" tono="tinta3">Strong (1890), dominio público. Traducción al español de Conociendo.</Texto>
           </View>
 
+          {strong ? <Boton tipo="secundario" icono="chispa" texto="Preguntar a la IA sobre esta palabra" onPress={() => { const q = `¿Qué significa ${f.e.l ?? strong} (${f.e.x ?? ''}, ${strong}) y cómo se usa en toda la Biblia?`; router.back(); setTimeout(() => router.push({ pathname: '/asistente', params: { pregunta: q } }), 250); }} /> : null}
+
           {strong ? <Usos strong={strong} onCita={(x) => { router.back(); setTimeout(() => router.push(`/pasaje/${encodeURIComponent(x)}`), 250); }} /> : null}
         </>
       ) : null}

@@ -38,6 +38,16 @@ Sin esto la app funciona como invitado y guarda todo en el teléfono.
 
 Así la clave queda dentro de la app: sirve para probar en Expo Go, no para publicar. **Para publicar**, la clave va en el servidor intermedio de [`servidor/`](servidor/asistente-worker.js) (Cloudflare Workers, gratis): `npx wrangler login`, `npx wrangler secret put GEMINI_KEY`, `npx wrangler deploy`; la dirección que entrega va en `EXPO_PUBLIC_ASISTENTE_URL` y se borra `EXPO_PUBLIC_GEMINI_KEY`. El modelo se cambia con `EXPO_PUBLIC_GEMINI_MODELO` (por defecto `gemini-flash-latest`). En el nivel gratuito, Google puede usar las consultas para mejorar sus productos.
 
+## Asistente de estudio (IA)
+
+Inspirado en el Asistente de Estudio de Logos, con las fuentes y el método de Conociendo (`src/app/asistente.tsx`, `src/services/investigacion.ts`):
+
+- **Modo estudio:** la app recupera de sus datos lo que toca la pregunta (pasaje abierto, versículos de la RV1909, término del original por Strong o transliteración, diccionarios temáticos, paralelos del TSK) y la IA responde solo con eso, citando [F1], [F2]…
+- **Modo investigación:** la IA arma un plan (palabras clave, pasajes, números Strong, temas), la app consulta esas fuentes y la IA responde por secciones; si las fuentes discrepan, las pone lado a lado con el texto bíblico como criterio.
+- **Fuentes elegibles:** Biblia RV1909, Original y léxicos, Diccionarios, Paralelos (TSK).
+- Cada respuesta muestra el plan, las **fuentes consultadas** (tocables) y las **citas bíblicas como botones**. Historial «Reciente» / «Nuevo» guardado en el teléfono, y «Compartir».
+- La ficha de cada palabra tiene «Preguntar a la IA sobre esta palabra».
+
 ## Herramientas de estudio (tipo Logos)
 
 Pestaña **Herramientas** y barra de cada pasaje:
