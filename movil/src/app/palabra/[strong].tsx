@@ -101,7 +101,7 @@ export default function Palabra() {
                 {dic === 'es' ? f.es ?? 'Aún no hay traducción al español de esta entrada.' : dic === 'en' ? f.e.df ?? '—' : f.e.dv ?? '—'}
               </Texto>
             </View>
-            <Texto v="etiqueta" tono="tinta3">Strong (1890), dominio público. Traducción al español de Yada.</Texto>
+            <Texto v="etiqueta" tono="tinta3">Strong (1890), dominio público. Traducción al español de Conociendo.</Texto>
           </View>
 
           {strong ? <Usos strong={strong} onCita={(x) => { router.back(); setTimeout(() => router.push(`/pasaje/${encodeURIComponent(x)}`), 250); }} /> : null}

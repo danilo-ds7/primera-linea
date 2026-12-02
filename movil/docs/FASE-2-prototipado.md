@@ -1,6 +1,6 @@
 # Fase 2 · Prototipado UX
 
-La Fase 1 (4 W, empatía, viaje del usuario, matriz impacto × esfuerzo, historias y pitch) está en el documento «Diseño app Yada · Lector — Bloque 1 Descubrir». Esta fase lleva esas historias a pantallas.
+La Fase 1 (4 W, empatía, viaje del usuario, matriz impacto × esfuerzo, historias y pitch) está en el documento «Diseño app Conociendo · Lector — Bloque 1 Descubrir». Esta fase lleva esas historias a pantallas.
 
 ## 2.1 Arquitectura de la información
 
@@ -34,7 +34,7 @@ Flujos críticos:
 | Pantalla | De arriba hacia abajo | Acción principal |
 | --- | --- | --- |
 | Onboarding | Logo y «Saltar» · ilustración · título y beneficio · puntos · botón | Siguiente / Comenzar |
-| Inicio | Saludo y buscar · portada Yada · versículo del día · 4 accesos · continuar estudio · recientes | Estudiar el versículo del día |
+| Inicio | Saludo y buscar · portada Conociendo · versículo del día · 4 accesos · continuar estudio · recientes | Estudiar el versículo del día |
 | Estudiar | Pregunta · buscador · botón · ejemplos · libro y capítulo · recientes | Estudiar la cita |
 | Pasaje | Volver, guardar, compartir · cita grande · Español/Original y anterior/siguiente · texto · cuatro miradas · lectura · paralelos | Tocar palabra o lectura |
 | Palabra | Cerrar · lema grande y número · forma · cómo traduce RV · origen y raíz · diccionario en pestañas | Ver la raíz |
@@ -49,7 +49,7 @@ INICIO                              PASAJE                              PALABRA 
 ┌──────────────────────────────┐    ┌──────────────────────────────┐    ┌──────────────────────────────┐
 │ Buenas noches          (🔍)  │    │ (←)                (🔖)(⇪)  │    │ FICHA DE LA PALABRA     (✕) │
 │                              │    │ LEVÍTICO · CAP. 23           │    │ ┌──────────────────────────┐ │
-│            Yada              │    │ Levítico 23:4                │    │ │ מוֹעֵד   môwʻêd           │ │
+│            Conociendo              │    │ Levítico 23:4                │    │ │ מוֹעֵד   môwʻêd           │ │
 │            יָדַע              │    │ Ley narrativa · RV1909       │    │ │          [H4150][223 v.] │ │
 │ Conociendo al Dios de la B.  │    │ [Español][Hebreo]    (←)(→)  │    │ └──────────────────────────┘ │
 │ ┌──────────────────────────┐ │    │ ┌──────────────────────────┐ │    │ FORMA GRAMATICAL             │

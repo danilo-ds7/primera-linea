@@ -1,4 +1,4 @@
-// Genera los assets de la app móvil Yada · Lector (Fase 3) en el mismo estilo de las escenas de la app web.
+// Genera los assets de la app móvil Conociendo · Lector (Fase 3) en el mismo estilo de las escenas de la app web.
 const { chromium } = require('playwright');
 const path = require('path');
 const OUT = process.argv[2];
@@ -95,7 +95,7 @@ const emptyRed = ilus600(`
   <path d="M120 130l160 170" stroke="${C.clay}" stroke-width="12" stroke-linecap="round"/>`);
 
 const logo = (color) => `<div style="width:1200px;height:400px;display:flex;align-items:center;justify-content:center;gap:40px;font-family:'Instrument Serif',serif;color:${color}">
-  <span style="font-size:260px;line-height:1">Yada</span><span lang="he" style="font-family:'Noto Serif Hebrew',serif;font-size:120px;color:${color === '#ffffff' ? '#f3d69c' : '#a8771f'}">יָדַע</span></div>`;
+  <span style="font-size:260px;line-height:1">Conociendo</span><span lang="he" style="font-family:'Noto Serif Hebrew',serif;font-size:120px;color:${color === '#ffffff' ? '#f3d69c' : '#a8771f'}">יָדַע</span></div>`;
 
 (async () => {
   const b = await chromium.launch();

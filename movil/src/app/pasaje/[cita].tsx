@@ -80,7 +80,7 @@ export default function Pasaje() {
         <View style={{ flex: 1 }} />
         <Boton tipo="icono" icono="chispa" etiqueta="Preguntar al asistente" onPress={() => router.push({ pathname: '/asistente', params: { cita: citaTxt } })} />
         <Boton tipo="icono" icono={guardado ? 'marcadorLleno' : 'marcador'} etiqueta={guardado ? 'Quitar de guardados' : 'Guardar estudio'} onPress={() => (guardado ? quitar(citaTxt) : guardar(citaTxt))} />
-        <Boton tipo="icono" icono="compartir" etiqueta="Compartir" onPress={() => Share.share({ message: `${citaTxt}${e?.texto ? ` — «${e.texto}» (RV1909)` : ''} · Estudiado con Yada` })} />
+        <Boton tipo="icono" icono="compartir" etiqueta="Compartir" onPress={() => Share.share({ message: `${citaTxt}${e?.texto ? ` — «${e.texto}» (RV1909)` : ''} · Estudiado con Conociendo` })} />
       </View>
 
       <View style={{ gap: 4 }}>

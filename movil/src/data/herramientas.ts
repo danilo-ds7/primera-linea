@@ -1,5 +1,5 @@
 // Datos de las herramientas de estudio (tipo Logos): versiones, búsqueda, concordancia y diccionarios temáticos.
-// Todo sale de los mismos archivos del sitio Yada (dominio público).
+// Todo sale de los mismos archivos del sitio Conociendo (dominio público).
 import { limpiar } from './estudio';
 import { datos, libroDe } from './fuente';
 import { esAT, grupoDe, ORDEN } from './libros';

@@ -1,4 +1,4 @@
-// Lectura de los datos del sitio Yada (los mismos archivos JSON que usa la app web).
+// Lectura de los datos del sitio Conociendo (los mismos archivos JSON que usa la app web).
 // Estrategia: si hay copia guardada en el teléfono se usa de inmediato y se actualiza en segundo plano;
 // si no, se descarga y se guarda. Así la app funciona sin conexión con todo lo ya abierto.
 import { Directory, File, Paths } from 'expo-file-system';

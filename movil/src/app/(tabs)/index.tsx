@@ -45,7 +45,7 @@ export default function Inicio() {
     { nombre: 'Temas', icono: 'temas', color: c.literario, accion: () => router.push('/temas') },
     { nombre: 'Planes', icono: 'calendario', color: c.historico, accion: () => router.push('/planes') },
     { nombre: 'Análisis', icono: 'mineria', color: c.filologico, accion: () => router.navigate('/analisis') },
-    { nombre: 'Sitio Yada', icono: 'sitio', color: c.literario, accion: () => WebBrowser.openBrowserAsync(BASE) },
+    { nombre: 'Sitio Conociendo', icono: 'sitio', color: c.literario, accion: () => WebBrowser.openBrowserAsync(BASE) },
   ];
 
   return (
@@ -56,7 +56,7 @@ export default function Inicio() {
       </View>
 
       <View style={s.portada} accessibilityRole="header">
-        <Texto v="display" style={s.sombra}>Yada</Texto>
+        <Texto v="display" style={s.sombra}>Conociendo</Texto>
         <Texto style={{ fontFamily: fuentes.hebreo, fontSize: 20, color: c.original }}>יָדַע</Texto>
         <Texto tono="tinta2">Conociendo al Dios de la Biblia</Texto>
       </View>
@@ -77,7 +77,7 @@ export default function Inicio() {
         <View style={[s.fila, { marginTop: espacio.s }]}>
           <Boton texto="Estudiar" icono="cuatro" onPress={() => router.push(abrirPasaje(cita))} style={{ flex: 1 }} />
           <Boton tipo="icono" icono={guardado ? 'marcadorLleno' : 'marcador'} etiqueta={guardado ? 'Quitar de guardados' : 'Guardar'} onPress={() => (guardado ? quitar(cita) : guardar(cita))} />
-          <Boton tipo="icono" icono="compartir" etiqueta="Compartir" onPress={() => Share.share({ message: `«${texto ?? ''}» ${cita} (RV1909) · Yada` })} />
+          <Boton tipo="icono" icono="compartir" etiqueta="Compartir" onPress={() => Share.share({ message: `«${texto ?? ''}» ${cita} (RV1909) · Conociendo` })} />
         </View>
       </Tarjeta>
 

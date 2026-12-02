@@ -1,4 +1,4 @@
-// Servidor intermedio de la IA de Yada (Cloudflare Workers, plan gratuito).
+// Servidor intermedio de la IA de Conociendo (Cloudflare Workers, plan gratuito).
 // Guarda la clave de Gemini como secreto, así ni la app móvil ni la web la llevan dentro.
 // Atiende: conversación y extracción (generateContent, opcionalmente en JSON) y embeddings (batchEmbedContents).
 //

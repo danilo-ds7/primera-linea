@@ -75,11 +75,11 @@ export default function Ajustes() {
 
       <Texto v="sobretitulo" tono="tinta2">Acerca de</Texto>
       <Tarjeta>
-        <Fila texto="Sitio Yada" onPress={() => WebBrowser.openBrowserAsync(BASE)} />
+        <Fila texto="Sitio Conociendo" onPress={() => WebBrowser.openBrowserAsync(BASE)} />
         <Fila texto="Metodología de estudio" onPress={() => WebBrowser.openBrowserAsync(`${BASE}metodologia.html`)} />
         <Fila texto="Ver la bienvenida de nuevo" onPress={() => { marcarOnboarding(false); router.replace('/onboarding'); }} />
         <Texto v="etiqueta" tono="tinta3">
-          Textos: Reina-Valera 1909; Códice de Leningrado y SBL Greek New Testament (Open Scriptures, CC BY 4.0); diccionario de Strong; Treasury of Scripture Knowledge; introducciones a partir de los comentarios de la biblioteca de Yada.
+          Textos: Reina-Valera 1909; Códice de Leningrado y SBL Greek New Testament (Open Scriptures, CC BY 4.0); diccionario de Strong; Treasury of Scripture Knowledge; introducciones a partir de los comentarios de la biblioteca de Conociendo.
         </Texto>
       </Tarjeta>
     </Pantalla>

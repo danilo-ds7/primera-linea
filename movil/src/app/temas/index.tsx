@@ -1,4 +1,4 @@
-// Explorador de temas: diccionarios bíblicos temáticos de dominio público (traducción de Yada).
+// Explorador de temas: diccionarios bíblicos temáticos de dominio público (traducción de Conociendo).
 import { useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { FlatList, Pressable, StyleSheet, TextInput, View } from 'react-native';

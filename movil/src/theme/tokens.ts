@@ -1,4 +1,4 @@
-// Sistema de diseño de Yada · Lector (Fase 4). Ninguna pantalla escribe colores ni tamaños a mano: todo sale de aquí.
+// Sistema de diseño de Conociendo · Lector (Fase 4). Ninguna pantalla escribe colores ni tamaños a mano: todo sale de aquí.
 
 export type Modo = 'noche' | 'claro' | 'medio';
 

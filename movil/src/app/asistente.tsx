@@ -1,4 +1,4 @@
-// Asistente IA: conversación sobre el pasaje abierto, con el método de Yada y los datos de la app como contexto.
+// Asistente IA: conversación sobre el pasaje abierto, con el método de Conociendo y los datos de la app como contexto.
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { ComponentRef, useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
@@ -88,7 +88,7 @@ export default function Asistente() {
               <Tarjeta>
                 <Icono nombre="chispa" color={c.acento} tam={28} />
                 <Texto v="titular">{citaTxt ? `Pregunta lo que quieras sobre ${citaTxt}` : 'Tu compañero de estudio'}</Texto>
-                <Texto tono="tinta2">Responde con el método de Yada: la Biblia interpreta la Biblia, en sus cuatro miradas.{citaTxt ? ' Ya tiene el texto, el original y los paralelos de este pasaje.' : ''}</Texto>
+                <Texto tono="tinta2">Responde con el método de Conociendo: la Biblia interpreta la Biblia, en sus cuatro miradas.{citaTxt ? ' Ya tiene el texto, el original y los paralelos de este pasaje.' : ''}</Texto>
               </Tarjeta>
               <View style={s.chips}>{(citaTxt ? SUGERENCIAS_PASAJE : SUGERENCIAS_LIBRES).map((x) => <Chip key={x} texto={x} onPress={() => enviar(x)} />)}</View>
             </View>
@@ -100,7 +100,7 @@ export default function Asistente() {
                 </View>
               ) : (
                 <Tarjeta key={i} vidrio={false}>
-                  <View style={s.autor}><Icono nombre="chispa" color={c.acento} tam={16} /><Texto v="sobretitulo" tono="tinta2">Asistente Yada</Texto></View>
+                  <View style={s.autor}><Icono nombre="chispa" color={c.acento} tam={16} /><Texto v="sobretitulo" tono="tinta2">Asistente Conociendo</Texto></View>
                   <TextoRico texto={m.texto} />
                 </Tarjeta>
               ),

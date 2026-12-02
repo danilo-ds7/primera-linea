@@ -18,7 +18,7 @@ export default function Herramientas() {
   const { width } = useWindowDimensions();
   const dos = width < 700;
   const ITEMS: Item[] = [
-    { titulo: 'Asistente IA', texto: 'Pregunta sobre cualquier pasaje con el método de Yada.', icono: 'chispa', ruta: '/asistente', color: 'acento' },
+    { titulo: 'Asistente IA', texto: 'Pregunta sobre cualquier pasaje con el método de Conociendo.', icono: 'chispa', ruta: '/asistente', color: 'acento' },
     { titulo: 'Buscar en la Biblia', texto: 'Palabras o frases en toda la Reina-Valera 1909.', icono: 'buscar', ruta: '/buscar', color: 'historico' },
     { titulo: 'Comparar versiones', texto: 'Doce versiones lado a lado, con el original.', icono: 'columnas', ruta: { pathname: '/comparar/[cita]', params: { cita: versiculoDelDia() } }, color: 'filologico' },
     { titulo: 'Explorador de temas', texto: 'Diccionarios bíblicos por tema, con sus citas.', icono: 'temas', ruta: '/temas', color: 'teologico' },

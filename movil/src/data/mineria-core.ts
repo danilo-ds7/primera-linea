@@ -1,4 +1,4 @@
-// Motor de minería de texto de Yada. Funciones puras, sin dependencias: lo usan la app móvil y,
+// Motor de minería de texto de Conociendo. Funciones puras, sin dependencias: lo usan la app móvil y,
 // transpilado a app/mineria-core.js (scripts/mineria_web.mjs), la app web del sitio.
 // Marco: «Arquitecturas de atención y Transformers» (D. Gómez, 2026). Visualizaciones: nube de palabras, frecuencia y TF-IDF,
 // n-gramas, red de co-ocurrencia, temas con LDA, mapa de embeddings (t-SNE), clusters semánticos (estilo BERTopic) y mapa de atención.
@@ -251,7 +251,7 @@ export function circulo(n: number): [number, number][] {
 }
 
 // ---------- Capa Transformer: instrucciones para el modelo de lenguaje (Gemini) ----------
-export const SISTEMA_MINERIA = `Eres el motor de minería de texto bíblico de «Yada · Conociendo al Dios de la Biblia».
+export const SISTEMA_MINERIA = `Eres el motor de minería de texto bíblico de «Conociendo».
 Trabajas sobre el texto que se te entrega: Reina-Valera 1909 (español) y el original (hebreo del Códice de Leningrado o griego SBL).
 Reglas: no inventes datos; usa solo palabras que aparecen en el texto; escribe el hebreo y el griego tal como aparecen;
 responde solo con JSON válido.`;

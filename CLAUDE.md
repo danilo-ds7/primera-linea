@@ -1,4 +1,4 @@
-# Yada — regla para trabajar en este repo
+# Conociendo — regla para trabajar en este repo
 
 - La única versión vigente del sitio y de la app es `main` de este repo. Siempre partir de `main` actualizado; nunca de un ZIP (`primera-linea.zip`, `lector-app.zip`), de la vista previa (artifact) ni de una copia de otra conversación.
 - Nada queda solo en la vista previa o en un ZIP: lo que no está en `main` no existe para el público ni para el celular. La entrega es el push.

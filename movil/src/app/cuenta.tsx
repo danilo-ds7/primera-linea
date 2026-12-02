@@ -57,7 +57,7 @@ export default function Cuenta() {
     <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1, backgroundColor: c.fondo }}>
       <ScrollView contentContainerStyle={{ padding: margen, paddingTop: ins.top + espacio.l, paddingBottom: ins.bottom + espacio.xl, gap: espacio.l }} keyboardShouldPersistTaps="handled">
         <View style={s.arriba}>
-          <Texto v="titulo1" accessibilityRole="header">{ses.sesion ? 'Mi cuenta' : 'Tu cuenta Yada'}</Texto>
+          <Texto v="titulo1" accessibilityRole="header">{ses.sesion ? 'Mi cuenta' : 'Tu cuenta Conociendo'}</Texto>
           <Boton tipo="icono" icono="cerrar" etiqueta="Cerrar" onPress={() => router.back()} />
         </View>
 
@@ -96,7 +96,7 @@ export default function Cuenta() {
         )}
         {error ? <Texto style={{ color: '#ef4444' }} accessibilityLiveRegion="assertive">{error}</Texto> : null}
         {aviso ? <Texto tono="tinta2" accessibilityLiveRegion="polite">{aviso}</Texto> : null}
-        <Texto v="etiqueta" tono="tinta3">Al crear una cuenta aceptas que Yada guarde tu correo y tus estudios marcados para sincronizarlos. No se comparten con nadie.</Texto>
+        <Texto v="etiqueta" tono="tinta3">Al crear una cuenta aceptas que Conociendo guarde tu correo y tus estudios marcados para sincronizarlos. No se comparten con nadie.</Texto>
       </ScrollView>
     </KeyboardAvoidingView>
   );

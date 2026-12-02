@@ -1,4 +1,4 @@
-# Yada · Lector — app móvil (iOS y Android)
+# Conociendo · Lector — app móvil (iOS y Android)
 
 > Conociendo al Dios de la Biblia, palabra por palabra.
 
@@ -42,7 +42,7 @@ Así la clave queda dentro de la app: sirve para probar en Expo Go, no para publ
 
 Pestaña **Herramientas** y barra de cada pasaje:
 
-- **Asistente IA** (`asistente.tsx`): conversa con el método de Yada; recibe el texto RV1909, el original con Strong, el género, el atributo y los paralelos del pasaje abierto.
+- **Asistente IA** (`asistente.tsx`): conversa con el método de Conociendo; recibe el texto RV1909, el original con Strong, el género, el atributo y los paralelos del pasaje abierto.
 - **Buscar en la Biblia** (`buscar.tsx`): palabras o «frase exacta» en toda la RV1909, sin distinguir tildes, con filtro AT/NT.
 - **Comparar versiones** (`comparar/[cita].tsx`): 12 versiones de dominio público (RV1909, RV1862, VM, SSE, hebreo, griego bizantino, TR, Peshitta, KJV, ASV, DRC, Vulgata); en pantallas anchas, lado a lado.
 - **Explorador de temas** (`temas/`): diccionarios temáticos (Easton, Smith, Fausset, Hastings, Hawker, Nave, Torrey, Hitchcock) con sus citas tocables.

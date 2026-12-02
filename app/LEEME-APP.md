@@ -1,6 +1,6 @@
 # Lector de Versículos: app para celular
 
-Esta carpeta `app/` es la app del sitio Yada. Se instala en el celular como una app (PWA) y funciona sin conexión.
+Esta carpeta `app/` es la app del sitio Conociendo. Se instala en el celular como una app (PWA) y funciona sin conexión.
 
 ## 1. Copiar la carpeta
 
@@ -69,7 +69,7 @@ El motor es el mismo de la app móvil: `mineria-core.js` se genera desde `movil/
 
 ## Diseño y modos de lectura
 
-La app abre en modo **Noche** (cielo estrellado, luna dorada y montes en la bruma, con tarjetas de vidrio y acento dorado). En la barra superior se puede cambiar de modo y la elección queda guardada en el celular. Cada modo tiene identidad propia: **Claro** es una mañana luminosa (cielo celeste, sol naciente, nubes, colinas verdes y lago; acento azul tejélet); **Medio** es un atardecer dorado en el desierto (montes de roca, dunas y palmeras; papel y acento terracota). Son tres modos: Noche, Claro y Medio (quien tenía guardado el antiguo modo Oscuro pasa a Noche). La pantalla de Inicio muestra la portada de Yada, el **versículo del día** (texto de la Reina-Valera 1909 guardado en la app; cambia cada día desde la lista `VDIA` de `index.html`) y accesos rápidos a elegir pasaje, Comparación filológica, Diccionarios y el sitio.
+La app abre en modo **Noche** (cielo estrellado, luna dorada y montes en la bruma, con tarjetas de vidrio y acento dorado). En la barra superior se puede cambiar de modo y la elección queda guardada en el celular. Cada modo tiene identidad propia: **Claro** es una mañana luminosa (cielo celeste, sol naciente, nubes, colinas verdes y lago; acento azul tejélet); **Medio** es un atardecer dorado en el desierto (montes de roca, dunas y palmeras; papel y acento terracota). Son tres modos: Noche, Claro y Medio (quien tenía guardado el antiguo modo Oscuro pasa a Noche). La pantalla de Inicio muestra la portada de Conociendo, el **versículo del día** (texto de la Reina-Valera 1909 guardado en la app; cambia cada día desde la lista `VDIA` de `index.html`) y accesos rápidos a elegir pasaje, Comparación filológica, Diccionarios y el sitio.
 
 ## Versiones y textos originales
 
@@ -98,5 +98,5 @@ Todos son de dominio público y se ven sin clave:
 - BDB (Brown, Driver y Briggs, 1906), hebreo y arameo: `lexicos/bdb/` (inglés, solo los elementos `<def>`, por tronco y acepción) y `lexicos/bdb-es/` (traducción propia).
 - Abbott-Smith (1922), griego del NT: `lexicos/abbott/` (inglés, solo los elementos `<gloss>`, por acepción) y `lexicos/abbott-es/` (traducción propia).
 
-El inglés se genera con `scripts/lexicos_publicos.py` desde openscriptures/HebrewLexicon (CC BY 4.0) y translatable-exegetical-tools/Abbott-Smith; el script avisa si falta la traducción de algún número. Los diccionarios con derechos de autor (Strong en español de Caribe, Vine en español, Chávez, Ortiz, Barclay, Strong-PT, NCSE) ya no se muestran. También: Thayer (1889, dominio público; edición «Thayer's Greek Definitions» de e-Sword) para los números G y el Ancient Hebrew Lexicon of the Bible (Benner, 2005; copia permitida con fines educativos sin fines de lucro) para los números H, en `app/lexicos/thayer[-es]/` y `app/lexicos/ahlb[-es]/`, traducidos al español por Yada. El Vine no se publica: el de e-Sword es de pago y con derechos de autor.
+El inglés se genera con `scripts/lexicos_publicos.py` desde openscriptures/HebrewLexicon (CC BY 4.0) y translatable-exegetical-tools/Abbott-Smith; el script avisa si falta la traducción de algún número. Los diccionarios con derechos de autor (Strong en español de Caribe, Vine en español, Chávez, Ortiz, Barclay, Strong-PT, NCSE) ya no se muestran. También: Thayer (1889, dominio público; edición «Thayer's Greek Definitions» de e-Sword) para los números G y el Ancient Hebrew Lexicon of the Bible (Benner, 2005; copia permitida con fines educativos sin fines de lucro) para los números H, en `app/lexicos/thayer[-es]/` y `app/lexicos/ahlb[-es]/`, traducidos al español por Conociendo. El Vine no se publica: el de e-Sword es de pago y con derechos de autor.
 

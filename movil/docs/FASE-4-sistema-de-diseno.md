@@ -36,7 +36,7 @@ Instrument Serif para títulos y citas, Plus Jakarta Sans para el cuerpo, Noto S
 
 | Estilo | Tamaño / interlínea | Uso |
 | --- | --- | --- |
-| `display` | 52 / 54 serif | «Yada», cita del pasaje |
+| `display` | 52 / 54 serif | «Conociendo», cita del pasaje |
 | `titulo1` | 34 / 38 serif | Título de pantalla |
 | `titulo2` | 26 / 31 serif | Sección |
 | `cita` | 22 / 30 serif | Texto bíblico |

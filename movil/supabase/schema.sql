@@ -1,4 +1,4 @@
--- Esquema de Supabase para la cuenta de Yada · Lector.
+-- Esquema de Supabase para la cuenta de Conociendo · Lector.
 -- Pégalo en Supabase → SQL Editor → Run, una sola vez.
 
 create table if not exists public.estudios (

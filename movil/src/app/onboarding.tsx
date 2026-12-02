@@ -11,7 +11,7 @@ import { marcarOnboarding } from '@/services/almacen';
 import { espacio, margen, paletas, radio } from '@/theme/tokens';
 
 const PASOS = [
-  { img: require('../../assets/onboarding_1.png'), titulo: 'Escribe la cita', texto: '«Lv 23:4», «Juan 1» o «Salmo 23». Yada abre el versículo o el capítulo completo al instante.' },
+  { img: require('../../assets/onboarding_1.png'), titulo: 'Escribe la cita', texto: '«Lv 23:4», «Juan 1» o «Salmo 23». Conociendo abre el versículo o el capítulo completo al instante.' },
   { img: require('../../assets/onboarding_2.png'), titulo: 'Toca la palabra', texto: 'Mira el hebreo o el griego, su forma, su raíz y cómo la traduce Reina-Valera, sin saber el idioma.' },
   { img: require('../../assets/onboarding_3.png'), titulo: 'Cuatro miradas y paralelos', texto: 'Histórica, filológica, teológica y literaria, con su fuente, y los pasajes que iluminan el texto. También sin conexión.' },
 ];
@@ -35,7 +35,7 @@ export default function Onboarding() {
   return (
     <View style={{ flex: 1, backgroundColor: noche.fondo, paddingTop: ins.top, paddingBottom: ins.bottom + espacio.l }}>
       <View style={[s.arriba, { paddingHorizontal: margen }]}>
-        <Texto v="titulo2" style={{ color: noche.tinta }}>Yada</Texto>
+        <Texto v="titulo2" style={{ color: noche.tinta }}>Conociendo</Texto>
         <Boton tipo="texto" texto="Saltar" onPress={terminar} style={{ minWidth: 60 }} />
       </View>
       <ScrollView ref={ref} horizontal pagingEnabled showsHorizontalScrollIndicator={false} onMomentumScrollEnd={alMover} onScrollEndDrag={alMover} scrollEventThrottle={16}>

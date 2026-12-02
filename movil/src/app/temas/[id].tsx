@@ -51,7 +51,7 @@ export default function Tema() {
         <Tarjeta color={c.teologico}>
           <Texto v="sobretitulo" tono="tinta2">{b.nombre}</Texto>
           {b.e.p.map((p, i) => <Texto key={i} v={p.length < 40 && !/\d:\d/.test(p) ? 'titular' : 'cuerpo'}>{p}</Texto>)}
-          <Texto v="etiqueta" tono="tinta3">{b.fuente} Traducción al español: Yada.</Texto>
+          <Texto v="etiqueta" tono="tinta3">{b.fuente} Traducción al español: Conociendo.</Texto>
         </Tarjeta>
       ) : null}
       {citas.length ? (

@@ -1,4 +1,4 @@
-# Yada (Quarto)
+# Conociendo (Quarto)
 
 1. Instala Quarto: https://quarto.org/docs/get-started/
 2. Abre esta carpeta en VS Code o en la Terminal.
@@ -61,10 +61,12 @@ Natural Earth de `scripts/lineas_vectores.py`. Línea 2: Moisés (`moises`).
 Cada cambio que llega a GitHub se publica solo (`.github/workflows/publicar.yml`) en
 https://danilo-ds7.github.io/primera-linea/ (GitHub Pages, sin dominio propio).
 El dominio primera-linea.cl se dio de baja en NIC Chile el 29/10/2026 por un reclamo de marca
-(Comunicaciones Lanet S.A.); el sitio pasó a llamarse Yada («conocer», יָדַע) con el subtítulo
-«Conociendo al Dios de la Biblia». Si se inscribe un dominio nuevo (p. ej. yada.cl), configurarlo en
+(Comunicaciones Lanet S.A.); el sitio pasó a llamarse Yada y, desde el 02/12/2026, se llama
+**Conociendo** (Jer 9:24: conocer a Dios es un proceso continuo; raíz hebrea יָדַע). Los subtítulos
+(«Conociendo al Dios de la Biblia», «Conociendo al Dios de Israel») se definirán junto con el dominio.
+Al inscribir el dominio nuevo, configurarlo en
 Settings → Pages → Custom domain y actualizar `site-url` en `_quarto.yml`.
 
 ## App móvil (iOS y Android)
 
-La carpeta `movil/` tiene la app nativa **Yada · Lector** en Expo (se prueba con Expo Go). Usa los mismos datos de `app/` y `datos/`, así que no hay que duplicar nada. Instrucciones en `movil/README.md`; el prototipo navegable se publica en `/movil/docs/prototipo.html`.
+La carpeta `movil/` tiene la app nativa **Conociendo · Lector** en Expo (se prueba con Expo Go). Usa los mismos datos de `app/` y `datos/`, así que no hay que duplicar nada. Instrucciones en `movil/README.md`; el prototipo navegable se publica en `/movil/docs/prototipo.html`.
