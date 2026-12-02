@@ -9,10 +9,10 @@ numero: "Línea 1"
 body-classes: serie-atributos linea-tiempo
 ---
 
-«…confesando que eran extranjeros y peregrinos sobre la tierra» (Hebreos 11:13). Cuarenta y ocho hitos recorren la vida de Abraham desde Ur hasta Macpela: el llamado (*lej leja*), los cuatro altares (Siquem, Betel, Mamré y Moriah), el pacto entre los pedazos, Isaac y la prueba del monte. Cada hito contrasta el texto de Génesis con la tradición judía, los comentaristas y la arqueología.
+«…confesando que eran extranjeros y peregrinos sobre la tierra» (Hebreos 11:13). Cuarenta y ocho hitos siguen a Abraham de Ur a Macpela: el llamado (*lej leja*), los altares de Siquem, Betel, Mamré y Moriah, el pacto entre los pedazos, Isaac y la prueba del monte. Cada uno pone el texto de Génesis junto a la tradición judía, los comentaristas y la arqueología.
 
 {{< include _abraham.html >}}
 
-<p class="linea-nota">Toca la línea para abrirla en una pestaña nueva, a pantalla completa. Dentro, avanza con las flechas o el teclado (← →), acerca las fechas con las lupas o con <kbd>+</kbd>/<kbd>−</kbd>, toca un lugar o un tramo del camino en los mapas para leer el pasaje, la arqueología y qué hay allí hoy, y abre el <b>Atlas</b> para ver el recorrido completo de Ur a Macpela. El botón <b>⛶ Pantalla completa</b> (o la tecla <kbd>F</kbd>) la lleva a toda la pantalla; <b>✕ Cerrar</b> cierra la pestaña y vuelve a esta presentación. Las fechas siguen la cronología bíblica «temprana» y son aproximadas.</p>
+<p class="linea-nota">La línea se abre en una pestaña nueva, a pantalla completa. Dentro se avanza con las flechas o el teclado (← →), las fechas se acercan con las lupas o con <kbd>+</kbd>/<kbd>−</kbd>, y al tocar un lugar o un tramo del camino en los mapas se leen el pasaje, la arqueología y qué hay allí hoy. El <b>Atlas</b> muestra el recorrido completo de Ur a Macpela. El botón <b>⛶ Pantalla completa</b> (o la tecla <kbd>F</kbd>) la lleva a toda la pantalla; <b>✕ Cerrar</b> cierra la pestaña y vuelve a esta presentación. Las fechas siguen la cronología bíblica «temprana» y son aproximadas.</p>
 
 [← Volver a las líneas de tiempo](../lineas.qmd)
