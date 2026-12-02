@@ -9,18 +9,18 @@ toc-title: "En esta página"
 
 ## Cómo abordo el estudio
 
-El estudio bíblico de este sitio parte por conocer a quien creó la Escritura: Dios. Antes de analizar un pasaje, busco entender al Dios de la Biblia, el Dios de Israel: sus características, sus atributos y la manera en que Él mismo se da a conocer.
+Los estudios de este sitio parten por conocer al Autor de la Escritura. Antes de analizar un pasaje, busco entender al Dios de Israel: sus atributos y la manera en que Él mismo se da a conocer.
 
 > Mas alábese en esto el que se hubiere de alabar: en entenderme y conocerme, que yo soy Jehová, que hago misericordia, juicio y justicia en la tierra; porque estas cosas quiero, dice Jehová.
 >
 > --- Jeremías 9:24, Reina-Valera 1960
 
-Cuando se conoce a Dios, se ve que sus atributos están en perfecta armonía: su santidad no anula su misericordia, ni su justicia contradice su fidelidad. Esa armonía funciona como un paraguas que cubre toda la Escritura. Lo que la Biblia enseña sobre cualquier tema tiene que ser coherente con el carácter del Dios que la inspiró.
+Sus atributos están en perfecta armonía: su santidad no anula su misericordia, ni su justicia contradice su fidelidad. Esa armonía es el paraguas que cubre toda la Escritura, y lo que la Biblia enseña sobre cualquier tema ha de ser coherente con el carácter del Dios que la inspiró.
 
 ```{=html}
 <div class="enfoque" aria-label="Cómo abordo el estudio">
   <div class="e flip" role="button" tabindex="0" aria-pressed="false" aria-label="Conocer al Autor: mostrar versículo"><div class="inner"><div class="face front"><span class="en">1</span><h3>Conocer al Autor</h3><p>Los atributos de Dios, tal como Él los revela en la Escritura.</p><span class="hint">Toca para ver el versículo ↻</span></div><div class="face back"><span class="en">1</span><blockquote>«Mas alábese en esto el que se hubiere de alabar: en entenderme y conocerme, que yo soy Jehová, que hago misericordia, juicio y justicia en la tierra; porque estas cosas quiero, dice Jehová.»</blockquote><cite>Jeremías 9:24 · Reina-Valera 1960</cite><span class="hint">Toca para volver ↻</span></div></div></div>
-  <div class="e flip" role="button" tabindex="0" aria-pressed="false" aria-label="Su armonía perfecta: mostrar versículo"><div class="inner"><div class="face front"><span class="en">2</span><h3>Su armonía perfecta</h3><p>Sus atributos actúan juntos, sin contradecirse: un paraguas sobre toda la Biblia.</p><span class="hint">Toca para ver el versículo ↻</span></div><div class="face back"><span class="en">2</span><blockquote>«La misericordia y la verdad se encontraron; la justicia y la paz se besaron.»</blockquote><cite>Salmos 85:10 · Reina-Valera 1960</cite><span class="hint">Toca para volver ↻</span></div></div></div>
+  <div class="e flip" role="button" tabindex="0" aria-pressed="false" aria-label="Su armonía perfecta: mostrar versículo"><div class="inner"><div class="face front"><span class="en">2</span><h3>Su armonía perfecta</h3><p>Sus atributos actúan juntos sin contradecirse y cubren toda la Biblia.</p><span class="hint">Toca para ver el versículo ↻</span></div><div class="face back"><span class="en">2</span><blockquote>«La misericordia y la verdad se encontraron; la justicia y la paz se besaron.»</blockquote><cite>Salmos 85:10 · Reina-Valera 1960</cite><span class="hint">Toca para volver ↻</span></div></div></div>
   <div class="e flip" role="button" tabindex="0" aria-pressed="false" aria-label="Una Escritura coherente: mostrar versículo"><div class="inner"><div class="face front"><span class="en">3</span><h3>Una Escritura coherente</h3><p>Cada tema se lee en coherencia con el carácter de Dios y con el resto de la Escritura.</p><span class="hint">Toca para ver el versículo ↻</span></div><div class="face back"><span class="en">3</span><blockquote>«La suma de tu palabra es verdad, y eterno es todo juicio de tu justicia.»</blockquote><cite>Salmos 119:160 · Reina-Valera 1960</cite><span class="hint">Toca para volver ↻</span></div></div></div>
 </div>
 <script>
@@ -32,9 +32,9 @@ document.querySelectorAll('.enfoque .flip').forEach(function(c){
 </script>
 ```
 
-De ahí sale el segundo principio, la **coherencia interna** de la Escritura: la Biblia se interpreta con la Biblia. Los pasajes claros gobiernan y dan luz a los menos claros, y ninguna interpretación de un texto puede contradecir lo que la Escritura enseña con claridad en otra parte.
+De ahí sale el segundo principio, la **coherencia interna**: la Biblia se interpreta con la Biblia. Los pasajes claros iluminan a los menos claros, y ninguna lectura de un texto puede contradecir lo que la Escritura enseña con claridad en otra parte.
 
-Los métodos que siguen (histórico, filológico, teológico y literario) son las herramientas con que se aplica esta forma de estudiar.
+Los cuatro métodos que siguen son las herramientas para aplicarlo.
 
 ## Los cuatro métodos
 
@@ -51,23 +51,23 @@ Toca un método para ver su análisis y un ejemplo.
 
 ::: {.mt-panel #m-historico}
 ### Análisis histórico
-La crítica histórica estudia el contexto histórico y cultural en que se escribieron los textos: las circunstancias sociales, económicas, políticas y religiosas de la época. Así se entiende mejor su contenido, su propósito y su mensaje [@zaldivar2016].
+La crítica histórica estudia las circunstancias sociales, económicas, políticas y religiosas en que se escribieron los textos, para entender mejor su contenido, propósito y mensaje [@zaldivar2016].
 
 #### Ejemplo: 1 Corintios 10:23-33
 
 | Paso | Contenido |
 |---|---|
-| 1. Texto y contexto | Autor: el apóstol Pablo. Fecha: aproximadamente 53-55 d. C. Destinatarios: la iglesia de Corinto, ciudad griega de gran actividad comercial y diversidad cultural y religiosa. |
-| 2. Contenido | Vv. 23-24: no todo lo lícito edifica; hay que buscar el bien del otro. Vv. 25-26: la carne del mercado. Vv. 27-30: cómo comportarse al comer en casa de no creyentes. Vv. 31-33: hacerlo todo para la gloria de Dios, sin ser tropiezo. |
+| 1. Texto y contexto | Autor: el apóstol Pablo. Fecha: aproximadamente 53-55 d. C. Destinatarios: la iglesia de Corinto, ciudad griega comercial y de gran diversidad cultural y religiosa. |
+| 2. Contenido | Vv. 23-24: no todo lo lícito edifica; hay que buscar el bien del otro. Vv. 25-26: la carne del mercado. Vv. 27-30: cómo actuar al comer en casa de no creyentes. Vv. 31-33: hacerlo todo para la gloria de Dios, sin ser tropiezo. |
 | 3. Macroentorno | Corinto, bajo dominio romano, tenía templos a Apolo, Afrodita y Asclepio. La carne sacrificada a los ídolos se vendía en los mercados. |
-| 4. Microentorno | Una iglesia de judíos y gentiles, con divisiones internas y dudas de conciencia sobre los banquetes y la carne sacrificada. Pablo, su fundador, conocía bien esas tensiones. |
-| 5. Interpretación | La libertad en Cristo se ejerce con responsabilidad: primero la voluntad de Dios, luego el bien del prójimo dentro de su contexto cultural. Los principios de Pablo siguen vigentes. |
+| 4. Microentorno | Una iglesia de judíos y gentiles, dividida y con dudas de conciencia sobre los banquetes y la carne sacrificada. Pablo, su fundador, conocía esas tensiones. |
+| 5. Interpretación | La libertad en Cristo se ejerce con responsabilidad: primero la voluntad de Dios, luego el bien del prójimo en su contexto cultural. Los principios de Pablo siguen vigentes. |
 
 :::
 
 ::: {.mt-panel #m-filologico}
 ### Análisis filológico (textual)
-El análisis textual examina y compara los manuscritos y fragmentos de manuscritos (MSS) de los textos bíblicos para identificar cuáles son los más antiguos o más cercanos al original. Incluye además el estudio del significado de las palabras en sus idiomas originales (hebreo, arameo y griego) y de cómo se usaban en el contexto histórico y cultural en que se escribieron [@aland1987]. En este sitio corresponde a la lectura **filológica**.
+El análisis textual compara los manuscritos y fragmentos (MSS) de los textos bíblicos para identificar los más antiguos o cercanos al original. Estudia además qué significaban las palabras en hebreo, arameo y griego y cómo se usaban en su época [@aland1987]. En este sitio es la lectura **filológica**.
 
 #### Hitos en la transmisión del texto
 
@@ -84,7 +84,7 @@ El análisis textual examina y compara los manuscritos y fragmentos de manuscrit
 
 #### Ejemplo: 1 Juan 5:7-8 (*Comma Johanneum*)
 
-La frase «en el cielo: el Padre, la Palabra y el Espíritu Santo; y estos tres son uno» no aparece en los grandes códices griegos (Sinaítico, Vaticano, Alejandrino) ni en la Peshitta o las versiones coptas. Aparece en algunos manuscritos latinos desde el siglo VIII y pasó al Textus Receptus, de donde la tomaron la King James y la Biblia de Ginebra. Las ediciones críticas modernas generalmente la omiten.
+La frase «en el cielo: el Padre, la Palabra y el Espíritu Santo; y estos tres son uno» falta en los grandes códices griegos (Sinaítico, Vaticano, Alejandrino), en la Peshitta y en las versiones coptas. Aparece en algunos manuscritos latinos desde el siglo VIII y pasó al Textus Receptus, de donde la tomaron la King James y la Biblia de Ginebra. Las ediciones críticas modernas por lo general la omiten.
 
 | Tipo de fuente | Ejemplos | ¿Incluye la frase? |
 |---|---|---|
@@ -106,9 +106,9 @@ La frase «en el cielo: el Padre, la Palabra y el Espíritu Santo; y estos tres 
 
 ::: {.mt-panel #m-teologico}
 ### Análisis teológico
-El análisis teológico explora las enseñanzas del texto: sus doctrinas, sus principios éticos y su mensaje. Parte de que la Escritura se interpreta en armonía con el conjunto de la fe, de modo que ninguna interpretación de un pasaje debe contradecir lo que se enseña con claridad en otras partes de la Biblia.
+El análisis teológico estudia lo que enseña el texto: doctrina, principios éticos y mensaje. Lo lee en armonía con el conjunto de la fe, sin contradecir lo que la Biblia enseña con claridad en otras partes.
 
-Su objetivo es identificar **el atributo de Dios revelado** en el pasaje y mostrar su **coherencia interna**: primero entre los atributos de Dios y luego en toda la Biblia, armonizando las supuestas contradicciones.
+Busca **el atributo de Dios revelado** en el pasaje y muestra su **coherencia interna**, primero con los demás atributos y luego en toda la Biblia, armonizando las supuestas contradicciones.
 
 #### Ejemplo: Eclesiastés 9:5-7 y 1 Samuel 28:3-25
 
@@ -118,7 +118,7 @@ Su objetivo es identificar **el atributo de Dios revelado** en el pasaje y mostr
 
 | Aspecto | Eclesiastés 9:5-7 | 1 Samuel 28:3-25 |
 |---|---|---|
-| Análisis textual | La expresión «debajo del sol» indica una perspectiva terrenal; afirma con certeza la muerte y sus efectos. | Narra en detalle el encuentro de Saúl con la adivina y sus reacciones. |
+| Análisis textual | «Debajo del sol» indica una perspectiva terrenal; afirma con certeza la muerte y sus efectos. | Narra en detalle el encuentro de Saúl con la adivina y sus reacciones. |
 | Contexto literario | Libro de sabiduría. | Narrativa histórica de la caída de Saúl. |
 | Contexto histórico | Atribuido a Salomón, en un período de reflexión. | Reinado de Saúl, antes de la batalla final contra los filisteos. |
 | Aparente contradicción | Los muertos nada saben ni participan en la vida. | Samuel, ya muerto, parece hablar con Saúl. |
@@ -128,7 +128,7 @@ Su objetivo es identificar **el atributo de Dios revelado** en el pasaje y mostr
 
 ::: {.mt-panel #m-literario}
 ### Análisis literario
-La crítica literaria estudia los textos bíblicos como obras literarias: su estilo, su género, su estructura narrativa y las técnicas que emplean sus autores. Así muestra cómo esos elementos contribuyen al significado del texto y orientan su interpretación [@fee2002].
+La crítica literaria estudia los textos bíblicos como obras literarias: estilo, género, estructura narrativa y técnicas de sus autores, y cómo esos elementos aportan al significado y orientan la interpretación [@fee2002].
 
 #### Las tres categorías del texto bíblico
 
@@ -186,7 +186,7 @@ document.addEventListener('DOMContentLoaded',function(){
 ```{=html}
 <div class="cmp" id="cmp">
 <div class="cmp-tabs" role="tablist" aria-label="Comparar métodos"><button type="button" class="cmp-tab" role="tab" aria-selected="true" data-i="0">Histórico</button><button type="button" class="cmp-tab" role="tab" aria-selected="false" data-i="1">Filológico</button><button type="button" class="cmp-tab" role="tab" aria-selected="false" data-i="2">Teológico</button><button type="button" class="cmp-tab" role="tab" aria-selected="false" data-i="3">Literario</button><button type="button" class="cmp-tab cmp-todos" role="tab" aria-selected="false" data-i="todos">Ver todos</button></div>
-<div class="cmp-fichas"><div class="cmp-ficha" data-i="0"><div class="cmp-nombre">Histórico<em>contexto</em></div><div class="cmp-col f"><span>Fortalezas</span><p>Profundiza en el macro y microentorno real del texto.</p></div><div class="cmp-col d"><span>Debilidades</span><p>A veces es especulativo por falta de datos.</p></div><div class="cmp-col u"><span>Uso sugerido</span><p>Situar los hechos bíblicos en su tiempo.</p></div></div><div class="cmp-ficha" data-i="1" hidden><div class="cmp-nombre">Filológico<em>palabras</em></div><div class="cmp-col f"><span>Fortalezas</span><p>Alta precisión; aclara variantes y profundiza en el significado original.</p></div><div class="cmp-col d"><span>Debilidades</span><p>Depende de los manuscritos disponibles y exige dominio de lenguas antiguas.</p></div><div class="cmp-col u"><span>Uso sugerido</span><p>Verificar el texto y comprender a fondo sus palabras.</p></div></div><div class="cmp-ficha" data-i="2" hidden><div class="cmp-nombre">Teológico<em>revelación</em></div><div class="cmp-col f"><span>Fortalezas</span><p>Profundiza la comprensión doctrinal.</p></div><div class="cmp-col d"><span>Debilidades</span><p>Requiere una formación teológica sólida.</p></div><div class="cmp-col u"><span>Uso sugerido</span><p>Estudios doctrinales y predicación.</p></div></div><div class="cmp-ficha" data-i="3" hidden><div class="cmp-nombre">Literario<em>forma</em></div><div class="cmp-col f"><span>Fortalezas</span><p>Revela la belleza y complejidad del texto.</p></div><div class="cmp-col d"><span>Debilidades</span><p>Puede pasar por alto el contexto histórico.</p></div><div class="cmp-col u"><span>Uso sugerido</span><p>Apreciar la composición y el estilo.</p></div></div></div>
+<div class="cmp-fichas"><div class="cmp-ficha" data-i="0"><div class="cmp-nombre">Histórico<em>contexto</em></div><div class="cmp-col f"><span>Fortalezas</span><p>Reconstruye el macro y microentorno del texto.</p></div><div class="cmp-col d"><span>Debilidades</span><p>A veces es especulativo por falta de datos.</p></div><div class="cmp-col u"><span>Uso sugerido</span><p>Situar los hechos bíblicos en su tiempo.</p></div></div><div class="cmp-ficha" data-i="1" hidden><div class="cmp-nombre">Filológico<em>palabras</em></div><div class="cmp-col f"><span>Fortalezas</span><p>Es preciso: aclara variantes y el significado original.</p></div><div class="cmp-col d"><span>Debilidades</span><p>Depende de los manuscritos disponibles y exige dominio de lenguas antiguas.</p></div><div class="cmp-col u"><span>Uso sugerido</span><p>Verificar el texto y entender sus palabras.</p></div></div><div class="cmp-ficha" data-i="2" hidden><div class="cmp-nombre">Teológico<em>revelación</em></div><div class="cmp-col f"><span>Fortalezas</span><p>Profundiza la comprensión doctrinal.</p></div><div class="cmp-col d"><span>Debilidades</span><p>Requiere una formación teológica sólida.</p></div><div class="cmp-col u"><span>Uso sugerido</span><p>Estudios doctrinales y predicación.</p></div></div><div class="cmp-ficha" data-i="3" hidden><div class="cmp-nombre">Literario<em>forma</em></div><div class="cmp-col f"><span>Fortalezas</span><p>Muestra la belleza y complejidad del texto.</p></div><div class="cmp-col d"><span>Debilidades</span><p>Puede pasar por alto el contexto histórico.</p></div><div class="cmp-col u"><span>Uso sugerido</span><p>Apreciar la composición y el estilo.</p></div></div></div>
 </div>
 <script>
 document.addEventListener('DOMContentLoaded',function(){

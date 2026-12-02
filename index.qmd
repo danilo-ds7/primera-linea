@@ -26,8 +26,8 @@ body-classes: inicio
 <div class="badge-body" id="badge-body" aria-hidden="true"><div class="badge-inner">
 <button type="button" class="badge-cerrar" aria-label="Cerrar">&times;</button>
 <span class="sobre-label">Sobre mí</span>
-<p>Soy Danilo Gómez Correa y estudio en el Israel Institute of Biblical Studies. Mi punto de partida es conocer al Dios de la Biblia, al Dios de Israel, cuyo nombre es sin igual, porque no hay Dios como Él: quién es Él y cuáles son sus atributos.</p>
-<p>Procuro, principalmente, ser guiado por el Espíritu de Dios para estudiar su Palabra. Después viene el método: histórico, filológico, teológico y literario. Conociendo es donde ordeno y comparto lo que aprendo.</p>
+<p>Soy Danilo Gómez Correa y estudio en el Israel Institute of Biblical Studies. Parto por conocer al Dios de Israel, cuyo nombre no tiene igual: quién es y cuáles son sus atributos.</p>
+<p>Procuro, ante todo, estudiar su Palabra guiado por el Espíritu de Dios; después viene el método histórico, filológico, teológico y literario. Aquí ordeno y comparto lo que aprendo.</p>
 </div></div>
 <button type="button" class="badge-head" aria-expanded="false" aria-controls="badge-body" title="Sobre mí"><img class="avatar" src="images/retrato.jpg" alt="Retrato de Danilo Gómez Correa"><span class="badge-txt"><b>Danilo Gómez Correa</b><span>Estudiante · Israel Institute of Biblical Studies</span></span></button>
 </div>
@@ -60,7 +60,7 @@ body-classes: inicio
 
 [Salmo 119:105 · Reina-Valera 1909]{.ref}
 
-[El salmista usa [נֵר]{.heb lang="he"} (*ner*), la lámpara de aceite de barro que iluminaba apenas el paso siguiente. Así ilumina la Palabra: paso a paso. No nos muestra todo el camino de una vez; por eso, lo que sigue es confiar en Dios, que alumbra cada paso y conoce el final del camino.]{.note}
+[El salmista usa [נֵר]{.heb lang="he"} (*ner*), la lámpara de aceite de barro que alumbraba apenas el paso siguiente. Así alumbra la Palabra: no muestra todo el camino de una vez, y nos queda confiar en Dios, que conoce el final del camino.]{.note}
 </div>
 <div class="lampbox" aria-hidden="true">
 ```{=html}
@@ -92,7 +92,7 @@ body-classes: inicio
 ## Método de estudio
 </div>
 
-Cada estudio busca dar a conocer al Dios de Israel: conocer al Autor y sus perfecciones eternas, ver la armonía perfecta de sus atributos y contemplar una Escritura coherente con su carácter.
+Cada estudio busca dar a conocer al Dios de Israel: sus perfecciones eternas, la armonía de sus atributos y una Escritura coherente con su carácter.
 </div>
 
 ```{=html}
@@ -105,15 +105,14 @@ document.querySelectorAll('.enfoque .flip, .method .mflip').forEach(function(c){
 });
 });
 </script>
-<p class="enfoque-sub">Para eso, cada pasaje se estudia con cuatro métodos:</p>
+<p class="enfoque-sub">Cada pasaje se estudia con cuatro métodos:</p>
 <div class="method">
-  <div class="m mflip" role="button" tabindex="0" aria-pressed="false" aria-label="Método histórico: ver definición"><div class="inner"><div class="face front"><h3>Histórico:<em>contexto</em></h3></div><div class="face back"><h3>Método histórico</h3><p>El análisis histórico estudia el contexto en que se escribió el texto: quién lo escribió, a quién, cuándo y en qué circunstancias sociales, políticas y religiosas. Así se entiende qué significó para sus primeros lectores.</p></div></div></div>
-  <div class="m mflip" role="button" tabindex="0" aria-pressed="false" aria-label="Método filológico: ver definición"><div class="inner"><div class="face front"><h3>Filológico:<em>palabras</em></h3></div><div class="face back"><h3>Método filológico</h3><p>El análisis filológico estudia el texto en sus lenguas originales, hebreo, arameo y griego: el significado de cada palabra, su raíz, su forma gramatical y cómo se usa en el resto de la Escritura.</p></div></div></div>
-  <div class="m mflip" role="button" tabindex="0" aria-pressed="false" aria-label="Método teológico: ver definición"><div class="inner"><div class="face front"><h3>Teológico:<em>revelación</em></h3></div><div class="face back"><h3>Método teológico</h3><p>El análisis teológico explora lo que el texto enseña sobre Dios, sus doctrinas, principios y mensaje, y lo lee en armonía con el conjunto de la Escritura, sin contradecir lo que ella enseña con claridad.</p></div></div></div>
-  <div class="m mflip" role="button" tabindex="0" aria-pressed="false" aria-label="Método literario: ver definición"><div class="inner"><div class="face front"><h3>Literario:<em>forma</em></h3></div><div class="face back"><h3>Método literario</h3><p>El análisis literario estudia el texto como obra escrita: su género, estilo, estructura y recursos como el paralelismo, y el lugar que ocupa dentro del libro y del canon bíblico.</p></div></div></div>
+  <div class="m mflip" role="button" tabindex="0" aria-pressed="false" aria-label="Método histórico: ver definición"><div class="inner"><div class="face front"><h3>Histórico:<em>contexto</em></h3></div><div class="face back"><h3>Método histórico</h3><p>Quién escribió el texto, a quién, cuándo y en qué circunstancias sociales, políticas y religiosas, para entender qué significó para sus primeros lectores.</p></div></div></div>
+  <div class="m mflip" role="button" tabindex="0" aria-pressed="false" aria-label="Método filológico: ver definición"><div class="inner"><div class="face front"><h3>Filológico:<em>palabras</em></h3></div><div class="face back"><h3>Método filológico</h3><p>El texto en hebreo, arameo y griego: qué significa cada palabra, su raíz, su forma gramatical y cómo se usa en el resto de la Escritura.</p></div></div></div>
+  <div class="m mflip" role="button" tabindex="0" aria-pressed="false" aria-label="Método teológico: ver definición"><div class="inner"><div class="face front"><h3>Teológico:<em>revelación</em></h3></div><div class="face back"><h3>Método teológico</h3><p>Lo que el texto enseña sobre Dios, leído en armonía con toda la Escritura y sin contradecir lo que ella enseña con claridad.</p></div></div></div>
+  <div class="m mflip" role="button" tabindex="0" aria-pressed="false" aria-label="Método literario: ver definición"><div class="inner"><div class="face front"><h3>Literario:<em>forma</em></h3></div><div class="face back"><h3>Método literario</h3><p>El texto como obra escrita: género, estilo, estructura, recursos como el paralelismo y su lugar en el libro y en el canon.</p></div></div></div>
 </div>
-<p class="principle"><span>Principio</span>La Escritura se explica con la Escritura: los pasajes claros gobiernan y dan luz a los menos claros, de Génesis a Apocalipsis.</p>
-<p class="metodo-link"><a class="btn ghost" href="metodologia.html">Ver la metodología completa</a></p>
+<p class="principle"><span>Principio</span>La Escritura se explica con la Escritura: de Génesis a Apocalipsis, los pasajes claros iluminan a los menos claros.</p>
 ```
 :::
 ::::
@@ -127,12 +126,12 @@ document.querySelectorAll('.enfoque .flip, .method .mflip').forEach(function(c){
 
 ## Del estudio al púlpito
 
-[Lo que estudio termina en la exposición de la Palabra frente a la congregación. Como aprendiz de la Palabra, intento mostrar cómo un pasaje de la Escritura se subordina armónicamente a la voluntad del Dios de Israel y cómo se conecta con el resto de la Biblia, para que quien escucha pueda abrir su Biblia y comprobarlo.]{.body}
+[Lo que estudio termina en la exposición de la Palabra ante la congregación. Como aprendiz, intento mostrar cómo un pasaje se ajusta a la voluntad del Dios de Israel y se conecta con el resto de la Biblia, para que quien escucha abra su Biblia y lo compruebe.]{.body}
 
 > Y éstos eran más nobles que los que estaban en Tesalónica, pues recibieron la palabra con toda solicitud, escudriñando cada día las Escrituras para ver si estas cosas eran así.
 > [Hechos 17:11 · Reina-Valera 1960]{.cite}
 
-[Mi propósito es, primero, transmitir el conocimiento de Dios, para que Él sea exaltado, admirado y honrado por sus maravillas y sus proezas. Ir del estudio al púlpito es exhibir, honrar y engrandecer a Dios en toda su magnitud, y comprender la multiforme sabiduría de Dios que sincroniza todo el universo.]{.body}
+[Mi propósito es dar a conocer a Dios para que sea exaltado y honrado por sus proezas. Ir del estudio al púlpito es exhibir, honrar y engrandecer a Dios en toda su magnitud y comprender su multiforme sabiduría, que ordena todo el universo.]{.body}
 
 > Alabadle por sus proezas; alabadle conforme a la muchedumbre de su grandeza.
 > [Salmos 150:2 · Reina-Valera 1960]{.cite}
@@ -154,7 +153,7 @@ document.querySelectorAll('.enfoque .flip, .method .mflip').forEach(function(c){
 ## Mis líneas de estudio
 </div>
 
-Cada estudio combina un registro académico, con fuentes y referencias APA, y un registro expositivo para quien quiere llevarlo a la vida diaria.
+Cada estudio tiene un registro académico, con fuentes y referencias APA, y otro expositivo para llevarlo a la vida diaria.
 </div>
 
 <div class="lines four">
@@ -167,7 +166,7 @@ Cada estudio combina un registro académico, con fuentes y referencias APA, y un
 
 ### Atributos de Dios
 
-Siguiendo la idea de A. W. Pink, cada atributo se lee desde la literatura hebrea y desde la manera en que Pablo lo desarrolla.
+A partir de A. W. Pink, cada atributo se lee en la literatura hebrea y en las cartas de Pablo.
 
 [Ver los estudios →](atributos.qmd){.card-link}
 </div>
@@ -181,7 +180,7 @@ Siguiendo la idea de A. W. Pink, cada atributo se lee desde la literatura hebrea
 
 ### Jesús, el Mesías prometido
 
-Jesús como el Mesías anunciado a Israel y Dios encarnado: sus títulos, sus declaraciones «Yo soy» y su lugar en el plan de Dios.
+Jesús, Mesías anunciado a Israel y Dios encarnado: sus títulos, sus «Yo soy» y su lugar en el plan de Dios.
 
 [Ver la línea de estudio →](mesias.qmd){.card-link}
 </div>
@@ -195,7 +194,7 @@ Jesús como el Mesías anunciado a Israel y Dios encarnado: sus títulos, sus de
 
 ### Israel y su restauración
 
-El lugar de Israel en el plan de Dios: las promesas hechas a los patriarcas y la restauración que anuncian los profetas.
+Israel en el plan de Dios: las promesas a los patriarcas y la restauración que anuncian los profetas.
 
 [Ver la línea de estudio →](israel.qmd){.card-link}
 </div>
@@ -209,7 +208,7 @@ El lugar de Israel en el plan de Dios: las promesas hechas a los patriarcas y la
 
 ### Festividades santas
 
-Las fiestas de Levítico 23, de Pésaj a Sukkot: su sentido en Israel y cómo apuntan a la obra de Cristo.
+Las fiestas de Levítico 23, de Pésaj a Sukkot: qué significaban en Israel y cómo apuntan a la obra de Cristo.
 
 [Ver la línea de estudio →](festividades.qmd){.card-link}
 </div>
@@ -226,7 +225,7 @@ Las fiestas de Levítico 23, de Pésaj a Sukkot: su sentido en Israel y cómo ap
 
 ### Palabras difíciles de Pablo
 
-Un análisis de los escritos de Pablo, en especial de aquellos pasajes «difíciles de entender» de los que habla Pedro (2 Pedro 3:16).
+Los pasajes de Pablo que Pedro llama «difíciles de entender» (2 Pedro 3:16).
 
 [Ver la línea de estudio →](pablo.qmd){.card-link}
 </div>
@@ -244,7 +243,7 @@ Un análisis de los escritos de Pablo, en especial de aquellos pasajes «difíci
 
 ## Abraham, el peregrino
 
-[De Ur a Macpela en 48 hitos, con un atlas interactivo de relieve real: cada lugar y cada tramo del camino abre el pasaje bíblico, los hallazgos arqueológicos y lo que hay allí hoy.]{.d}
+[De Ur a Macpela en 48 hitos, sobre un atlas interactivo con relieve real. Cada lugar y cada tramo abre el pasaje bíblico, los hallazgos arqueológicos y lo que hay allí hoy.]{.d}
 
 [[Ver la línea de tiempo](lineas/abraham.qmd){.btn .primary} [Todas las líneas de tiempo](lineas.qmd){.btn .ghost}]{.cta .cta-bf}
 </div>
@@ -266,7 +265,7 @@ Un análisis de los escritos de Pablo, en especial de aquellos pasajes «difíci
 
 ## Biblia filológica
 
-[Una aplicación para leer varias versiones de la Biblia en paralelo y ver, en cada pasaje, el término original que hay detrás de la traducción.]{.d}
+[Una aplicación para leer varias versiones en paralelo y ver, en cada pasaje, el término original detrás de la traducción.]{.d}
 
 [[Abrir la Biblia filológica](app/index.html#comparar){.btn .primary} [Ir al Lector de estudios](app/index.html){.btn .ghost}]{.cta .cta-bf}
 </div>
@@ -298,7 +297,7 @@ Un análisis de los escritos de Pablo, en especial de aquellos pasajes «difíci
 ## Estudios en un minuto
 </div>
 
-Explicaciones breves que publico en Instagram. Cada video lleva al estudio completo en este sitio.
+Explicaciones breves que publico en Instagram, cada una enlazada al estudio completo.
 </div>
 
 ```{=html}

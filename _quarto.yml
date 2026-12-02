@@ -28,6 +28,7 @@ project:
     - "lineas/*/vendor/**"
   render:
     - "*.qmd"
+    - "!metodologia.qmd"   # página retirada del sitio (02-12-2026); el archivo se conserva
     - "estudios/*.qmd"
     - "atributos/*.qmd"
     - "festividades/*.qmd"
@@ -61,8 +62,6 @@ website:
             text: Diccionarios bíblicos
       - href: lineas.qmd
         text: Líneas de tiempo
-      - href: metodologia.qmd
-        text: Metodología
       - href: videos.qmd
         text: Videos
       - href: podcast.qmd

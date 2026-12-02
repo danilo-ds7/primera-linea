@@ -14,9 +14,9 @@ listing:
   filter-ui: false
 ---
 
-Primero conocer al Autor de la Biblia: el Dios de Israel y sus atributos. La armonía perfecta de sus atributos es como un paraguas que da coherencia a todo lo que la Escritura dice sobre cada tema. Cada estudio parte de un texto ancla, analiza el hebreo y el griego, y lee el atributo con Pablo.
+Lo primero es conocer al Autor de la Biblia, el Dios de Israel, en sus atributos. La armonía perfecta entre ellos es el paraguas que da coherencia a lo que la Escritura dice de cada tema. Cada estudio parte de un texto ancla, analiza el hebreo y el griego y lee el atributo con Pablo.
 
-Cada estudio se puede leer aquí o descargar en PDF; la presentación que lo acompaña se descarga con un código QR.
+Cada estudio se lee aquí o se descarga en PDF; su presentación se descarga con un código QR.
 
 
 ::: {#lista-atributos}

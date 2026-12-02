@@ -24,5 +24,5 @@ Si el audio es un archivo propio (.mp3), ponlo en la carpeta audio/ y usa:
 Resumen del episodio y [enlace al estudio relacionado](estudios/plantilla-estudio.qmd).
 
 ::: {.callout-tip}
-Aquí aparecerá el reproductor cuando pegues el código de inserción.
+El reproductor aparecerá aquí cuando se publique el episodio.
 :::

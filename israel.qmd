@@ -14,9 +14,9 @@ listing:
   filter-ui: false
 ---
 
-Israel, el pueblo de Dios: su lugar en el plan de Dios, las promesas hechas a Abraham, Isaac y Jacob, y la restauración que anuncian los profetas.
+Israel, pueblo de Dios: su lugar en el plan divino, las promesas a Abraham, Isaac y Jacob y la restauración que anuncian los profetas.
 
-Cada estudio se puede leer aquí o descargar en PDF; la presentación que lo acompaña se descarga con un código QR.
+Cada estudio se lee aquí o se descarga en PDF; su presentación se descarga con un código QR.
 
 ::: {#lista-israel}
 :::

@@ -14,9 +14,9 @@ listing:
   filter-ui: false
 ---
 
-Cada línea de tiempo ordena un tema bíblico hito por hito: se avanza con las flechas o el teclado, se acercan y alejan las fechas con las lupas, y cada hito abre el texto hebreo o griego con traducción propia, los lugares en un mapa y las fuentes en formato APA.
+Cada línea de tiempo ordena un tema bíblico por hitos. Se avanza con las flechas o el teclado y las lupas acercan o alejan las fechas. Cada hito abre el texto hebreo o griego con traducción propia, los lugares en un mapa y las fuentes en APA.
 
-Cada página presenta primero el tema y una línea pequeña; al tocarla, la línea completa se abre en una pestaña nueva, lista para recorrerla en el computador, el iPad, el celular o la sala de clases.
+Cada página presenta el tema y una línea pequeña; al tocarla, la completa se abre en otra pestaña para recorrerla en el computador, el iPad, el celular o la sala de clases.
 
 ::: {#lista-lineas}
 :::
