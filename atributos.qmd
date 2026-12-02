@@ -18,17 +18,6 @@ Primero conocer al Autor de la Biblia: el Dios de Israel y sus atributos. La arm
 
 Cada estudio se puede leer aquí o descargar en PDF; la presentación que lo acompaña se descarga con un código QR.
 
-```{=html}
-<a class="libro" href="atributos/pdf/la-gloria-de-dios-libro.pdf" download>
-  <span class="libro-tapa" aria-hidden="true"><span class="heb" lang="he">כָּבוֹד</span></span>
-  <span class="libro-txt">
-    <span class="label">Libro</span>
-    <b>La gloria de Dios</b>
-    <span>Conocer a Dios en sus atributos. Reúne los estudios publicados hasta hoy.</span>
-    <span class="libro-btn">Descargar el libro (PDF)</span>
-  </span>
-</a>
-```
 
 ::: {#lista-atributos}
 :::

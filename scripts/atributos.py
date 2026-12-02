@@ -33,7 +33,8 @@ RAIZ = Path(__file__).resolve().parent.parent
 #   requerida: si no genera ninguna página, la publicación falla (para no publicar la serie vacía por error).
 SERIES = [
     {"nombre": "Atributos de Dios", "fuente": "atributos-de-dios", "salida": "atributos",
-     "etiqueta": "Atributo", "libro_pdf": "la-gloria-de-dios-libro.pdf", "requerida": True},
+     "etiqueta": "Atributo", "libro_pdf": "la-gloria-de-dios-libro.pdf", "requerida": True,
+     "publicar_libro": False},  # el libro queda guardado en el repo, pero no se publica (02-12-2026)
     {"nombre": "Festividades santas", "fuente": "fiestas-santas", "salida": "festividades",
      "etiqueta": "Fiesta", "libro_pdf": "fiestas-santas-libro.pdf", "requerida": False},
     {"nombre": "Israel y su restauración", "fuente": "israel-pueblo-de-dios", "salida": "israel",
@@ -523,7 +524,7 @@ def procesar_serie(serie):
     libro = {}
     maestro = next((p for p in (FUENTE / "Libro").glob("*.tex")
                     if "\\begin{document}" in quitar_comentarios(p.read_text(errors="ignore"))), None) \
-        if (FUENTE / "Libro").exists() else None
+        if (FUENTE / "Libro").exists() and serie.get("publicar_libro", True) else None
     if maestro:
         pdf = compilar(maestro)
         if pdf:

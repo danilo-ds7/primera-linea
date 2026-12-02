@@ -38,7 +38,7 @@ Al subir cambios a esta carpeta, GitHub Actions compila los PDF y publica cada e
 - Cada atributo va en su propia carpeta `NN_Nombre/` (el número fija el orden; `00` es la introducción).
 - El `.tex` con clase `article` (u otra que no sea `beamer`) es el **capítulo**: se publica como página web y como PDF.
 - El `.tex` con clase `beamer` es la **presentación**: se publica como PDF descargable.
-- `Libro/` se compila como el libro completo *La gloria de Dios*.
+- `Libro/` es el libro completo *La gloria de Dios*: queda guardado en el repositorio, pero **no se publica** en el sitio (decisión del 02-12-2026; `publicar_libro: False` en `scripts/atributos.py`).
 - Los PDF no se suben al repositorio: se generan solos.
 
 ## Reglas de formato (16-10-2026)
