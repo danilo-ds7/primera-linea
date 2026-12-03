@@ -1,0 +1,2020 @@
+{
+"nota": "Pasajes bíblicos: traducción propia desde el griego (SBLGNT) y el hebreo (Códice de Leningrado, base de la BHS). Los hallazgos se presentan como datos con su interpretación separada; las identificaciones discutidas se señalan como tales. Rutas aproximadas; los tramos en barca llevan el pictograma de la nave, los de asno el del asno y los de tierra, el del caminante.",
+"lugares": [
+{
+"id": "nazaret",
+"site": "nazaret",
+"n": "Nazaret",
+"he": "Ναζαρέθ",
+"ll": [
+32.702,
+35.298
+],
+"k": "biblico",
+"actual": "Nazaret · Distrito Norte, Israel",
+"biblia": [
+[
+"Lc 1:26–33",
+"²⁶ Al sexto mes el ángel Gabriel fue enviado por Dios a una ciudad de Galilea llamada Nazaret, ²⁷ a una virgen desposada con un varón llamado José, de la casa de David; y el nombre de la virgen era María. ²⁸ Y entrando donde ella estaba dijo: «Alégrate, favorecida; el Señor está contigo». ²⁹ Ella se turbó por estas palabras y se preguntaba qué saludo sería ese. ³⁰ Y el ángel le dijo: «No temas, María, porque has hallado gracia delante de Dios. ³¹ Y he aquí concebirás en tu vientre y darás a luz un hijo, y llamarás su nombre Jesús. ³² Éste será grande y será llamado Hijo del Altísimo; y el Señor Dios le dará el trono de David su padre, ³³ y reinará sobre la casa de Jacob para siempre, y su reino no tendrá fin»."
+],
+[
+"Lc 4:16–21",
+"¹⁶ Vino a Nazaret, donde se había criado, y entró, según su costumbre, el día de reposo en la sinagoga, y se levantó a leer. ¹⁷ Le dieron el libro del profeta Isaías; y abriendo el libro halló el lugar donde estaba escrito: ¹⁸ «El Espíritu del Señor está sobre mí, por cuanto me ungió para anunciar buenas nuevas a los pobres; me ha enviado a proclamar libertad a los cautivos y vista a los ciegos, a poner en libertad a los oprimidos, ¹⁹ a proclamar el año agradable del Señor». ²⁰ Y enrollando el libro lo devolvió al ministro y se sentó; y los ojos de todos en la sinagoga estaban fijos en él. ²¹ Y comenzó a decirles: «Hoy se ha cumplido esta Escritura en sus oídos»."
+],
+[
+"Mc 6:3",
+"«¿No es éste el carpintero, el hijo de María y hermano de Jacobo, José, Judas y Simón? ¿Y no están sus hermanas aquí con nosotros?». Y se escandalizaban de él."
+]
+],
+"arq": [
+"Aldea de unas pocas familias en el s. I, sin mención en el Antiguo Testamento ni en Josefo. En 2009 la Autoridad de Antigüedades excavó junto a la basílica una casa de la época romana temprana, con muros de piedra y una cisterna; bajo la basílica hay grutas, silos y prensas del mismo periodo.",
+"La «sinagoga» que se muestra es medieval. La fuente de María, única de la aldea, alimenta la iglesia ortodoxa de San Gabriel."
+],
+"hoy": "Ciudad de 80 000 habitantes, la mayor comunidad árabe de Israel; la basílica de la Anunciación (1969) es la mayor iglesia de Oriente Medio.",
+"fuentes": [
+"Alexandre, Y. (2012). Mary's Well, Nazareth. IAA Reports 49."
+]
+},
+{
+"id": "seforis",
+"site": "seforis",
+"n": "Séforis",
+"he": "",
+"ll": [
+32.752,
+35.279
+],
+"k": "arqueo",
+"actual": "Tzipori · Parque Nacional, Israel",
+"biblia": [],
+"arq": [
+"Capital de Galilea hasta la fundación de Tiberíades, destruida en 4 a. e. c. y reconstruida por Antipas como «ornamento de toda Galilea» (Josefo). Teatro de 4500 asientos, calles con columnas, mosaicos (la «Mona Lisa de Galilea», s. III), baños rituales y vasijas de piedra: ciudad judía con fachada griega.",
+"Los evangelios nunca la nombran. Que José y Jesús trabajaran en su reconstrucción es conjetura verosímil, no dato."
+],
+"hoy": "Parque nacional con el teatro, los mosaicos y la calle romana a la vista; a 6 km de Nazaret.",
+"fuentes": [
+"Reed, J. L. (2000). Archaeology and the Galilean Jesus. Trinity Press International."
+]
+},
+{
+"id": "cana",
+"site": "cana",
+"n": "Caná de Galilea",
+"he": "Κανὰ τῆς Γαλιλαίας",
+"ll": [
+32.747,
+35.339
+],
+"k": "biblico",
+"actual": "Kafr Kanna o Khirbet Qana · Galilea, Israel",
+"biblia": [
+[
+"Jn 2:7–11",
+"⁷ Jesús les dijo: «Llenen de agua las tinajas». Y las llenaron hasta arriba. ⁸ Les dijo: «Saquen ahora y llévenlo al maestresala». Y se lo llevaron. ⁹ Cuando el maestresala probó el agua hecha vino, sin saber de dónde era —aunque lo sabían los sirvientes que habían sacado el agua—, llamó al novio ¹⁰ y le dijo: «Todo hombre sirve primero el buen vino, y cuando ya han bebido mucho, el inferior; pero tú has guardado el buen vino hasta ahora». ¹¹ Este principio de las señales hizo Jesús en Caná de Galilea, y manifestó su gloria; y sus discípulos creyeron en él."
+]
+],
+"arq": [
+"Dos candidatas: Kafr Kanna, a 7 km de Nazaret, con la iglesia franciscana de las Bodas (1881) sobre restos antiguos, venerada desde el s. XVII; y Khirbet Qana, 9 km al norte, un tell con casas del s. I, una cueva venerada con restos de culto bizantino y una tradición de peregrinos medieval.",
+"La mayoría de los arqueólogos prefiere Khirbet Qana por la antigüedad de su tradición y los restos del s. I; la identificación sigue discutida."
+],
+"hoy": "Kafr Kanna es un pueblo árabe con las iglesias de las Bodas; Khirbet Qana es una colina sin excavar del todo, sobre el valle de Bet Netofa."
+},
+{
+"id": "cafarnaum",
+"site": "cafarnaum",
+"n": "Cafarnaúm",
+"he": "Καφαρναούμ",
+"ll": [
+32.88,
+35.575
+],
+"k": "biblico",
+"actual": "Kfar Nahum · orilla norte del lago, Israel",
+"biblia": [
+[
+"Mt 4:13–17",
+"¹³ Y dejando Nazaret, vino y habitó en Cafarnaúm, junto al mar, en los límites de Zabulón y Neftalí, ¹⁴ para que se cumpliera lo dicho por el profeta Isaías: ¹⁵ «Tierra de Zabulón y tierra de Neftalí, camino del mar, al otro lado del Jordán, Galilea de las naciones: ¹⁶ el pueblo asentado en tinieblas vio gran luz, y a los asentados en región y sombra de muerte, luz les resplandeció». ¹⁷ Desde entonces comenzó Jesús a predicar y a decir: «Arrepiéntanse, porque el reino de los cielos se ha acercado»."
+],
+[
+"Mc 1:21–27",
+"²¹ Entraron en Cafarnaúm; y en seguida, el día de reposo, entró en la sinagoga y enseñaba. ²² Y se admiraban de su enseñanza, porque les enseñaba como quien tiene autoridad y no como los escribas. ²³ Y había en su sinagoga un hombre con un espíritu inmundo, que gritó ²⁴ diciendo: «¿Qué tienes con nosotros, Jesús nazareno? ¿Has venido a destruirnos? Sé quién eres: el Santo de Dios». ²⁵ Jesús lo reprendió: «Cállate y sal de él». ²⁶ Y el espíritu inmundo, sacudiéndolo y dando una gran voz, salió de él. ²⁷ Todos se asombraron, de modo que se preguntaban entre sí: «¿Qué es esto? ¡Una enseñanza nueva, con autoridad! Manda hasta a los espíritus inmundos y le obedecen»."
+],
+[
+"Mc 2:5–11",
+"⁵ Al ver Jesús la fe de ellos, dijo al paralítico: «Hijo, tus pecados te son perdonados». ⁶ Estaban allí sentados algunos de los escribas, que razonaban en sus corazones: ⁷ «¿Por qué habla éste así? Blasfema. ¿Quién puede perdonar pecados sino uno solo, Dios?». ⁸ Jesús, conociendo en seguida en su espíritu que razonaban así, les dijo: «¿Por qué razonan esto en sus corazones? ⁹ ¿Qué es más fácil, decir al paralítico “tus pecados te son perdonados” o decir “levántate, toma tu camilla y anda”? ¹⁰ Pues para que sepan que el Hijo del Hombre tiene autoridad en la tierra para perdonar pecados —dijo al paralítico—: ¹¹ A ti te digo: levántate, toma tu camilla y vete a tu casa»."
+]
+],
+"arq": [
+"Las excavaciones franciscanas (Corbo y Loffreda, 1968–1986) descubrieron la aldea de basalto del s. I: casas de uno o dos cuartos en torno a patios, calles estrechas, un muelle. Bajo la sinagoga de caliza blanca (ss. IV–V) aparecieron los muros de basalto de una sinagoga anterior, probablemente la del s. I.",
+"Una casa del s. I, transformada en lugar de reunión ya en ese siglo y cubierta por una iglesia octogonal en el s. V, es venerada como la casa de Pedro; la identificación se apoya en la continuidad de culto y en grafitos de peregrinos."
+],
+"hoy": "Sitio arqueológico franciscano, con la sinagoga, la casa de Pedro bajo una iglesia moderna (1990) y el lago a pocos metros.",
+"fuentes": [
+"Loffreda, S. (1985). Recovering Capharnaum. Franciscan Printing Press."
+]
+},
+{
+"id": "betsaida",
+"site": "betsaida",
+"n": "Betsaida",
+"he": "Βηθσαϊδά",
+"ll": [
+32.91,
+35.63
+],
+"k": "biblico",
+"actual": "Et-Tell o el-Araj · junto a la desembocadura del Jordán",
+"biblia": [
+[
+"Jn 1:44",
+"Felipe era de Betsaida, la ciudad de Andrés y de Pedro."
+]
+],
+"arq": [
+"Dos candidatas. Et-Tell, 2 km tierra adentro (Rami Arav, desde 1987): ciudad de la Edad del Hierro con casas del s. I y objetos de pesca; el lago pudo llegar más cerca. El-Araj, junto a la orilla (Mordechai Aviam, desde 2016): baños romanos y, en 2021, una iglesia bizantina con un mosaico que menciona al «jefe de los apóstoles».",
+"Felipe el tetrarca la elevó a ciudad con el nombre de Julias (Josefo). Jesús reprochó a Betsaida y Corazín no haberse arrepentido (Mt 11:21)."
+],
+"hoy": "Et-Tell es un parque con restos a la vista; el-Araj se excava cada verano en la reserva del Jordán.",
+"fuentes": [
+"Notley, R. S. (2007). Et-Tell is not Bethsaida. Near Eastern Archaeology, 70(4), 220–230."
+]
+},
+{
+"id": "tabga",
+"site": "tabga",
+"n": "Tabga",
+"he": "",
+"ll": [
+32.873,
+35.549
+],
+"k": "tradicion",
+"actual": "Ein Sheva · orilla norte del lago, Israel",
+"biblia": [
+[
+"Jn 6:11–14",
+"¹¹ Tomó Jesús los panes y, habiendo dado gracias, los repartió entre los que estaban recostados; y lo mismo de los peces, cuanto querían. ¹² Cuando se saciaron, dijo a sus discípulos: «Recojan los pedazos que sobraron, para que no se pierda nada». ¹³ Los recogieron y llenaron doce cestas de pedazos de los cinco panes de cebada que sobraron a los que habían comido. ¹⁴ Entonces los hombres, al ver la señal que había hecho, decían: «Éste es verdaderamente el profeta que había de venir al mundo»."
+],
+[
+"Jn 21:15–17",
+"¹⁵ Cuando terminaron de desayunar, Jesús dijo a Simón Pedro: «Simón, hijo de Juan, ¿me amas más que éstos?». Le dijo: «Sí, Señor; tú sabes que te quiero». Le dijo: «Apacienta mis corderos». ¹⁶ Le dijo otra vez: «Simón, hijo de Juan, ¿me amas?». Le dijo: «Sí, Señor; tú sabes que te quiero». Le dijo: «Pastorea mis ovejas». ¹⁷ Le dijo la tercera vez: «Simón, hijo de Juan, ¿me quieres?». Pedro se entristeció de que le dijera la tercera vez «¿me quieres?», y le dijo: «Señor, tú lo sabes todo; tú sabes que te quiero». Jesús le dijo: «Apacienta mis ovejas»."
+]
+],
+"arq": [
+"Heptapegon, «siete fuentes», un rincón de la orilla con manantiales cálidos donde se pescaba en invierno. La peregrina Egeria (c. 383) ya vio allí la «piedra» sobre la que el Señor puso los panes; la iglesia del s. V tiene el mosaico de los panes y los peces, hoy en la basílica benedictina (1982).",
+"La iglesia del Primado de Pedro (1933), sobre la roca de la «mesa de Cristo», recuerda la aparición de Jn 21. Ninguna de las dos identificaciones es anterior al s. IV."
+],
+"hoy": "Dos iglesias a orillas del lago, a 3 km de Cafarnaúm, con el monte de las Bienaventuranzas (1938) en la colina.",
+"fuentes": [
+"Egeria. (1999). Egeria's travels. Aris & Phillips."
+]
+},
+{
+"id": "corazin",
+"site": "corazin",
+"n": "Corazín",
+"he": "",
+"ll": [
+32.911,
+35.564
+],
+"k": "biblico",
+"actual": "Korazim · Parque Nacional, Israel",
+"biblia": [
+[
+"Mt 11:21",
+"¡Ay de ti, Corazín! ¡Ay de ti, Betsaida! Porque si en Tiro y en Sidón se hubieran hecho los milagros que han sido hechos en ustedes, hace tiempo que se habrían arrepentido."
+]
+],
+"arq": [
+"Aldea de basalto negro en la colina sobre Cafarnaúm; la sinagoga, de los ss. III–IV, conserva la «cátedra de Moisés» (Mt 23:2), un asiento de basalto con inscripción aramea.",
+"Del s. I quedan pocos restos; la aldea creció después."
+],
+"hoy": "Parque nacional con la sinagoga y casas reconstruidas en basalto."
+},
+{
+"id": "magdala",
+"site": "magdala",
+"n": "Magdala",
+"he": "Μαγδαλά",
+"ll": [
+32.825,
+35.516
+],
+"k": "biblico",
+"actual": "Migdal · orilla occidental del lago, Israel",
+"biblia": [
+[
+"Lc 8:2",
+"María, la llamada Magdalena, de la que habían salido siete demonios."
+]
+],
+"arq": [
+"Tariquea, «la de los pescados salados», tenía puerto, mercado y, según Josefo, 40 000 habitantes y 230 barcas (cifras exageradas). Desde 2009 se excava una sinagoga del s. I con frescos y la «piedra de Magdala», un bloque tallado con la menorá de siete brazos, la representación más antigua conocida fuera de Jerusalén.",
+"Se hallaron además baños rituales alimentados por agua subterránea, un mercado con piletas para el pescado y el muelle."
+],
+"hoy": "Sitio arqueológico abierto junto a un centro de peregrinos, en Migdal, al norte de Tiberíades.",
+"fuentes": [
+"Zapata-Meza, M., et al. (2018). The Magdala archaeological project. 'Atiqot, 90, 83–125."
+]
+},
+{
+"id": "tiberias",
+"site": "tiberias",
+"n": "Tiberíades",
+"he": "",
+"ll": [
+32.79,
+35.53
+],
+"k": "biblico",
+"actual": "Tiberíades · Israel",
+"biblia": [
+[
+"Jn 6:23",
+"Otras barcas habían llegado de Tiberíades cerca del lugar donde habían comido el pan."
+]
+],
+"arq": [
+"Fundada por Antipas c. 20 e. c. sobre un cementerio, por lo que los judíos observantes la evitaban al principio (Josefo); después fue sede del Sanedrín y de los masoretas, los que vocalizaron el texto hebreo. Quedan el teatro, la puerta sur y las termas de Hamat.",
+"Los evangelios no dicen que Jesús entrara en ella; Juan la menciona como origen de barcas y como nombre del lago (6:1)."
+],
+"hoy": "Ciudad turística junto al lago, con el museo de la barca de Ginosar al norte."
+},
+{
+"id": "gergesa",
+"site": "gergesa",
+"n": "Gergesa (Kursi)",
+"he": "",
+"ll": [
+32.825,
+35.65
+],
+"k": "tradicion",
+"actual": "Kursi · Parque Nacional, Israel",
+"biblia": [
+[
+"Mc 4:37–41",
+"³⁷ Y se levantó una gran tempestad de viento, y las olas se echaban en la barca, de modo que ya se llenaba. ³⁸ Él estaba en la popa, durmiendo sobre un cabezal; lo despertaron y le dijeron: «Maestro, ¿no te importa que perezcamos?». ³⁹ Y despertando, reprendió al viento y dijo al mar: «Calla, enmudece». Y cesó el viento y se hizo gran bonanza. ⁴⁰ Y les dijo: «¿Por qué tienen miedo? ¿Todavía no tienen fe?». ⁴¹ Y temieron con gran temor y se decían unos a otros: «¿Quién es éste, que aun el viento y el mar le obedecen?»."
+]
+],
+"arq": [
+"En la orilla oriental, donde una ladera cae al lago, se excavó (1970–1974) el mayor monasterio bizantino de Israel, con una capilla sobre una roca que recordaba el milagro de los endemoniados. Marcos dice «gerasenos» (Gerasa está a 50 km), Mateo «gadarenos» (Gadara, a 10 km); Orígenes propuso Gergesa, aquí.",
+"El territorio era de la Decápolis, pagano, donde se criaban cerdos."
+],
+"hoy": "Parque nacional con el monasterio, junto a la carretera de la orilla oriental."
+},
+{
+"id": "hipos",
+"site": "hipos",
+"n": "Hipos (Susita)",
+"he": "",
+"ll": [
+32.779,
+35.66
+],
+"k": "arqueo",
+"actual": "Susita · Parque Nacional, Israel",
+"biblia": [],
+"arq": [
+"Ciudad de la Decápolis sobre una meseta a 350 m sobre el lago, visible desde Cafarnaúm: calle con columnas, templos, teatro e iglesias bizantinas, excavada desde 2000 por la Universidad de Haifa. Quizá «la ciudad asentada sobre un monte que no se puede esconder» (Mt 5:14)."
+],
+"hoy": "Parque nacional; se sube a pie desde el kibutz Ein Gev."
+},
+{
+"id": "nain",
+"site": "nain",
+"n": "Naín",
+"he": "",
+"ll": [
+32.633,
+35.349
+],
+"k": "biblico",
+"actual": "Nein · Galilea, Israel",
+"biblia": [
+[
+"Lc 7:11–16",
+"¹¹ Aconteció después que iba a una ciudad llamada Naín, e iban con él sus discípulos y una gran multitud. ¹² Cuando llegó cerca de la puerta de la ciudad, he aquí que llevaban a enterrar a un muerto, hijo único de su madre, que era viuda; y una gran multitud de la ciudad iba con ella. ¹³ Al verla, el Señor se compadeció de ella y le dijo: «No llores». ¹⁴ Y acercándose tocó el féretro; los que lo llevaban se detuvieron. Y dijo: «Joven, a ti te digo, levántate». ¹⁵ Entonces el muerto se incorporó y comenzó a hablar, y lo dio a su madre. ¹⁶ Todos tuvieron temor y glorificaban a Dios diciendo: «Un gran profeta se ha levantado entre nosotros» y «Dios ha visitado a su pueblo»."
+]
+],
+"arq": [
+"Aldea al pie del monte Moré (Jebel Dahi), frente a Nazaret; tumbas rupestres antiguas junto al camino de entrada, donde el cortejo pudo cruzarse con Jesús. Iglesia franciscana (1880) sobre restos bizantinos."
+],
+"hoy": "Pequeño pueblo árabe con la capilla; a 15 km de Nazaret."
+},
+{
+"id": "tabor",
+"site": "tabor",
+"n": "Monte Tabor",
+"he": "",
+"ll": [
+32.687,
+35.391
+],
+"k": "tradicion",
+"actual": "Har Tavor · Galilea, Israel",
+"biblia": [
+[
+"Mc 9:2–8",
+"² Seis días después tomó Jesús a Pedro, a Jacobo y a Juan, y los llevó aparte, solos, a un monte alto; y se transfiguró delante de ellos. ³ Sus vestidos se volvieron resplandecientes, muy blancos, como ningún lavador en la tierra puede blanquearlos. ⁴ Y se les apareció Elías con Moisés, y hablaban con Jesús. ⁵ Pedro dijo a Jesús: «Rabí, bueno es que estemos aquí; hagamos tres tiendas: una para ti, una para Moisés y una para Elías». ⁶ Porque no sabía qué decir, pues estaban espantados. ⁷ Entonces vino una nube que los cubrió, y desde la nube una voz: «Éste es mi Hijo amado; óiganlo». ⁸ Y de pronto, mirando alrededor, ya no vieron a nadie con ellos sino a Jesús solo."
+]
+],
+"arq": [
+"Monte aislado de 588 m sobre el valle de Jezreel. Cirilo de Jerusalén (s. IV) y Jerónimo lo nombran como monte de la transfiguración; hubo tres iglesias bizantinas en la cima. En el s. I tenía una fortaleza que Josefo amuralló en 66: un «monte alto» y «aparte» (Mc 9:2) encaja mejor con el Hermón.",
+"La basílica de la Transfiguración (1924) está sobre las ruinas bizantinas y cruzadas."
+],
+"hoy": "Se sube en taxi por una carretera en zigzag; vistas de Jezreel, Nazaret y el Carmelo."
+},
+{
+"id": "cesarea_filipo",
+"site": "cesarea_filipo",
+"n": "Cesarea de Filipo",
+"he": "Καισάρεια ἡ Φιλίππου",
+"ll": [
+33.248,
+35.694
+],
+"k": "biblico",
+"actual": "Banias · Reserva natural del Hermón, Israel",
+"biblia": [
+[
+"Mt 16:13–18",
+"¹³ Llegando Jesús a la región de Cesarea de Filipo, preguntaba a sus discípulos: «¿Quién dicen los hombres que es el Hijo del Hombre?». ¹⁴ Ellos dijeron: «Unos, Juan el Bautista; otros, Elías; otros, Jeremías o uno de los profetas». ¹⁵ Les dijo: «Y ustedes, ¿quién dicen que soy yo?». ¹⁶ Respondiendo Simón Pedro dijo: «Tú eres el Mesías, el Hijo del Dios viviente». ¹⁷ Respondiendo Jesús le dijo: «Bienaventurado eres, Simón, hijo de Jonás, porque no te lo reveló carne ni sangre, sino mi Padre que está en los cielos. ¹⁸ Y yo también te digo que tú eres Pedro, y sobre esta roca edificaré mi iglesia, y las puertas del Hades no prevalecerán contra ella»."
+]
+],
+"arq": [
+"Paneas, la gruta de Pan en una de las fuentes del Jordán, con el templo de Augusto que Herodes construyó delante (20 a. e. c.) y la ciudad que Felipe refundó como Cesarea en 2 a. e. c. Excavaciones desde 1988: el santuario de Pan con nichos tallados e inscripciones, el palacio de Agripa II, la ciudad bizantina.",
+"La confesión de Pedro ocurrió «en la región» (Mt 16:13), no necesariamente en la ciudad."
+],
+"hoy": "Reserva natural con la gruta, los nichos de Pan, las cascadas del Banias y la ciudad romana."
+},
+{
+"id": "hermon",
+"site": "hermon",
+"n": "Monte Hermón",
+"he": "",
+"ll": [
+33.416,
+35.857
+],
+"k": "tradicion",
+"actual": "Jabal al-Sheikh · frontera Israel–Siria–Líbano",
+"biblia": [],
+"arq": [
+"El monte más alto de la región (2814 m), con nieve hasta el verano, visible desde todo el norte. Su cercanía a Cesarea de Filipo y la expresión «un monte alto, aparte» lo hacen el candidato preferido de muchos para la transfiguración; no hay tradición antigua de culto allí.",
+"En la cumbre hay restos de un templo de época romana."
+],
+"hoy": "Estación de esquí en el lado israelí; la cumbre está en zona militar."
+},
+{
+"id": "tiro",
+"site": "tiro",
+"n": "Tiro",
+"he": "Τύρος",
+"ll": [
+33.272,
+35.197
+],
+"k": "biblico",
+"actual": "Sur · Líbano",
+"biblia": [
+[
+"Mc 7:24–29",
+"²⁴ Levantándose de allí se fue a la región de Tiro. Y entrando en una casa, no quería que nadie lo supiera, pero no pudo esconderse. ²⁵ Una mujer, cuya hija tenía un espíritu inmundo, en cuanto oyó de él vino y se postró a sus pies. ²⁶ La mujer era griega, sirofenicia de nación, y le rogaba que echara el demonio de su hija. ²⁷ Él le decía: «Deja primero que se sacien los hijos, porque no está bien tomar el pan de los hijos y echarlo a los perrillos». ²⁸ Pero ella respondió: «Señor, también los perrillos debajo de la mesa comen de las migajas de los hijos». ²⁹ Y le dijo: «Por esta palabra, ve; el demonio ha salido de tu hija»."
+]
+],
+"arq": [
+"Ciudad fenicia, isla unida a tierra por el dique de Alejandro (332 a. e. c.); en el s. I, ciudad libre de la provincia de Siria con gran puerto. Restos romanos y bizantinos: el hipódromo, la calle con columnas, el arco. Patrimonio de la Humanidad (1984).",
+"«La región de Tiro» (Mc 7:24) es el interior montañoso, donde vivían también judíos; la mujer era «griega, sirofenicia»."
+],
+"hoy": "Ciudad del sur del Líbano con el sitio arqueológico junto al mar."
+},
+{
+"id": "sidon",
+"site": "sidon",
+"n": "Sidón",
+"he": "",
+"ll": [
+33.56,
+35.37
+],
+"k": "biblico",
+"actual": "Saida · Líbano",
+"biblia": [
+[
+"Mc 7:31",
+"Volviendo a salir de la región de Tiro, vino por Sidón al mar de Galilea, atravesando la región de la Decápolis."
+]
+],
+"arq": [
+"La otra gran ciudad fenicia, famosa por la púrpura y el vidrio; el templo de Eshmún está a las afueras. «Por Sidón» (Mc 7:31) describe un rodeo largo hacia el Golán y la Decápolis."
+],
+"hoy": "Ciudad portuaria con el castillo del mar cruzado."
+},
+{
+"id": "sicar",
+"site": "sicar",
+"n": "Sicar y el pozo de Jacob",
+"he": "Συχάρ",
+"ll": [
+32.215,
+35.29
+],
+"k": "biblico",
+"actual": "Bir Ya'qub · Nablus, Cisjordania",
+"biblia": [
+[
+"Jn 4:10–14",
+"¹⁰ Respondió Jesús y le dijo: «Si conocieras el don de Dios y quién es el que te dice “dame de beber”, tú le habrías pedido, y él te habría dado agua viva». ¹¹ La mujer le dijo: «Señor, no tienes con qué sacarla y el pozo es hondo; ¿de dónde, pues, tienes el agua viva? ¹² ¿Acaso eres tú mayor que nuestro padre Jacob, que nos dio el pozo, y de él bebieron él, sus hijos y sus ganados?». ¹³ Respondió Jesús: «Todo el que bebe de esta agua volverá a tener sed; ¹⁴ pero el que beba del agua que yo le daré no tendrá sed jamás, sino que el agua que yo le daré se hará en él una fuente de agua que salta para vida eterna»."
+],
+[
+"Jn 4:23–26",
+"²³ Pero viene la hora, y es ahora, cuando los verdaderos adoradores adorarán al Padre en espíritu y en verdad, porque también el Padre busca a tales adoradores. ²⁴ Dios es espíritu, y los que lo adoran deben adorar en espíritu y en verdad». ²⁵ Le dijo la mujer: «Sé que viene el Mesías, llamado el Cristo; cuando él venga nos anunciará todas las cosas». ²⁶ Jesús le dijo: «Yo soy, el que habla contigo»."
+]
+],
+"arq": [
+"El pozo, de 41 m de profundidad y tallado en roca, está en la cripta de la iglesia ortodoxa de Nablus, sobre restos de iglesias bizantina y cruzada; es uno de los lugares de los evangelios con mejor continuidad de tradición. Sicar es Askar, aldea al pie del Ebal, a 1 km; algunos leen «Siquem» (Tell Balata, al lado).",
+"La «parcela que Jacob dio a José» (Jn 4:5; Gn 48:22) y la tumba de José se veneran cerca."
+],
+"hoy": "El pozo se visita en la iglesia de Jacob, en el este de Nablus; se puede sacar agua del pozo."
+},
+{
+"id": "garizim",
+"site": "garizim",
+"n": "Monte Garizim",
+"he": "",
+"ll": [
+32.2,
+35.273
+],
+"k": "biblico",
+"actual": "Jabal at-Tur · Nablus, Cisjordania",
+"biblia": [
+[
+"Jn 4:20",
+"Nuestros padres adoraron en este monte, y ustedes dicen que en Jerusalén está el lugar donde se debe adorar."
+]
+],
+"arq": [
+"El monte santo de los samaritanos, con los restos de su templo (s. V a. e. c., destruido por Juan Hircano en 128 a. e. c.), excavado por Yitzhak Magen, y una ciudad helenística; encima, la iglesia octogonal bizantina de María Theotokos (484).",
+"La comunidad samaritana (unos 800 miembros) celebra todavía su Pascua en la cima."
+],
+"hoy": "Parque arqueológico sobre Nablus; la aldea samaritana de Kiryat Luza está en la ladera."
+},
+{
+"id": "ain_karem",
+"site": "ain_karem",
+"n": "Ain Karem",
+"he": "",
+"ll": [
+31.766,
+35.16
+],
+"k": "tradicion",
+"actual": "Ein Kerem · Jerusalén, Israel",
+"biblia": [
+[
+"Lc 1:46–53",
+"⁴⁶ Y María dijo: «Engrandece mi alma al Señor, ⁴⁷ y mi espíritu se alegró en Dios mi Salvador, ⁴⁸ porque miró la humillación de su sierva; pues he aquí desde ahora me llamarán bienaventurada todas las generaciones. ⁴⁹ Porque me ha hecho grandes cosas el Poderoso, y santo es su nombre, ⁵⁰ y su misericordia es de generación en generación para los que le temen. ⁵¹ Hizo proezas con su brazo; dispersó a los soberbios en el pensamiento de su corazón. ⁵² Derribó a los poderosos de sus tronos y exaltó a los humildes. ⁵³ A los hambrientos colmó de bienes y a los ricos despidió vacíos»."
+]
+],
+"arq": [
+"Aldea con manantial en las colinas al oeste de Jerusalén, identificada desde la época bizantina como la «ciudad de Judá» de Lc 1:39: iglesia de San Juan Bautista (sobre restos bizantinos) e iglesia de la Visitación. Los evangelios no dan el nombre de la aldea."
+],
+"hoy": "Barrio pintoresco de Jerusalén, con las dos iglesias y la fuente de María."
+},
+{
+"id": "belen",
+"site": "belen",
+"n": "Belén",
+"he": "Βηθλέεμ",
+"ll": [
+31.705,
+35.202
+],
+"k": "biblico",
+"actual": "Bet Lahm · Cisjordania",
+"biblia": [
+[
+"Lc 2:6–7",
+"⁶ Y sucedió que, estando ellos allí, se cumplieron los días de su alumbramiento, ⁷ y dio a luz a su hijo primogénito, lo envolvió en pañales y lo acostó en un pesebre, porque no había lugar para ellos en el aposento."
+],
+[
+"Mt 2:1–6",
+"¹ Nacido Jesús en Belén de Judea en días del rey Herodes, he aquí unos magos llegaron del oriente a Jerusalén ² diciendo: «¿Dónde está el rey de los judíos que ha nacido? Porque vimos su estrella en el oriente y venimos a adorarlo». ³ Al oírlo, el rey Herodes se turbó, y toda Jerusalén con él; ⁴ y reuniendo a todos los principales sacerdotes y escribas del pueblo les preguntaba dónde había de nacer el Mesías. ⁵ Ellos le dijeron: «En Belén de Judea, porque así está escrito por el profeta: ⁶ Y tú, Belén, tierra de Judá, de ningún modo eres la menor entre los príncipes de Judá, porque de ti saldrá un guía que pastoreará a mi pueblo Israel»."
+],
+[
+"Mi 5:2 (5:1 TM)",
+"Pero tú, Belén Efrata, pequeña para estar entre los millares de Judá, de ti me saldrá el que será gobernante en Israel; y sus salidas son desde el principio, desde los días de la eternidad."
+]
+],
+"arq": [
+"La ciudad de David, a 8 km de Jerusalén. Justino (c. 150) y Orígenes hablan de la gruta del nacimiento; Adriano puso encima un bosque de Adonis, y Constantino la basílica (339), reconstruida por Justiniano (s. VI): la iglesia en uso más antigua de Tierra Santa, con los mosaicos del s. IV bajo el suelo actual. Patrimonio de la Humanidad (2012).",
+"Belén fue una aldea de quizá mil habitantes en el s. I; las tumbas y cisternas antiguas rodean la basílica."
+],
+"hoy": "Ciudad palestina de 30 000 habitantes; la basílica, restaurada en 2013–2020, y la gruta se visitan desde la plaza del Pesebre."
+},
+{
+"id": "herodion",
+"site": "herodion",
+"n": "Herodión",
+"he": "",
+"ll": [
+31.666,
+35.241
+],
+"k": "arqueo",
+"actual": "Herodium · Cisjordania",
+"biblia": [],
+"arq": [
+"Fortaleza-palacio de Herodes sobre una colina artificial a la vista de Belén, con palacio inferior, piscina y teatro. Ehud Netzer la excavó desde 1972 y en 2007 anunció el hallazgo del mausoleo de Herodes en la ladera, con un sarcófago de piedra rosada destrozado en la Antigüedad.",
+"Josefo dice que Herodes fue sepultado allí tras morir en Jericó (4 a. e. c.)."
+],
+"hoy": "Parque nacional con la fortaleza, los túneles de Bar Kojba y el mausoleo.",
+"fuentes": [
+"Netzer, E. (2006). The architecture of Herod, the great builder. Mohr Siebeck."
+]
+},
+{
+"id": "jerusalen",
+"site": "jerusalen",
+"n": "Jerusalén",
+"he": "Ἱεροσόλυμα",
+"ll": [
+31.778,
+35.235
+],
+"k": "biblico",
+"actual": "Ciudad Vieja · Jerusalén",
+"biblia": [
+[
+"Lc 2:46–52",
+"⁴⁶ Y sucedió que después de tres días lo hallaron en el templo, sentado en medio de los maestros, oyéndolos y preguntándoles. ⁴⁷ Todos los que lo oían se asombraban de su inteligencia y de sus respuestas. ⁴⁸ Al verlo se sorprendieron, y su madre le dijo: «Hijo, ¿por qué nos has hecho esto? Mira, tu padre y yo te buscábamos angustiados». ⁴⁹ Él les dijo: «¿Por qué me buscaban? ¿No sabían que en las cosas de mi Padre me es necesario estar?». ⁵⁰ Pero ellos no entendieron la palabra que les habló. ⁵¹ Y descendió con ellos y vino a Nazaret, y les estaba sujeto; y su madre guardaba todas estas cosas en su corazón. ⁵² Y Jesús crecía en sabiduría, en estatura y en gracia ante Dios y ante los hombres."
+],
+[
+"Jn 2:13–17",
+"¹³ Estaba cerca la Pascua de los judíos, y Jesús subió a Jerusalén. ¹⁴ Y halló en el templo a los que vendían bueyes, ovejas y palomas, y a los cambistas sentados. ¹⁵ Y haciendo un azote de cuerdas, echó a todos del templo, con las ovejas y los bueyes; desparramó las monedas de los cambistas y volcó las mesas; ¹⁶ y dijo a los que vendían palomas: «Quiten esto de aquí; no hagan de la casa de mi Padre casa de mercado». ¹⁷ Sus discípulos se acordaron de que está escrito: «El celo de tu casa me consumirá»."
+],
+[
+"Lc 19:41–44",
+"⁴¹ Cuando llegó cerca, al ver la ciudad, lloró sobre ella ⁴² diciendo: «¡Si también tú conocieras, al menos en este día, lo que es para tu paz! Pero ahora está oculto a tus ojos. ⁴³ Porque vendrán días sobre ti en que tus enemigos levantarán contra ti una empalizada, te rodearán y te estrecharán por todas partes, ⁴⁴ y te derribarán a tierra, a ti y a tus hijos dentro de ti, y no dejarán en ti piedra sobre piedra, por cuanto no conociste el tiempo de tu visitación»."
+]
+],
+"arq": [
+"En tiempos de Jesús, una ciudad de unos 40 000 habitantes que se multiplicaba en las fiestas, con el templo de Herodes (explanada de 14 ha, terminada en 64), el palacio de Herodes al oeste, la Antonia al norte del templo, la ciudad alta de las casas sacerdotales y la ciudad baja hacia Siloé. Destruida por Tito en 70.",
+"Son visibles del s. I: la escalinata sur y las puertas de Hulda, el arco de Robinson, el muro occidental, la calle escalonada de Siloé, las casas quemadas del barrio judío y la base de la torre de David."
+],
+"hoy": "La Ciudad Vieja, Patrimonio de la Humanidad, con sus cuatro barrios; el Muro Occidental y el Haram al-Sharif ocupan la explanada del templo."
+},
+{
+"id": "templo",
+"site": "templo",
+"n": "El templo",
+"he": "τὸ ἱερόν",
+"ll": [
+31.778,
+35.236
+],
+"k": "biblico",
+"actual": "Haram al-Sharif · Jerusalén",
+"biblia": [
+[
+"Jn 2:19–21",
+"¹⁹ Respondió Jesús y les dijo: «Destruyan este templo, y en tres días lo levantaré». ²⁰ Dijeron los judíos: «En cuarenta y seis años fue edificado este templo, ¿y tú en tres días lo levantarás?». ²¹ Pero él hablaba del templo de su cuerpo."
+],
+[
+"Mc 11:15–17",
+"¹⁵ Llegaron a Jerusalén; y entrando en el templo comenzó a echar fuera a los que vendían y compraban en el templo, y volcó las mesas de los cambistas y las sillas de los que vendían palomas; ¹⁶ y no permitía que nadie atravesara el templo llevando utensilio alguno. ¹⁷ Y les enseñaba diciendo: «¿No está escrito: Mi casa será llamada casa de oración para todas las naciones? Pero ustedes la han hecho cueva de ladrones»."
+],
+[
+"Mc 13:1–2",
+"¹ Al salir del templo, uno de sus discípulos le dijo: «Maestro, mira qué piedras y qué edificios». ² Jesús le dijo: «¿Ves estos grandes edificios? No quedará piedra sobre piedra que no sea derribada»."
+]
+],
+"arq": [
+"Herodes empezó la reconstrucción en 20/19 a. e. c.: duplicó la explanada con muros de sillares de hasta 500 toneladas, levantó el pórtico real al sur y el santuario de mármol y oro. Josefo lo describe en Guerra V; la Misná (Midot) conserva las medidas. Nada del santuario queda en pie; de la explanada, los muros de contención y las puertas.",
+"La inscripción que prohibía la entrada de gentiles más allá de la balaustrada (Estambul; fragmento en el Museo de Israel) muestra el «atrio de los gentiles» donde estaban los vendedores."
+],
+"hoy": "La explanada es el Haram al-Sharif, con la Cúpula de la Roca (691) y la mezquita al-Aqsa; el Muro Occidental es el lugar de oración judío."
+},
+{
+"id": "betesda",
+"site": "betesda",
+"n": "Betesda",
+"he": "Βηθεσδά",
+"ll": [
+31.781,
+35.231
+],
+"k": "biblico",
+"actual": "Iglesia de Santa Ana · Jerusalén",
+"biblia": [
+[
+"Jn 5:2",
+"Hay en Jerusalén, junto a la puerta de las Ovejas, un estanque llamado en hebreo Betesda, que tiene cinco pórticos."
+]
+],
+"arq": [
+"Los Padres Blancos excavaron desde 1871 dos grandes piscinas separadas por un dique, con pórticos en los cuatro lados y uno sobre el dique: los «cinco pórticos» de Juan, que se creían inventados. Al lado, un santuario de sanación de época romana (Asclepio o Serapis) y una basílica bizantina.",
+"El paralítico de Jn 5, la tercera señal, fue sanado aquí en sábado."
+],
+"hoy": "Recinto de Santa Ana, junto a la puerta de los Leones; las piscinas se ven a varios metros de profundidad.",
+"fuentes": [
+"Gibson, S. (2005). The pool of Bethesda in Jerusalem. Proche-Orient Chrétien, 55, 270–293."
+]
+},
+{
+"id": "siloe",
+"site": "siloe",
+"n": "Siloé",
+"he": "Σιλωάμ",
+"ll": [
+31.771,
+35.235
+],
+"k": "biblico",
+"actual": "Ciudad de David · Silwan, Jerusalén",
+"biblia": [
+[
+"Jn 9:1–7",
+"¹ Al pasar vio a un hombre ciego de nacimiento. ² Y sus discípulos le preguntaron: «Rabí, ¿quién pecó, éste o sus padres, para que naciera ciego?». ³ Respondió Jesús: «Ni éste pecó ni sus padres, sino que fue para que las obras de Dios se manifiesten en él. ⁴ Nos es necesario hacer las obras del que me envió mientras es de día; viene la noche, cuando nadie puede trabajar. ⁵ Mientras estoy en el mundo, luz soy del mundo». ⁶ Dicho esto, escupió en tierra, hizo lodo con la saliva, untó el lodo sobre los ojos ⁷ y le dijo: «Ve, lávate en el estanque de Siloé» —que se traduce Enviado—. Fue, se lavó y volvió viendo."
+]
+],
+"arq": [
+"El estanque que recibía el agua del túnel de Ezequías (s. VIII a. e. c.). En 2004, al reparar una tubería, aparecieron los escalones de un estanque del s. I de unos 70 × 50 m, con monedas de Alejandro Janeo y de la revuelta del 66; de él sube al templo una calle escalonada con un canal debajo, excavada desde entonces.",
+"El estanque bizantino, más pequeño, está a 50 m, a la salida del túnel."
+],
+"hoy": "Se visita en el parque de la Ciudad de David; se puede recorrer el túnel de Ezequías con agua hasta la rodilla.",
+"fuentes": [
+"Reich, R., & Shukron, E. (2011). The date of the Siloam tunnel reconsidered. Tel Aviv, 38(2), 147–157."
+]
+},
+{
+"id": "olivos",
+"site": "olivos",
+"n": "Monte de los Olivos",
+"he": "",
+"ll": [
+31.778,
+35.245
+],
+"k": "biblico",
+"actual": "Jerusalén",
+"biblia": [
+[
+"Lc 19:41–44",
+"⁴¹ Cuando llegó cerca, al ver la ciudad, lloró sobre ella ⁴² diciendo: «¡Si también tú conocieras, al menos en este día, lo que es para tu paz! Pero ahora está oculto a tus ojos. ⁴³ Porque vendrán días sobre ti en que tus enemigos levantarán contra ti una empalizada, te rodearán y te estrecharán por todas partes, ⁴⁴ y te derribarán a tierra, a ti y a tus hijos dentro de ti, y no dejarán en ti piedra sobre piedra, por cuanto no conociste el tiempo de tu visitación»."
+],
+[
+"Hch 1:9–11",
+"⁹ Dicho esto, mientras ellos miraban, fue alzado, y una nube lo recibió y lo ocultó de sus ojos. ¹⁰ Y estando con los ojos puestos en el cielo mientras él se iba, he aquí dos varones con vestiduras blancas se pusieron junto a ellos, ¹¹ y dijeron: «Varones galileos, ¿por qué están mirando al cielo? Este mismo Jesús, que ha sido tomado de entre ustedes arriba al cielo, así vendrá como lo han visto ir al cielo»."
+]
+],
+"arq": [
+"La colina de 800 m al este del Cedrón, frente al templo, cubierta de olivos y de tumbas (el cementerio judío es el más antiguo en uso). Desde su cima bajó Jesús el domingo de ramos, en su ladera habló del fin (Mc 13:3) y en la cima la tradición pone la ascensión: Egeria vio allí la iglesia Eleona de Constantino y la del Imbomon.",
+"La capilla de la Ascensión (s. IV, reconstruida por los cruzados, hoy mezquita) conserva una «huella» en la roca."
+],
+"hoy": "Mirador clásico sobre la Ciudad Vieja; iglesias de Dominus Flevit, Pater Noster y la Ascensión."
+},
+{
+"id": "getsemani",
+"site": "getsemani",
+"n": "Getsemaní",
+"he": "",
+"ll": [
+31.779,
+35.24
+],
+"k": "biblico",
+"actual": "Basílica de la Agonía · Jerusalén",
+"biblia": [
+[
+"Mc 14:32–36",
+"³² Llegaron a un lugar llamado Getsemaní, y dijo a sus discípulos: «Siéntense aquí mientras oro». ³³ Y tomó consigo a Pedro, a Jacobo y a Juan, y comenzó a entristecerse y a angustiarse. ³⁴ Y les dijo: «Mi alma está muy triste, hasta la muerte; quédense aquí y velen». ³⁵ Yéndose un poco adelante, se postró en tierra y oraba que, si fuera posible, pasara de él aquella hora. ³⁶ Y decía: «Abba, Padre, todas las cosas son posibles para ti; aparta de mí esta copa; pero no lo que yo quiero, sino lo que tú»."
+]
+],
+"arq": [
+"Gat shemaním, «prensa de aceite»: un huerto o finca con prensa en la falda del monte, junto al camino de Betania. Egeria describe la iglesia «elegante» del s. IV, cuyos mosaicos aparecieron bajo la basílica actual (1924); la gruta de Getsemaní, al lado, conserva una prensa antigua.",
+"Los ocho olivos del huerto franciscano tienen troncos de unos 900 años (datación de 2012); sus raíces pueden ser más antiguas."
+],
+"hoy": "Basílica de las Naciones con la roca de la agonía; el huerto de los olivos, la gruta y la tumba de María al lado."
+},
+{
+"id": "caifas",
+"site": "caifas",
+"n": "Casa de Caifás",
+"he": "",
+"ll": [
+31.772,
+35.229
+],
+"k": "tradicion",
+"actual": "San Pedro in Gallicantu · monte Sion, Jerusalén",
+"biblia": [
+[
+"Mc 14:61–64",
+"⁶¹ Pero él callaba y nada respondía. Otra vez el sumo sacerdote le preguntó: «¿Eres tú el Mesías, el Hijo del Bendito?». ⁶² Jesús dijo: «Yo soy; y verán al Hijo del Hombre sentado a la diestra del Poder y viniendo con las nubes del cielo». ⁶³ Entonces el sumo sacerdote, rasgando sus vestiduras, dijo: «¿Qué necesidad tenemos ya de testigos? ⁶⁴ Han oído la blasfemia. ¿Qué les parece?». Y todos lo condenaron como reo de muerte."
+],
+[
+"Lc 22:60–62",
+"⁶⁰ Pedro dijo: «Hombre, no sé lo que dices». Y en seguida, mientras él aún hablaba, cantó el gallo. ⁶¹ Entonces, vuelto el Señor, miró a Pedro; y Pedro se acordó de la palabra del Señor, que le había dicho: «Antes que el gallo cante hoy, me negarás tres veces». ⁶² Y saliendo fuera, lloró amargamente."
+]
+],
+"arq": [
+"La iglesia de San Pedro in Gallicantu (1931) se levanta sobre cuevas y una escalera antigua que bajaba al Cedrón; la tradición de la casa de Caifás aquí es bizantina. Otros la sitúan más arriba, junto al cenáculo armenio, o en las mansiones sacerdotales del barrio judío (casa quemada, mansión palaciega), excavadas por Avigad.",
+"El osario inscrito «Yehosef bar Qayafa» apareció en 1990 en una tumba del Bosque de la Paz, al sur."
+],
+"hoy": "Iglesia con vistas a la Ciudad de David; la escalera antigua se conserva en el jardín.",
+"fuentes": [
+"Greenhut, Z. (1992). The 'Caiaphas' tomb in North Talpiyot. 'Atiqot, 21, 63–71."
+]
+},
+{
+"id": "pretorio",
+"site": "pretorio",
+"n": "Pretorio: el palacio de Herodes",
+"he": "",
+"ll": [
+31.777,
+35.228
+],
+"k": "arqueo",
+"actual": "Torre de David · puerta de Jafa, Jerusalén",
+"biblia": [
+[
+"Jn 18:36–38",
+"³⁶ Respondió Jesús: «Mi reino no es de este mundo. Si mi reino fuera de este mundo, mis servidores pelearían para que yo no fuera entregado a los judíos; pero ahora mi reino no es de aquí». ³⁷ Le dijo entonces Pilato: «¿Luego eres tú rey?». Respondió Jesús: «Tú dices que soy rey. Yo para esto he nacido y para esto he venido al mundo: para dar testimonio de la verdad. Todo el que es de la verdad oye mi voz». ³⁸ Le dijo Pilato: «¿Qué es la verdad?». Y dicho esto salió otra vez a los judíos y les dijo: «Yo no hallo en él ningún delito»."
+]
+],
+"arq": [
+"Filón y Josefo muestran a los gobernadores alojados en el palacio de Herodes cuando subían a Jerusalén; Pilato juzgó allí con toda probabilidad, en una plataforma (Gabbatha, «enlosado»). De las tres torres del palacio queda la base de una (Fasael) en la ciudadela. La Antonia, al norte del templo, es la tradición de la Vía Dolorosa (s. XIII) y del «litóstrotos» del convento de Sion, que resultó ser del s. II.",
+"En la ciudadela se han excavado muros herodianos y una puerta que algunos relacionan con la «puerta de los Esenios»."
+],
+"hoy": "Museo de la Torre de David, en la ciudadela junto a la puerta de Jafa.",
+"fuentes": [
+"Gibson, S. (2009). The final days of Jesus. HarperOne."
+]
+},
+{
+"id": "golgota",
+"site": "golgota",
+"n": "Gólgota y el Santo Sepulcro",
+"he": "Γολγοθᾶ",
+"ll": [
+31.778,
+35.23
+],
+"k": "biblico",
+"actual": "Basílica del Santo Sepulcro · Jerusalén",
+"biblia": [
+[
+"Lc 23:33–34.42–43",
+"³³ Cuando llegaron al lugar llamado Calavera, lo crucificaron allí, y a los malhechores, uno a la derecha y otro a la izquierda. ³⁴ Y Jesús decía: «Padre, perdónalos, porque no saben lo que hacen». Y repartieron sus vestidos echando suertes. ⁴² Y decía: «Jesús, acuérdate de mí cuando vengas en tu reino». ⁴³ Y le dijo: «De cierto te digo que hoy estarás conmigo en el paraíso»."
+],
+[
+"Jn 19:38–42",
+"³⁸ Después de esto, José de Arimatea, que era discípulo de Jesús, aunque en secreto por miedo a los judíos, pidió a Pilato que le permitiera llevarse el cuerpo de Jesús; y Pilato se lo permitió. Fue, pues, y se llevó el cuerpo. ³⁹ Vino también Nicodemo, el que al principio había venido a él de noche, trayendo una mezcla de mirra y áloe, como cien libras. ⁴⁰ Tomaron el cuerpo de Jesús y lo envolvieron en lienzos con las especias, como es costumbre sepultar entre los judíos. ⁴¹ En el lugar donde fue crucificado había un huerto, y en el huerto un sepulcro nuevo, en el que aún nadie había sido puesto. ⁴² Allí, pues, por causa de la preparación de los judíos, y porque el sepulcro estaba cerca, pusieron a Jesús."
+],
+[
+"Mc 16:1–7",
+"¹ Pasado el día de reposo, María Magdalena, María la de Jacobo y Salomé compraron especias para ir a ungirlo. ² Y muy de mañana, el primer día de la semana, vinieron al sepulcro, salido ya el sol. ³ Y se decían unas a otras: «¿Quién nos removerá la piedra de la entrada del sepulcro?». ⁴ Y alzando la vista vieron que la piedra había sido removida, pues era muy grande. ⁵ Entrando en el sepulcro vieron a un joven sentado a la derecha, vestido de una túnica blanca, y se espantaron. ⁶ Él les dijo: «No se espanten; buscan a Jesús nazareno, el crucificado. Ha resucitado, no está aquí; miren el lugar donde lo pusieron. ⁷ Pero vayan, digan a sus discípulos y a Pedro que él va delante de ustedes a Galilea; allí lo verán, como les dijo»."
+]
+],
+"arq": [
+"El lugar estaba fuera del segundo muro en el año 30 (el tercero, de Agripa I, lo incluyó en la ciudad hacia 44): una cantera abandonada con un peñasco y tumbas del s. I talladas en sus paredes, como las que se ven en la capilla siríaca. Adriano lo cubrió con un templo (135); Constantino lo descubrió y construyó la basílica (326–335), que Eusebio describe.",
+"La restauración del edículo (2016–2017) dejó ver el banco de roca de la tumba bajo el mármol y mortero del s. XII. La Tumba del Jardín, propuesta en 1883, es una tumba de la Edad del Hierro."
+],
+"hoy": "La basílica, compartida por seis iglesias, con el Calvario, la piedra de la unción y el edículo; se entra desde el barrio cristiano.",
+"fuentes": [
+"Biddle, M. (1999). The tomb of Christ. Sutton."
+]
+},
+{
+"id": "betania",
+"site": "betania",
+"n": "Betania",
+"he": "Βηθανία",
+"ll": [
+31.771,
+35.262
+],
+"k": "biblico",
+"actual": "Al-Eizariya · Cisjordania",
+"biblia": [
+[
+"Jn 11:25–27",
+"²⁵ Le dijo Jesús: «Yo soy la resurrección y la vida; el que cree en mí, aunque muera, vivirá; ²⁶ y todo el que vive y cree en mí no morirá jamás. ¿Crees esto?». ²⁷ Le dijo: «Sí, Señor; yo he creído que tú eres el Mesías, el Hijo de Dios, el que había de venir al mundo»."
+],
+[
+"Jn 12:3–8",
+"³ Entonces María tomó una libra de perfume de nardo puro, de mucho precio, ungió los pies de Jesús y los enjugó con sus cabellos; y la casa se llenó del olor del perfume. ⁴ Dijo Judas Iscariote, uno de sus discípulos, el que lo iba a entregar: ⁵ «¿Por qué no se vendió este perfume por trescientos denarios y se dio a los pobres?». ⁶ Pero dijo esto no porque le importaran los pobres, sino porque era ladrón, y teniendo la bolsa sustraía de lo que se echaba en ella. ⁷ Jesús dijo: «Déjala; para el día de mi sepultura lo ha guardado. ⁸ Porque a los pobres siempre los tienen con ustedes, pero a mí no siempre me tienen»."
+]
+],
+"arq": [
+"«El lugar de Lázaro» (al-Eizariya) en la ladera oriental de los Olivos, a 3 km de Jerusalén: Eusebio y Egeria conocen la tumba y la iglesia del Lazarium (s. IV), cuyos mosaicos están bajo la iglesia franciscana (1954). Excavaciones de Saller (1949–1953) hallaron casas, cisternas y tumbas del s. I.",
+"La tumba de Lázaro se visita por una escalera abierta en el s. XVI, cuando la mezquita ocupó la entrada antigua."
+],
+"hoy": "Pueblo palestino al este del muro de separación; la tumba y la iglesia están en el centro."
+},
+{
+"id": "betfage",
+"site": "betfage",
+"n": "Betfagé",
+"he": "",
+"ll": [
+31.775,
+35.252
+],
+"k": "tradicion",
+"actual": "Monte de los Olivos · Jerusalén",
+"biblia": [
+[
+"Mc 11:8–10",
+"⁸ Muchos tendían sus mantos por el camino, y otros, ramas que habían cortado de los campos. ⁹ Y los que iban delante y los que seguían gritaban: «¡Hosanna! ¡Bendito el que viene en el nombre del Señor! ¹⁰ ¡Bendito el reino que viene, de nuestro padre David! ¡Hosanna en las alturas!»."
+]
+],
+"arq": [
+"«Casa de los higos verdes», aldea en la cresta de los Olivos entre Betania y Jerusalén, desde donde partió la procesión de los ramos; la iglesia franciscana (1883) guarda una piedra con frescos cruzados que representan la escena."
+],
+"hoy": "Capilla desde la que sale cada Domingo de Ramos la procesión a Jerusalén."
+},
+{
+"id": "betania_jordan",
+"site": "betania_jordan",
+"n": "Betania al otro lado del Jordán",
+"he": "",
+"ll": [
+31.837,
+35.553
+],
+"k": "biblico",
+"actual": "Al-Maghtas · Jordania",
+"biblia": [
+[
+"Mc 1:9–11",
+"⁹ Aconteció en aquellos días que Jesús vino de Nazaret de Galilea y fue bautizado por Juan en el Jordán. ¹⁰ Y en seguida, al subir del agua, vio que los cielos se abrían y que el Espíritu, como paloma, descendía sobre él. ¹¹ Y hubo una voz desde los cielos: «Tú eres mi Hijo amado; en ti me complazco»."
+],
+[
+"Lc 3:1–3",
+"¹ En el año quince del imperio de Tiberio César, siendo Poncio Pilato gobernador de Judea, Herodes tetrarca de Galilea, su hermano Felipe tetrarca de Iturea y de Traconítide, y Lisanias tetrarca de Abilene, ² bajo el sumo sacerdocio de Anás y Caifás, vino palabra de Dios sobre Juan, hijo de Zacarías, en el desierto. ³ Y recorrió toda la región del Jordán predicando un bautismo de arrepentimiento para perdón de pecados."
+]
+],
+"arq": [
+"Jn 1:28 sitúa el bautismo de Juan en «Betania, al otro lado del Jordán», frente a Jericó. En al-Maghtas (Jordania) se excavaron desde 1996 iglesias bizantinas, estanques y escalinatas junto al wadi Kharrar y al vado, y Egeria y el mapa de Mádaba conocen el lugar; Patrimonio de la Humanidad (2015). Enfrente, Qasr el-Yahud (Cisjordania) es el lugar tradicional del lado occidental.",
+"Es también el vado por donde Israel cruzó con Josué (Jos 3) y donde Elías fue arrebatado (2 R 2)."
+],
+"hoy": "Dos sitios de bautismo, uno a cada orilla, a 10 km de Jericó; el río tiene hoy pocos metros de ancho."
+},
+{
+"id": "jerico",
+"site": "jerico",
+"n": "Jericó",
+"he": "Ἰεριχώ",
+"ll": [
+31.871,
+35.444
+],
+"k": "biblico",
+"actual": "Tell es-Sultán y Tulul Abu el-Alayiq · Cisjordania",
+"biblia": [
+[
+"Lc 19:5–10",
+"⁵ Cuando Jesús llegó a aquel lugar, mirando hacia arriba le dijo: «Zaqueo, date prisa, baja, porque hoy me es necesario quedarme en tu casa». ⁶ Él bajó de prisa y lo recibió con gozo. ⁷ Al verlo, todos murmuraban: «Ha entrado a hospedarse con un hombre pecador». ⁸ Zaqueo, puesto de pie, dijo al Señor: «He aquí, Señor, la mitad de mis bienes doy a los pobres, y si en algo he defraudado a alguien, se lo devuelvo cuadruplicado». ⁹ Jesús le dijo: «Hoy ha venido la salvación a esta casa, por cuanto él también es hijo de Abraham; ¹⁰ porque el Hijo del Hombre vino a buscar y a salvar lo que se había perdido»."
+],
+[
+"Lc 10:30–37",
+"³⁰ Tomando la palabra, Jesús dijo: «Un hombre bajaba de Jerusalén a Jericó y cayó en manos de salteadores, que lo desnudaron, lo hirieron y se fueron dejándolo medio muerto. ³¹ Por casualidad bajaba un sacerdote por aquel camino, y al verlo pasó de largo. ³² Asimismo un levita, llegando al lugar y viéndolo, pasó de largo. ³³ Pero un samaritano que iba de camino llegó junto a él, y al verlo se compadeció; ³⁴ y acercándose vendó sus heridas echándoles aceite y vino, lo puso sobre su propia cabalgadura, lo llevó a una posada y cuidó de él. ³⁵ Al día siguiente sacó dos denarios, los dio al posadero y dijo: “Cuídalo, y lo que gastes de más yo te lo pagaré a mi regreso”. ³⁶ ¿Cuál de estos tres te parece que fue prójimo del que cayó en manos de los salteadores?». ³⁷ Él dijo: «El que tuvo misericordia con él». Jesús le dijo: «Ve y haz tú lo mismo»."
+]
+],
+"arq": [
+"La Jericó de Jesús no es el tell de Josué (Tell es-Sultán, deshabitado entonces) sino la ciudad herodiana junto al wadi Qelt, con los palacios de invierno de los asmoneos y de Herodes (excavados por Netzer), piscinas, jardines y un hipódromo; Herodes murió aquí. A 250 m bajo el nivel del mar, con palmeras y bálsamo, era rica y bien gravada: de ahí los publicanos.",
+"El sicómoro de Zaqueo que se muestra es moderno; el monte de la Cuarentena, con su monasterio, domina la ciudad."
+],
+"hoy": "Ciudad palestina en el oasis; los palacios herodianos están a 2 km al oeste, junto a la carretera de Jerusalén.",
+"fuentes": [
+"Netzer, E. (2006). The architecture of Herod. Mohr Siebeck."
+]
+},
+{
+"id": "desierto_judea",
+"site": "desierto_judea",
+"n": "Desierto de Judea",
+"he": "",
+"ll": [
+31.7,
+35.4
+],
+"k": "biblico",
+"actual": "Entre Jerusalén y el mar Muerto",
+"biblia": [
+[
+"Mt 4:1–4",
+"¹ Entonces Jesús fue llevado por el Espíritu al desierto para ser tentado por el diablo. ² Y después de ayunar cuarenta días y cuarenta noches, tuvo hambre. ³ Y acercándose el tentador le dijo: «Si eres Hijo de Dios, di que estas piedras se conviertan en pan». ⁴ Pero él respondió: «Escrito está: No solo de pan vivirá el hombre, sino de toda palabra que sale de la boca de Dios»."
+]
+],
+"arq": [
+"La ladera oriental de los montes de Judá, de lluvia escasa, con wadis profundos (Qelt, Kidron) y monasterios desde el s. IV. El monte de la Cuarentena (Jebel Quruntul), sobre Jericó, es el lugar tradicional de la tentación. El camino de Jerusalén a Jericó lo atraviesa: la parábola del samaritano ocurre aquí."
+],
+"hoy": "Paisaje de colinas peladas y monasterios colgados (San Jorge de Coziba); el «Buen Samaritano» es hoy un museo junto a la carretera."
+},
+{
+"id": "maqueronte",
+"site": "maqueronte",
+"n": "Maqueronte",
+"he": "",
+"ll": [
+31.567,
+35.624
+],
+"k": "biblico",
+"actual": "Mukawir · Jordania",
+"biblia": [
+[
+"Mc 6:17–20",
+"¹⁷ Porque el mismo Herodes había enviado a prender a Juan y lo había encadenado en la cárcel por causa de Herodías, mujer de Felipe su hermano, pues se había casado con ella. ¹⁸ Porque Juan decía a Herodes: «No te es lícito tener la mujer de tu hermano». ¹⁹ Herodías lo odiaba y quería matarlo, pero no podía, ²⁰ porque Herodes temía a Juan, sabiendo que era varón justo y santo, y lo protegía; y oyéndolo quedaba muy perplejo, pero lo escuchaba de buena gana."
+]
+],
+"arq": [
+"Fortaleza asmonea reconstruida por Herodes sobre el mar Muerto, en la frontera con los nabateos; Josefo dice que Juan el Bautista fue encarcelado y decapitado aquí. Excavaciones húngaras (desde 2009) han restaurado columnas del palacio y hallado el baño, la sala del banquete y la cisterna."
+],
+"hoy": "Colina con ruinas y vista al mar Muerto, a 30 km de Mádaba.",
+"fuentes": [
+"Josefo, F. Antigüedades XVIII.5.2."
+]
+},
+{
+"id": "perea",
+"site": "perea",
+"n": "Perea",
+"he": "",
+"ll": [
+32.05,
+35.7
+],
+"k": "biblico",
+"actual": "Valle del Jordán · Jordania",
+"biblia": [
+[
+"Lc 15:20–24",
+"²⁰ Y levantándose fue a su padre. Cuando aún estaba lejos, lo vio su padre y se compadeció, y corrió, se echó sobre su cuello y lo besó. ²¹ El hijo le dijo: «Padre, pequé contra el cielo y ante ti; ya no soy digno de ser llamado tu hijo». ²² Pero el padre dijo a sus siervos: «Saquen pronto la mejor túnica y vístanlo; pongan un anillo en su mano y sandalias en sus pies; ²³ traigan el becerro gordo y mátenlo, y comamos y hagamos fiesta, ²⁴ porque este hijo mío estaba muerto y ha revivido; estaba perdido y ha sido hallado». Y comenzaron a hacer fiesta."
+]
+],
+"arq": [
+"«El otro lado» del Jordán, de Antipas: la franja entre el Yarmuk y el Arnón, con Gadara (Umm Qais) al norte y Maqueronte al sur. Camino habitual de los peregrinos galileos que evitaban Samaria, bajando por el valle hasta cruzar frente a Jericó. Jesús enseñó allí varios meses (Mc 10:1; Jn 10:40)."
+],
+"hoy": "El valle del Jordán jordano, con cultivos, y las colinas de Gilead; Pella y Gadara son los sitios visitables."
+},
+{
+"id": "emaus",
+"site": "emaus",
+"n": "Emaús",
+"he": "",
+"ll": [
+31.84,
+35.13
+],
+"k": "tradicion",
+"actual": "Qubeibeh · Cisjordania (y otras candidatas)",
+"biblia": [
+[
+"Lc 24:27–32",
+"²⁷ Y comenzando desde Moisés y por todos los profetas, les interpretaba en todas las Escrituras lo que de él decían. ²⁸ Llegaron a la aldea adonde iban, y él hizo como que iba más lejos. ²⁹ Pero ellos lo obligaron diciendo: «Quédate con nosotros, porque se hace tarde y el día ya ha declinado». Entró, pues, a quedarse con ellos. ³⁰ Y aconteció que, estando recostado a la mesa con ellos, tomó el pan, lo bendijo, lo partió y les dio. ³¹ Entonces les fueron abiertos los ojos y lo reconocieron; pero él desapareció de su vista. ³² Y se decían el uno al otro: «¿No ardía nuestro corazón en nosotros mientras nos hablaba en el camino y nos abría las Escrituras?»."
+]
+],
+"arq": [
+"Lc 24:13 dice «sesenta estadios» (11 km); algunos manuscritos, 160 (30 km). Candidatas: Qubeibeh, con iglesia cruzada y franciscana (1902) sobre una aldea romana; Abu Gosh (Kiryat Yearim), con iglesia cruzada sobre un castrum romano; y Emaús-Nicópolis (Imwas), la Emaús de los Macabeos y de Eusebio, con basílica bizantina, a 160 estadios. Ninguna es segura."
+],
+"hoy": "Qubeibeh e Imwas (junto al parque Canadá) se visitan; Abu Gosh tiene una iglesia cruzada intacta.",
+"fuentes": [
+"Fleming, J. (1983). Where is Emmaus? Biblical Archaeology Review, 9(5), 30–37."
+]
+},
+{
+"id": "egipto",
+"site": "egipto",
+"n": "Egipto (Matariya)",
+"he": "",
+"ll": [
+30.13,
+31.31
+],
+"k": "tradicion",
+"actual": "Matariya · El Cairo, Egipto",
+"biblia": [
+[
+"Mt 2:13–15",
+"¹³ Cuando ellos se fueron, he aquí un ángel del Señor se apareció en sueños a José diciendo: «Levántate, toma al niño y a su madre y huye a Egipto, y quédate allá hasta que yo te diga; porque Herodes va a buscar al niño para matarlo». ¹⁴ Él se levantó, tomó de noche al niño y a su madre, y se fue a Egipto, ¹⁵ y estuvo allá hasta la muerte de Herodes, para que se cumpliera lo que dijo el Señor por el profeta: «De Egipto llamé a mi hijo»."
+]
+],
+"arq": [
+"Mateo no dice dónde vivió la familia; en Egipto había un millón de judíos (Alejandría, el delta, Leontópolis con su templo). La tradición copta, desde el s. IV, traza un itinerario de la «Sagrada Familia» por el delta y el Alto Egipto, con el «árbol de la Virgen» en Matariya (Heliópolis) y el monasterio de Deir el-Muharraq."
+],
+"hoy": "Jardín con el sicómoro (replantado en 1672) en un barrio del norte de El Cairo; la iglesia de Abu Serga, en el Cairo copto, tiene una cripta de la tradición."
+},
+{
+"id": "gaza",
+"site": "gaza",
+"n": "Gaza",
+"he": "",
+"ll": [
+31.5,
+34.47
+],
+"k": "biblico",
+"actual": "Gaza",
+"biblia": [],
+"arq": [
+"La última ciudad antes del desierto en la vía de Egipto (Hch 8:26); en el s. I, ciudad griega reconstruida por Gabinio, con puerto. La familia pasó por aquí según el itinerario tradicional copto."
+],
+"hoy": "Ciudad de la Franja de Gaza."
+},
+{
+"id": "cesarea",
+"site": "cesarea",
+"n": "Cesarea Marítima",
+"he": "",
+"ll": [
+32.5,
+34.892
+],
+"k": "biblico",
+"actual": "Qesarya · Israel",
+"biblia": [],
+"arq": [
+"La ciudad y el puerto que Herodes construyó (22–10 a. e. c.) y la capital romana de Judea, sede del prefecto. En el teatro apareció en 1961 la inscripción de Pilato; el palacio del promontorio fue el pretorio. Pedro bautizó aquí a Cornelio y Pablo estuvo preso dos años."
+],
+"hoy": "Parque nacional con el teatro, el hipódromo, el puerto y los acueductos; la inscripción está en el Museo de Israel (copia en el sitio).",
+"fuentes": [
+"Frova, A. (1961). L'iscrizione di Ponzio Pilato a Cesarea. Rendiconti dell'Istituto Lombardo, 95, 419–434."
+]
+},
+{
+"id": "decapolis",
+"site": "decapolis",
+"n": "Decápolis",
+"he": "",
+"ll": [
+32.6,
+35.9
+],
+"k": "biblico",
+"actual": "Norte de Jordania y Golán",
+"biblia": [
+[
+"Mc 7:24–29",
+"²⁴ Levantándose de allí se fue a la región de Tiro. Y entrando en una casa, no quería que nadie lo supiera, pero no pudo esconderse. ²⁵ Una mujer, cuya hija tenía un espíritu inmundo, en cuanto oyó de él vino y se postró a sus pies. ²⁶ La mujer era griega, sirofenicia de nación, y le rogaba que echara el demonio de su hija. ²⁷ Él le decía: «Deja primero que se sacien los hijos, porque no está bien tomar el pan de los hijos y echarlo a los perrillos». ²⁸ Pero ella respondió: «Señor, también los perrillos debajo de la mesa comen de las migajas de los hijos». ²⁹ Y le dijo: «Por esta palabra, ve; el demonio ha salido de tu hija»."
+]
+],
+"arq": [
+"Liga de diez ciudades helenísticas al este del Jordán, bajo el legado de Siria: Escitópolis (Bet Shean, la única al oeste), Gadara, Hipos, Pella, Gerasa, Filadelfia (Amán), Dión, Rafana, Canata y Damasco (Plinio). Teatros, templos y foros; población mixta con minorías judías. Jesús predicó en su territorio (Mc 5:20; 7:31)."
+],
+"hoy": "Jerash (Gerasa), Umm Qais (Gadara), Bet Shean y Susita son grandes sitios arqueológicos."
+},
+{
+"id": "ramá",
+"site": "ramá",
+"n": "Ramá",
+"he": "",
+"ll": [
+31.83,
+35.22
+],
+"k": "biblico",
+"actual": "Er-Ram · Cisjordania",
+"biblia": [
+[
+"Jer 31:15",
+"Así dice el Señor: Voz fue oída en Ramá, lamento, llanto amargo: Raquel que llora por sus hijos; no quiere ser consolada por sus hijos, porque ya no están."
+]
+],
+"arq": [
+"Aldea de Benjamín a 8 km al norte de Jerusalén, donde los cautivos de Judá fueron reunidos para el exilio (Jer 40:1): por eso Raquel llora allí. Mateo lo aplica a Belén porque la tumba de Raquel está en el camino de Belén (Gn 35:19)."
+],
+"hoy": "Pueblo junto a la carretera de Ramala; la tumba de Raquel, en la entrada de Belén, es lugar de oración judío."
+}
+],
+"tramos": [
+{
+"n": 1,
+"de": "Nazaret",
+"a": "Montaña de Judá",
+"ref": "Lc 1:39",
+"txt": "María se levantó en aquellos días y fue de prisa a la montaña, a una ciudad de Judá.",
+"arq": "Unos 130 km por el camino de Samaria, cuatro o cinco jornadas; Ain Karem es tradición bizantina.",
+"pts": [
+[
+32.702,
+35.298
+],
+[
+32.55,
+35.33
+],
+[
+32.35,
+35.3
+],
+[
+32.215,
+35.29
+],
+[
+32.0,
+35.22
+],
+[
+31.85,
+35.22
+],
+[
+31.778,
+35.235
+],
+[
+31.766,
+35.16
+]
+],
+"site": "ain_karem",
+"medio": "pie",
+"viaje": 0,
+"vuelta": 1
+},
+{
+"n": 2,
+"de": "Nazaret",
+"a": "Belén",
+"ref": "Lc 2:4",
+"txt": "Subió también José desde Galilea, de la ciudad de Nazaret, a Judea, a la ciudad de David que se llama Belén.",
+"arq": "Unos 150 km, una semana con asno; por la montaña de Samaria o por el valle del Jordán.",
+"pts": [
+[
+32.702,
+35.298
+],
+[
+32.55,
+35.33
+],
+[
+32.35,
+35.3
+],
+[
+32.215,
+35.29
+],
+[
+32.0,
+35.22
+],
+[
+31.85,
+35.22
+],
+[
+31.778,
+35.235
+],
+[
+31.705,
+35.202
+]
+],
+"site": "belen",
+"medio": "asno",
+"viaje": 0
+},
+{
+"n": 3,
+"de": "Belén",
+"a": "Egipto",
+"ref": "Mt 2:14",
+"txt": "Tomó de noche al niño y a su madre, y se fue a Egipto.",
+"arq": "Unos 500 km hasta el delta por Gaza y el norte del Sinaí, dos o tres semanas; Matariya es tradición copta.",
+"pts": [
+[
+31.705,
+35.202
+],
+[
+31.53,
+35.1
+],
+[
+31.25,
+34.8
+],
+[
+31.5,
+34.47
+],
+[
+31.3,
+34.0
+],
+[
+31.1,
+33.3
+],
+[
+31.04,
+32.55
+],
+[
+30.7,
+31.9
+],
+[
+30.13,
+31.31
+]
+],
+"site": "egipto",
+"medio": "asno",
+"viaje": 0
+},
+{
+"n": 4,
+"de": "Egipto",
+"a": "Nazaret",
+"ref": "Mt 2:22–23",
+"txt": "Avisado en sueños se retiró a la región de Galilea, y fue y habitó en una ciudad llamada Nazaret.",
+"arq": "De vuelta por la vía del mar, evitando la Judea de Arquelao.",
+"pts": [
+[
+30.13,
+31.31
+],
+[
+30.7,
+31.9
+],
+[
+31.04,
+32.55
+],
+[
+31.1,
+33.3
+],
+[
+31.3,
+34.0
+],
+[
+31.5,
+34.47
+],
+[
+32.0,
+34.8
+],
+[
+32.3,
+34.9
+],
+[
+32.55,
+35.1
+],
+[
+32.702,
+35.298
+]
+],
+"site": "nazaret",
+"medio": "asno",
+"viaje": 0
+},
+{
+"n": 5,
+"de": "Nazaret",
+"a": "El Jordán",
+"ref": "Mc 1:9",
+"txt": "Jesús vino de Nazaret de Galilea y fue bautizado por Juan en el Jordán.",
+"arq": "Unos 130 km por el valle del Jordán hasta el vado frente a Jericó; al-Maghtas conserva iglesias bizantinas junto al lugar.",
+"pts": [
+[
+32.702,
+35.298
+],
+[
+32.55,
+35.45
+],
+[
+32.4,
+35.52
+],
+[
+32.2,
+35.55
+],
+[
+32.0,
+35.52
+],
+[
+31.871,
+35.444
+],
+[
+31.837,
+35.553
+]
+],
+"site": "betania_jordan",
+"medio": "pie",
+"viaje": 1
+},
+{
+"n": 6,
+"de": "El Jordán",
+"a": "Caná",
+"ref": "Jn 1:43; 2:1",
+"txt": "Al día siguiente quiso Jesús ir a Galilea. Al tercer día se hicieron unas bodas en Caná de Galilea.",
+"arq": "Con los primeros discípulos, de vuelta al norte por el valle; la primera señal.",
+"pts": [
+[
+31.837,
+35.553
+],
+[
+32.0,
+35.52
+],
+[
+32.4,
+35.52
+],
+[
+32.6,
+35.5
+],
+[
+32.747,
+35.339
+]
+],
+"site": "cana",
+"medio": "pie",
+"viaje": 1
+},
+{
+"n": 7,
+"de": "Caná",
+"a": "Cafarnaúm",
+"ref": "Jn 2:12",
+"txt": "Después descendió a Cafarnaúm, él, su madre, sus hermanos y sus discípulos.",
+"arq": "Unos 30 km de bajada hasta el lago, a 210 m bajo el nivel del mar.",
+"pts": [
+[
+32.747,
+35.339
+],
+[
+32.82,
+35.45
+],
+[
+32.88,
+35.575
+]
+],
+"site": "cafarnaum",
+"medio": "pie",
+"viaje": 1
+},
+{
+"n": 8,
+"de": "Cafarnaúm",
+"a": "Jerusalén",
+"ref": "Jn 2:13",
+"txt": "Estaba cerca la Pascua de los judíos, y Jesús subió a Jerusalén.",
+"arq": "El camino de los peregrinos galileos: el valle del Jordán, Jericó y la subida de mil metros; cuatro o cinco días.",
+"pts": [
+[
+32.88,
+35.575
+],
+[
+32.7,
+35.57
+],
+[
+32.4,
+35.52
+],
+[
+32.0,
+35.52
+],
+[
+31.871,
+35.444
+],
+[
+31.8,
+35.33
+],
+[
+31.778,
+35.235
+]
+],
+"site": "jerusalen",
+"medio": "pie",
+"viaje": 1
+},
+{
+"n": 9,
+"de": "Jerusalén",
+"a": "Sicar",
+"ref": "Jn 4:4–5",
+"txt": "Le era necesario pasar por Samaria. Llegó a una ciudad de Samaria llamada Sicar, junto a la parcela que Jacob dio a su hijo José.",
+"arq": "Dos jornadas por el camino de la montaña hasta el pozo de Jacob, al pie del Garizim.",
+"pts": [
+[
+31.778,
+35.235
+],
+[
+31.85,
+35.22
+],
+[
+32.0,
+35.22
+],
+[
+32.215,
+35.29
+]
+],
+"site": "sicar",
+"medio": "pie",
+"viaje": 1
+},
+{
+"n": 10,
+"de": "Sicar",
+"a": "Caná",
+"ref": "Jn 4:43.46",
+"txt": "Pasados los dos días salió de allí a Galilea. Vino, pues, otra vez a Caná de Galilea, donde había convertido el agua en vino.",
+"arq": "La segunda señal: el hijo del oficial real de Cafarnaúm, sanado a distancia.",
+"pts": [
+[
+32.215,
+35.29
+],
+[
+32.4,
+35.28
+],
+[
+32.55,
+35.33
+],
+[
+32.702,
+35.298
+],
+[
+32.747,
+35.339
+]
+],
+"site": "cana",
+"medio": "pie",
+"viaje": 1
+},
+{
+"n": 11,
+"de": "Nazaret",
+"a": "Cafarnaúm",
+"ref": "Mt 4:13",
+"txt": "Dejando Nazaret, vino y habitó en Cafarnaúm, junto al mar.",
+"arq": "El traslado a «su ciudad»: desde aquí recorre las aldeas del lago y de Galilea.",
+"pts": [
+[
+32.702,
+35.298
+],
+[
+32.747,
+35.339
+],
+[
+32.82,
+35.45
+],
+[
+32.88,
+35.575
+]
+],
+"site": "cafarnaum",
+"medio": "pie",
+"viaje": 1
+},
+{
+"n": 12,
+"de": "Cafarnaúm",
+"a": "Naín",
+"ref": "Lc 7:11",
+"txt": "Aconteció después que iba a una ciudad llamada Naín.",
+"arq": "Una jornada hasta el pie del monte Moré, frente a Nazaret.",
+"pts": [
+[
+32.88,
+35.575
+],
+[
+32.82,
+35.45
+],
+[
+32.747,
+35.339
+],
+[
+32.633,
+35.349
+]
+],
+"site": "nain",
+"medio": "pie",
+"viaje": 1,
+"vuelta": 1
+},
+{
+"n": 13,
+"de": "Cafarnaúm",
+"a": "Gergesa",
+"ref": "Mc 4:35",
+"txt": "Aquel día, cuando llegó la noche, les dijo: «Pasemos al otro lado».",
+"arq": "El cruce del lago en barca, con la tormenta; Kursi, en la orilla oriental, es el lugar tradicional.",
+"pts": [
+[
+32.88,
+35.575
+],
+[
+32.86,
+35.62
+],
+[
+32.825,
+35.65
+]
+],
+"site": "gergesa",
+"medio": "mar",
+"viaje": 1,
+"vuelta": 1
+},
+{
+"n": 14,
+"de": "Cafarnaúm",
+"a": "Tiro",
+"ref": "Mc 7:24",
+"txt": "Levantándose de allí se fue a la región de Tiro.",
+"arq": "Unos 60 km hacia el noroeste, fuera de Israel: la sirofenicia.",
+"pts": [
+[
+32.88,
+35.575
+],
+[
+32.95,
+35.45
+],
+[
+33.05,
+35.3
+],
+[
+33.15,
+35.22
+],
+[
+33.272,
+35.197
+]
+],
+"site": "tiro",
+"medio": "pie",
+"viaje": 2
+},
+{
+"n": 15,
+"de": "Tiro",
+"a": "Cesarea de Filipo",
+"ref": "Mc 7:31; Mt 16:13",
+"txt": "Volviendo a salir de la región de Tiro, vino por Sidón. Llegando Jesús a la región de Cesarea de Filipo…",
+"arq": "Marcos describe un gran rodeo por Sidón y la Decápolis; aquí se resume hacia las fuentes del Jordán. Ruta aproximada.",
+"pts": [
+[
+33.272,
+35.197
+],
+[
+33.4,
+35.3
+],
+[
+33.56,
+35.37
+],
+[
+33.45,
+35.55
+],
+[
+33.3,
+35.65
+],
+[
+33.248,
+35.694
+]
+],
+"site": "cesarea_filipo",
+"medio": "pie",
+"viaje": 2
+},
+{
+"n": 16,
+"de": "Cesarea de Filipo",
+"a": "Cafarnaúm",
+"ref": "Mc 9:30.33",
+"txt": "Pasaban por Galilea; no quería que nadie lo supiera. Y llegó a Cafarnaúm.",
+"arq": "De vuelta al lago tras la transfiguración, enseñando en privado a los discípulos sobre su pasión.",
+"pts": [
+[
+33.248,
+35.694
+],
+[
+33.1,
+35.65
+],
+[
+32.98,
+35.62
+],
+[
+32.91,
+35.63
+],
+[
+32.88,
+35.575
+]
+],
+"site": "cafarnaum",
+"medio": "pie",
+"viaje": 2
+},
+{
+"n": 17,
+"de": "Galilea",
+"a": "Jerusalén, por Perea",
+"ref": "Mc 10:1; Lc 9:51",
+"txt": "Levantándose de allí, vino a la región de Judea y al otro lado del Jordán. Afirmó su rostro para ir a Jerusalén.",
+"arq": "El último camino: por Perea, Jericó y Betania. Lucas lo cuenta en diez capítulos; Juan intercala los viajes a las fiestas.",
+"pts": [
+[
+32.88,
+35.575
+],
+[
+32.7,
+35.57
+],
+[
+32.5,
+35.6
+],
+[
+32.3,
+35.65
+],
+[
+32.05,
+35.7
+],
+[
+31.9,
+35.6
+],
+[
+31.871,
+35.444
+],
+[
+31.8,
+35.33
+],
+[
+31.771,
+35.262
+],
+[
+31.778,
+35.235
+]
+],
+"site": "jerusalen",
+"medio": "pie",
+"viaje": 3
+},
+{
+"n": 18,
+"de": "Betania",
+"a": "Jerusalén",
+"ref": "Mc 11:1.11",
+"txt": "Cuando se acercaban a Jerusalén, junto a Betfagé y Betania, frente al Monte de los Olivos… Entró Jesús en Jerusalén, en el templo.",
+"arq": "Los 3 km del Domingo de Ramos, sobre el pollino, bajando por los Olivos y cruzando el Cedrón; la semana entera va y viene por este camino.",
+"pts": [
+[
+31.771,
+35.262
+],
+[
+31.775,
+35.252
+],
+[
+31.778,
+35.245
+],
+[
+31.778,
+35.236
+]
+],
+"site": "templo",
+"medio": "asno",
+"viaje": 3,
+"vuelta": 1
+},
+{
+"n": 19,
+"de": "Jerusalén",
+"a": "Emaús",
+"ref": "Lc 24:13",
+"txt": "Dos de ellos iban el mismo día a una aldea llamada Emaús, que estaba a sesenta estadios de Jerusalén.",
+"arq": "Once kilómetros hacia el oeste (Qubeibeh) o treinta (Nicópolis); identificación discutida.",
+"pts": [
+[
+31.778,
+35.235
+],
+[
+31.8,
+35.19
+],
+[
+31.82,
+35.15
+],
+[
+31.84,
+35.13
+]
+],
+"site": "emaus",
+"medio": "pie",
+"viaje": 3,
+"vuelta": 1
+},
+{
+"n": 20,
+"de": "Jerusalén",
+"a": "Galilea",
+"ref": "Mt 28:16",
+"txt": "Los once discípulos se fueron a Galilea, al monte que Jesús les había señalado.",
+"arq": "El regreso al lago: la pesca de Jn 21 en Tabga y el envío a las naciones.",
+"pts": [
+[
+31.778,
+35.235
+],
+[
+31.871,
+35.444
+],
+[
+32.0,
+35.52
+],
+[
+32.4,
+35.52
+],
+[
+32.7,
+35.57
+],
+[
+32.873,
+35.549
+]
+],
+"site": "tabga",
+"medio": "pie",
+"viaje": 3
+}
+],
+"rutas": [
+{
+"n": "Vía del mar",
+"nota": "La calzada de Egipto a Damasco por la costa, Meguido, el lago (Cafarnaúm) y Hazor: la «camino del mar» de Is 9:1 que Mateo cita al instalar a Jesús en Cafarnaúm (Mt 4:15).",
+"pts": [
+[
+31.5,
+34.47
+],
+[
+31.8,
+34.7
+],
+[
+32.1,
+34.85
+],
+[
+32.5,
+34.892
+],
+[
+32.7,
+35.0
+],
+[
+32.58,
+35.22
+],
+[
+32.65,
+35.35
+],
+[
+32.79,
+35.53
+],
+[
+32.88,
+35.575
+],
+[
+33.1,
+35.7
+],
+[
+33.513,
+36.292
+]
+],
+"fuente": "Avi-Yonah, La tierra santa"
+},
+{
+"n": "Camino de la montaña",
+"nota": "La ruta de los patriarcas por la cresta de Judá y Samaria: Hebrón, Belén, Jerusalén, Betel, Siquem (Sicar), Jezreel y Galilea. Jesús la siguió al pasar por Samaria (Jn 4).",
+"pts": [
+[
+31.53,
+35.1
+],
+[
+31.705,
+35.202
+],
+[
+31.778,
+35.235
+],
+[
+31.85,
+35.22
+],
+[
+32.0,
+35.22
+],
+[
+32.215,
+35.29
+],
+[
+32.4,
+35.28
+],
+[
+32.55,
+35.33
+],
+[
+32.702,
+35.298
+]
+]
+},
+{
+"n": "Camino del Jordán",
+"nota": "El valle del Jordán, de Jericó al lago: la ruta de los peregrinos galileos que evitaban Samaria, por Perea o por la orilla occidental; cuatro o cinco días hasta Jerusalén.",
+"pts": [
+[
+31.871,
+35.444
+],
+[
+32.0,
+35.52
+],
+[
+32.4,
+35.52
+],
+[
+32.7,
+35.57
+],
+[
+32.88,
+35.575
+]
+]
+}
+],
+"ciudades_extra": [
+[
+"Tel Aviv",
+32.08,
+34.78
+],
+[
+"Haifa",
+32.79,
+34.99
+],
+[
+"Amán",
+31.95,
+35.93
+],
+[
+"Beirut",
+33.89,
+35.5
+],
+[
+"Damasco",
+33.51,
+36.29
+],
+[
+"El Cairo",
+30.04,
+31.24
+],
+[
+"Alejandría",
+31.2,
+29.92
+],
+[
+"Port Said",
+31.26,
+32.3
+],
+[
+"Beerseba",
+31.25,
+34.79
+],
+[
+"Hebrón",
+31.53,
+35.1
+],
+[
+"Ramala",
+31.9,
+35.2
+],
+[
+"Nablus",
+32.22,
+35.26
+],
+[
+"Irbid",
+32.56,
+35.85
+]
+]
+}

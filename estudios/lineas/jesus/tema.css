@@ -1,0 +1,50 @@
+/* Tema de la línea de Jesús: Orilla del lago (claro: cal, lino y agua del lago de Galilea), Noche en Getsemaní
+   (oscuro: olivar nocturno y aceite dorado) y Amanecer del tercer día (claro cálido: alba rosa y oro).
+   Reemplaza los tokens del motor de Abraham. */
+:root{
+  --bg:#edf0ea; --surface:#f7f8f3; --nav:#dfe5dc; --nav-2:#cbd5c9; --ink:#1c2422; --muted:#5a6a66; --rule:#b8c6bf;
+  --accent:#176b74; --accent-ink:#176b74; --on-accent:#f7f8f3; --warn:#9a3a2a;
+  --gold:#c99a2e; --gold-ink:#7d5c0e; --olive:#5b6e2e; --earth:#3a2e22; --sepia:#7a5e3e; --wine:#8a2a3a; --teal:#176b74; --blue:#2c5b8a; --terra:#a24a2c; --grey:#73807a;
+  --purple:#5d3a72; --azure:#3a7fa6; --rose:#b35a6a;
+  --on-c:#f7f8f3; --sea:#c9dde3; --land:#eef0e2; --river:#3b7fa2;
+  --shadow:0 18px 40px -22px rgba(30,50,45,.5); --glow:none;
+  --f-display:"Latin Modern Roman","GFS Porson","Times New Roman",serif;
+  --f-ui:"Latin Modern Sans",system-ui,sans-serif;
+  --f-mono:"Latin Modern Roman Caps","Latin Modern Roman",serif;
+  --f-tech:"Latin Modern Roman","Times New Roman",serif;
+  --f-he:"Noto Serif Hebrew","Times New Roman",serif;
+  --f-gr:"GFS Porson","Latin Modern Roman",serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121b17; --surface:#1a2520; --nav:#0d1512; --nav-2:#24332c; --ink:#ece6d4; --muted:#aab8ae; --rule:#35483f;
+  --accent:#d9b25a; --accent-ink:#e4c06c; --on-accent:#121b17; --warn:#ee9a8a;
+  --gold:#e4c06c; --gold-ink:#ecd083; --olive:#b2c27a; --earth:#d8cbae; --sepia:#cdaa7c; --wine:#e38a96; --teal:#74c8c6; --blue:#90b6e6; --terra:#e69c78; --grey:#a2aba0;
+  --purple:#c7a0dc; --azure:#8cc4e6; --rose:#e6a0ae;
+  --on-c:#121b17; --sea:#17302e; --land:#213128; --river:#6fa7cc;
+  --shadow:0 18px 40px -22px rgba(0,0,0,.9); --glow:none; color-scheme:dark}}
+:root[data-theme="amanecer"]{
+  --bg:#f6ece6; --surface:#fcf6f2; --nav:#eadbd3; --nav-2:#dcc6bb; --ink:#2b201d; --muted:#6f5c56; --rule:#d2bdb3;
+  --accent:#b35a6a; --accent-ink:#9c4454; --on-accent:#fcf6f2; --warn:#a3203a;
+  --gold:#c9922a; --gold-ink:#7d5a0e; --olive:#5e6a33; --earth:#332520; --sepia:#7c5d48; --wine:#962a44; --teal:#226f72; --blue:#3b5c8e; --terra:#a4522f; --grey:#857770;
+  --purple:#6b3e78; --azure:#3f78a4; --rose:#b35a6a;
+  --on-c:#fcf6f2; --sea:#d6dde6; --land:#f5ebe4; --river:#4a6ea6;
+  --shadow:0 18px 40px -22px rgba(80,40,40,.4); --glow:none; color-scheme:light}
+:root[data-theme="dark"]{
+  --bg:#121b17; --surface:#1a2520; --nav:#0d1512; --nav-2:#24332c; --ink:#ece6d4; --muted:#aab8ae; --rule:#35483f;
+  --accent:#d9b25a; --accent-ink:#e4c06c; --on-accent:#121b17; --warn:#ee9a8a;
+  --gold:#e4c06c; --gold-ink:#ecd083; --olive:#b2c27a; --earth:#d8cbae; --sepia:#cdaa7c; --wine:#e38a96; --teal:#74c8c6; --blue:#90b6e6; --terra:#e69c78; --grey:#a2aba0;
+  --purple:#c7a0dc; --azure:#8cc4e6; --rose:#e6a0ae;
+  --on-c:#121b17; --sea:#17302e; --land:#213128; --river:#6fa7cc;
+  --shadow:0 18px 40px -22px rgba(0,0,0,.9); --glow:none; color-scheme:dark}
+/*TEMA:ERAS*/
+.c0{--c:var(--grey);--c-ink:var(--grey);--c-on:var(--on-c)}
+.c1{--c:var(--gold);--c-ink:var(--gold-ink);--c-on:#1c2422}
+.c2{--c:var(--sepia);--c-ink:var(--sepia);--c-on:var(--on-c)}
+.c3{--c:var(--azure);--c-ink:var(--azure);--c-on:var(--on-c)}
+.c4{--c:var(--teal);--c-ink:var(--teal);--c-on:var(--on-c)}
+.c5{--c:var(--olive);--c-ink:var(--olive);--c-on:var(--on-c)}
+.c6{--c:var(--terra);--c-ink:var(--terra);--c-on:var(--on-c)}
+.c7{--c:var(--purple);--c-ink:var(--purple);--c-on:var(--on-c)}
+.c8{--c:var(--wine);--c-ink:var(--wine);--c-on:var(--on-c)}
+.c9{--c:var(--rose);--c-ink:var(--rose);--c-on:var(--on-c)}

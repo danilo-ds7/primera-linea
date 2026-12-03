@@ -44,7 +44,8 @@ DATA.setdefault("tones", DATA_ABR["tones"])
 # ---------- cabecera ----------
 rep_re(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{html.escape(META["desc"])}">')
 rep("<title>Abraham, el peregrino</title>", f"<title>{html.escape(META['titulo'])}</title>")
-rep('url("abraham/fonts/', f'url("{SLUG}/fonts/', 10)
+COMP = META.get("compartir")   # línea que presta fuentes, geografía base y relieve (p. ej. "abraham": David y Jesús)
+if not COMP: rep('url("abraham/fonts/', f'url("{SLUG}/fonts/', 10)
 
 # ---------- tema visual propio (estudios/lineas/<slug>/tema.css) ----------
 tema = LINEAS / SLUG / "tema.css"
@@ -93,8 +94,16 @@ rep("> Altares</button>", f"> {META.get('filtro_altar', 'Altares')}</button>")
 # ---------- JavaScript ----------
 rep("'tl-abraham-hito'", f"'tl-{SLUG}-hito'", 2)
 rep("'tl-abraham-theme'", f"'tl-{SLUG}-theme'", 2)
-rep("const ATL_BASE='abraham/';", f"const ATL_BASE='{SLUG}/';")
-rep(r"r.src.replace(/^abraham\//,'')", f"r.src.replace(/^{SLUG}\\//,'')")
+if COMP:   # vendor, geografía base y relieve de otra línea (ATL_SHARED); el atlas propio sigue en <slug>/mapa/atlas.json
+    rep("const ATL_BASE='abraham/';", f"const ATL_BASE='{SLUG}/', ATL_SHARED='{COMP}/';")
+    rep("css.href=ATL_BASE+'vendor/maplibre-gl.css'", "css.href=ATL_SHARED+'vendor/maplibre-gl.css'")
+    rep("js.src=ATL_BASE+'vendor/maplibre-gl.js'", "js.src=ATL_SHARED+'vendor/maplibre-gl.js'")
+    rep("['mapa/base.json','mapa/atlas.json','relieve/indice.json'].map(u=>fetch(ATL_BASE+u)",
+        "[ATL_SHARED+'mapa/base.json',ATL_BASE+'mapa/atlas.json',ATL_SHARED+'relieve/indice.json'].map(u=>fetch(u)")
+    rep("url:ATL_BASE+r.src.replace(/^abraham\\//,'')", f"url:ATL_SHARED+r.src.replace(/^{COMP}\\//,'')")
+else:
+    rep("const ATL_BASE='abraham/';", f"const ATL_BASE='{SLUG}/';")
+    rep(r"r.src.replace(/^abraham\//,'')", f"r.src.replace(/^{SLUG}\\//,'')")
 # relieve: los niveles de detalle (todo lo que no sea «amplio») aparecen al acercar
 rep("...(r.nivel==='levante'?{minzoom:5.6}:{})", "...(r.nivel!=='amplio'?{minzoom:5.6}:{})")
 B = META["atlas_limites"]   # [[lon0,lat0],[lon1,lat1]]
@@ -232,9 +241,10 @@ if META.get("medios"):   # pictogramas de transporte: tramos por mar (nave) y a 
   carro:'<circle r="11" fill="var(--surface)" opacity=".85"/><path d="M-8,0 H5 L7,-5 H-3 Z" fill="COL"/><circle cx="-4" cy="3.5" r="2.6" fill="none" stroke="COL" stroke-width="1.6"/><circle cx="3.5" cy="3.5" r="2.6" fill="none" stroke="COL" stroke-width="1.6"/>',
   asno:'<circle r="11" fill="var(--surface)" opacity=".85"/><path d="M-7,1 H4 L6,-4 L8,-2 L7,2 L5,2 L5,6 M-5,1 V6 M2,1 V6 M-7,1 L-8,-3" stroke="COL" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
   caballo:'<circle r="11" fill="var(--surface)" opacity=".85"/><path d="M-7,2 H3 L5,-5 L8,-3 L8,0 L6,0 L6,7 M-5,2 V7 M1,2 V7 M-7,2 L-9,-2 M3,-5 L0,-8" stroke="COL" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'};
-const MEDIO_NOM={mar:'Por mar, en nave',pie:'A pie, por calzada',carro:'En carro',asno:'En asno o mula',caballo:'A caballo'};
+const MEDIO_NOM=/*MEDIO_NOM*/;
 const medioSVG=(k,col)=>`<svg viewBox="-12 -12 24 24" aria-hidden="true">${(MEDIO_INNER[k]||'').replace(/COL/g,col||'currentColor')}</svg>`;
 """
+    medio_js = medio_js.replace("/*MEDIO_NOM*/", json.dumps(META.get("medio_nom") or {"mar": "Por mar, en nave", "pie": "A pie, por calzada", "carro": "En carro", "asno": "En asno o mula", "caballo": "A caballo"}, ensure_ascii=False))
     rep("const LAB_W=[", medio_js + "const LAB_W=[")
     # mapas SVG de cada hito: glifo a mitad del trayecto
     rep("for(let k=1;k<10;k++){ const [qx,qy]=at(P,k/10); boxes.push([qx-4,qy-4,8,8]); } });",
@@ -256,7 +266,8 @@ const medioSVG=(k,col)=>`<svg viewBox="-12 -12 24 24" aria-hidden="true">${(MEDI
         '<span class="pp-k">Tramo ${t.n} de ${T.length} · ≈ ${fmtKm(d)} km</span><b>${esc(t.de)} → ${esc(t.a)}</b>${t.medio&&MEDIO_INNER[t.medio]?`<span class="pp-medio m-${t.medio}">${medioSVG(t.medio)} ${MEDIO_NOM[t.medio]}</span>`:``}</div>')
     rep("en ${T.length} tramos, a pie, ", "en ${T.length} tramos: ≈ ${fmtKm(T.filter(t=>t.medio!=='mar').reduce((a,t)=>a+kmTramo(t),0))} km a pie y ≈ ${fmtKm(T.filter(t=>t.medio==='mar').reduce((a,t)=>a+kmTramo(t),0))} km por mar, ")
     rep("'Recorrer hoy en Google Maps (a pie)'", "t.medio==='mar'?'Ver el trayecto hoy en Google Maps':'Recorrer hoy en Google Maps (a pie)'")
-    rep('<span><i class="lg-r"></i>Camino</span>', '<span class="lg-ico m-pie">${medioSVG("pie")}A pie</span><span class="lg-ico m-mar">${medioSVG("mar")}Por mar</span>')
+    leg = META.get("medio_leg") or {"pie": "A pie", "mar": "Por mar"}
+    rep('<span><i class="lg-r"></i>Camino</span>', '<span class="lg-ico m-pie">${medioSVG("pie")}' + leg["pie"] + '</span><span class="lg-ico m-mar">${medioSVG("mar")}' + leg["mar"] + '</span>')
     rep_re(r"leyenda\.innerHTML='(.*?)';", lambda q: "leyenda.innerHTML=`" + q.group(1) + "`;")
     css_medios = """
 /* pictogramas de transporte (tramos por mar y a pie) */

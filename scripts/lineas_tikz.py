@@ -97,6 +97,12 @@ PREAMBULO = r"""\documentclass{article}
   \filldraw[fill=land2,draw=earth,line width=.5pt,rounded corners=1.5pt] (-12pt,4pt) rectangle (-7pt,18pt);
   \draw[wine,line width=1pt,line cap=round] (-5pt,15pt) -- (6pt,15pt) (-5pt,11pt) -- (6pt,11pt) (-5pt,7pt) -- (2pt,7pt);
 }}
+% senal: una tinaja de piedra (las señales de Juan, línea de Jesús)
+\tikzset{senal/.pic={
+  \filldraw[fill=land2,draw=earth,line width=.5pt] (-7pt,2pt) .. controls (-10pt,8pt) and (-9pt,15pt) .. (-5pt,18pt) -- (5pt,18pt) .. controls (9pt,15pt) and (10pt,8pt) .. (7pt,2pt) -- cycle;
+  \filldraw[fill=land,draw=earth,line width=.5pt,rounded corners=.8pt] (-6pt,18pt) rectangle (6pt,21.5pt);
+  \draw[teal,line width=1.1pt,line cap=round] (-4pt,9pt) .. controls (-1pt,11pt) and (1pt,7pt) .. (4pt,9pt);
+}}
 % pictogramas de transporte: nave (tramos por mar) y caminante (tramos a pie)
 \tikzset{nave/.pic={
   \fill[land,opacity=.88] (0,0) circle (9.5pt);
@@ -169,7 +175,7 @@ def mapa_tikz(n, m):
     A(f"\\clip ({fx(B[2]*ASPECT)},{fy(B[0])}) rectangle ({fx(B[3]*ASPECT)},{fy(B[1])});")
     # mar con degradado suave y orlas de costa
     A(f"\\shade[top color=sea,bottom color=seadeep] ({fx(B[2]*ASPECT-1)},{fy(B[0]-1)}) rectangle ({fx(B[3]*ASPECT+1)},{fy(B[1]+1)});")
-    PROPIO = bool(DATA.get("geo_propio"))
+    PROPIO = bool(DATA.get("geo_propio")); SOLO = PROPIO or bool(DATA.get("labw_solo"))   # rótulos solo los de la línea
     rings = G["lands"] if wide else (G["land"] if PROPIO else [(G.get("land2") or G["land"])[0]])
     landP = []
     for r in rings:
@@ -231,9 +237,9 @@ def mapa_tikz(n, m):
         st = {"seal": "mar", "reg": "region", "rel": "relieve"}[cls]
         A(f"\\node[{st},font=\\fontsize{{{fs*F*.78:.1f}}}{{{fs*F*.9:.1f}}}\\selectfont,anchor={anchor},rotate={rot}{extra}] at ({fx(lon*ASPECT)},{fy(lat)}) {{{t}}};")
     if wide:
-        for t, la_, lo_, c, fs, mn, mx in DATA.get("labw", []) + ([] if PROPIO else LAB_W):
+        for t, la_, lo_, c, fs, mn, mx in DATA.get("labw", []) + ([] if SOLO else LAB_W):
             if mn <= SC < mx and t not in m.get("sin_rotulos", []): lab(t, la_, lo_, c, fs)
-    elif PROPIO:
+    elif SOLO:
         for t, la_, lo_, c, fs, mn, mx in DATA.get("labw", []):
             if mn <= SC < mx and t not in m.get("sin_rotulos", []): lab(t, la_, lo_, c, fs, anchor="west")
     else:

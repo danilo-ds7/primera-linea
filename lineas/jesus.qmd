@@ -1,0 +1,22 @@
+---
+title: "Jesús, el Mesías prometido"
+subtitle: "De Nazaret a Jerusalén · 68 hitos · c. 5 a. e. c.–30 e. c."
+description: "Desde el anuncio del ángel a María hasta la ascensión: los cuatro evangelios en una sola línea, con mapas de Galilea y Judea sobre relieve real, pasajes en griego y hebreo, las siete señales de Juan, arqueología y los lugares hoy. Donde el orden de los evangelios no está claro, la línea lo dice."
+date: 2026-12-02
+categories: [Líneas de tiempo]
+order: 5
+numero: "Línea 5"
+body-classes: serie-atributos linea-tiempo
+---
+
+«Y el Verbo se hizo carne y habitó entre nosotros» (Juan 1:14). Sesenta y ocho hitos siguen a Jesús desde que Gabriel entra en una casa de Nazaret hasta que una nube lo oculta en el Monte de los Olivos: Belén, Egipto, los años ocultos, el Jordán, el lago de Galilea, Tiro y Cesarea de Filipo, el camino por Perea, Betania, la última semana, la cruz y la resurrección. Cada hito coteja los cuatro evangelios con la Escritura que él mismo citó, los comentaristas, el mundo de Herodes y Roma, y la arqueología.
+
+Los evangelios no son crónicas: cada uno ordena sus materiales con libertad, y Juan sigue un orden distinto al de Mateo, Marcos y Lucas. Por eso varios hitos llevan la marca «orden» y dicen qué pudo ser antes o después: la visita de los magos, la purificación del templo, el rechazo en Nazaret, el Sermón del monte, la unción en Betania, la fecha de la última cena. Las fechas siguen la cronología que pone la cruz en el año 30; la alternativa más seguida, el 33, se señala.
+
+Abraham, Moisés y David caminaron; Pablo navegó. Jesús recorre a pie Galilea, Samaria y Judea, cruza el lago en barca y entra en Jerusalén sobre un asno: en los mapas, cada tramo lleva su pictograma. Las siete señales de Juan —de las tinajas de Caná a la tumba de Lázaro— marcan su lugar en el atlas con una tinaja.
+
+{{< include _jesus.html >}}
+
+<p class="linea-nota">La línea se abre en una pestaña nueva, a pantalla completa. Dentro se avanza con las flechas o el teclado (← →), las fechas se acercan con las lupas o con <kbd>+</kbd>/<kbd>−</kbd>, y al tocar una aldea, una señal o un tramo del camino en los mapas se leen el pasaje, la arqueología y qué hay allí hoy. El <b>Atlas</b> muestra toda la vida, de Belén y Egipto al lago y a Jerusalén. El botón <b>⛶ Pantalla completa</b> (o la tecla <kbd>F</kbd>) la lleva a toda la pantalla; <b>✕ Cerrar</b> cierra la pestaña y vuelve a esta presentación. Las fechas son aproximadas.</p>
+
+[← Volver a las líneas de tiempo](../lineas.qmd)

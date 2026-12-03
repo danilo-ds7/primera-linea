@@ -56,7 +56,8 @@ def mini(html: str, slug: str, nodos_json: Path) -> str:
         x = 5 + i * (90 / (k - 1)) if k > 1 else 50
         he = (f'<span class="lm-he" lang="he" dir="rtl">{nd["he"]}</span>' if nd.get("he") else
               f'<span class="lm-he lm-gr" lang="grc">{nd["gr"]}</span>' if nd.get("gr") else "")   # griego: líneas del NT (Pablo)
-        y = anio(nd["y"]) if i == k - 1 else "c. " + str(abs(round(nd["y"])))
+        cambia_era = i < k - 1 and (nd["y"] < 0) != (nodos[i + 1]["y"] < 0)   # último nodo de una era (a. e. c. → e. c.): con sufijo
+        y = anio(nd["y"]) if i == k - 1 or cambia_era else "c. " + str(abs(round(nd["y"])))
         pts.append(f'<span class="lm-nodo" style="left:{x:.2f}%;--d:{i * 0.12:.2f}s">{he}'
                    f'<span class="lm-pt"></span><span class="lm-es">{nd["es"]}</span>'
                    f'<span class="lm-y">{y}</span></span>')
