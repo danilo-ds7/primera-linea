@@ -410,6 +410,12 @@ body.cmp-view main{padding-bottom:calc(32px + env(safe-area-inset-bottom,0px))}
 .seg{display:inline-grid;grid-auto-flow:column;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px;justify-self:start}
 .seg button{border:0;background:transparent;border-radius:9px;min-height:36px;padding:0 14px;font-weight:700;font-size:.88rem;color:var(--muted)}
 .seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.p-margen{display:grid;grid-template-columns:minmax(0,1fr) minmax(84px,30%);gap:12px;align-items:start}
+.p-notas{border-left:1px solid var(--gold);padding-left:10px;display:grid;gap:2px}
+.p-nw{margin:6px 0 0;font:italic 400 1.05rem/1.2 var(--serif);color:var(--ink)}
+.p-nw[lang="he"]{font-family:var(--heb);font-style:normal;text-align:right}
+.p-nw[lang="grc"]{font-family:var(--grk)}
+.p-nd{margin:0;font-size:.74rem;line-height:1.3;color:var(--gold);overflow-wrap:anywhere}
 .p-texto{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:22px 22px 18px;display:grid;gap:10px}
 .p-texto .es{margin:0;font:400 1.35rem/1.65 var(--serif);color:var(--ink)}
 .p-texto .or{margin:0;font-size:1.55rem;line-height:1.9;color:var(--ink)}
@@ -1838,7 +1844,17 @@ details.acc > .in{padding:0 16px 16px;display:grid;gap:10px}
     if(!E.cap1){
       if(or){ var o=el("p","or "+cls, E.textoOrig||"Sin texto original para este versículo."); o.lang=E.he?"he":"grc"; box.append(o);
         if(!E.textoOrig) box.append(botonMs(E.r, refPasaje(E))); }
-      else box.append(el("p","es",E.texto||""));
+      else {
+        // Notas al margen (diseño A + B): palabras clave del original con transliteración, Strong y traducción
+        var notas=(E.filo||[]).slice(0,3);
+        if(notas.length){
+          var fila=el("div","p-margen"), tx=el("p","es",E.texto||""), asd=el("aside","p-notas"); asd.setAttribute("aria-label","Palabras del original");
+          notas.forEach(function(c){ var w=String(c.t[0]||"").replace(/[׃,.;·:]/g,""), cod=String(c.t[1]||"").split("/")[0].replace(/[a-z]+$/,"");
+            var o=el("p","p-nw",w); o.lang=E.he?"he":"grc"; if(E.he) o.dir="rtl";
+            asd.append(o, el("p","p-nd",[(c.e&&c.e.x)||"", cod, (c.e&&c.e.es&&c.e.es[0])||""].filter(Boolean).join(" · "))); });
+          fila.append(tx, asd); box.append(fila);
+        } else box.append(el("p","es",E.texto||""));
+      }
       box.append(el("p","ver", or ? (E.he?"Códice de Leningrado (Westminster)":"SBL Greek New Testament") : "Reina-Valera 1909"));
       var lk=el("button","lnk","Leer y estudiar todo el capítulo "+E.r.cap); lk.type="button"; lk.onclick=function(){ estudiar(E.r.libro+" "+E.r.cap); }; box.append(lk);
     } else {
