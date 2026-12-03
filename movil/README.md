@@ -30,13 +30,15 @@ Sin esto la app funciona como invitado y guarda todo en el teléfono.
 3. Copia `.env.example` como `.env` y completa `EXPO_PUBLIC_SUPABASE_URL` y `EXPO_PUBLIC_SUPABASE_ANON_KEY` (Supabase → Settings → API).
 4. Para Google y Apple: actívalos en Supabase → Authentication → Providers y agrega `yada://cuenta` (y, en desarrollo, la URL `exp://…/--/cuenta` que muestra Expo) a las Redirect URLs.
 
-## Activar el asistente IA (Gemini, nivel gratuito)
+## Activar el asistente IA (Claude)
 
-1. Entra a [aistudio.google.com](https://aistudio.google.com) con tu Gmail → **Get API key** → **Create API key**.
-2. En `movil/.env` (copia de `.env.example`) pega la clave en `EXPO_PUBLIC_GEMINI_KEY`.
-3. Detén la app (`Ctrl+C`) y vuelve a escribir `npx expo start`.
+La IA que conversa es **Claude** (API de Anthropic), a través del servidor intermedio de [`servidor/`](servidor/asistente-worker.js) (Cloudflare Workers). La clave queda como secreto del servidor; ni la app ni la web la llevan dentro.
 
-Así la clave queda dentro de la app: sirve para probar en Expo Go, no para publicar. **Para publicar**, la clave va en el servidor intermedio de [`servidor/`](servidor/asistente-worker.js) (Cloudflare Workers, gratis): `npx wrangler login`, `npx wrangler secret put GEMINI_KEY`, `npx wrangler deploy`; la dirección que entrega va en `EXPO_PUBLIC_ASISTENTE_URL` y se borra `EXPO_PUBLIC_GEMINI_KEY`. El modelo se cambia con `EXPO_PUBLIC_GEMINI_MODELO` (por defecto `gemini-flash-latest`). En el nivel gratuito, Google puede usar las consultas para mejorar sus productos.
+1. Crea la clave en https://console.anthropic.com → API Keys (la API se paga por uso, aparte de la suscripción de Claude).
+2. En `movil/servidor`: `npx wrangler login`, `npx wrangler secret put ANTHROPIC_API_KEY`, `npx wrangler deploy`. Opcional, solo para los embeddings de la pestaña Análisis: `npx wrangler secret put GEMINI_KEY`.
+3. La dirección que entrega (`https://yada-asistente.<cuenta>.workers.dev`) va en `movil/.env` como `EXPO_PUBLIC_ASISTENTE_URL` y en `app/config.js → ia.proxy` (web).
+
+Modelo por defecto: `claude-sonnet-5-5` (se cambia con `EXPO_PUBLIC_IA_MODELO` o `ia.modelo`). El servidor solo responde a las páginas de `ORIGENES` (en `asistente-worker.js`). Sin servidor, `EXPO_PUBLIC_GEMINI_KEY` sigue sirviendo para probar con Gemini en Expo Go.
 
 ## Asistente de estudio (IA)
 
@@ -82,7 +84,7 @@ movil/
 ├── src/theme/tokens.ts      # colores (3 modos), tipografía, espaciado, radios (Fase 4)
 ├── src/data/                # libros y citas, lectura de datos con copia sin conexión, estudio, morfología
 ├── src/services/            # Supabase, sesión, recientes y guardados
-├── servidor/              # Worker de Cloudflare para el asistente (guarda la clave de Gemini)
+├── servidor/              # Worker de Cloudflare para el asistente (guarda la clave de Claude)
 ├── supabase/schema.sql
 ├── assets/                  # ícono, splash, onboarding, estados vacíos, escenas (ver assets/README.md)
 ├── docs/                    # Fases 2, 4 y 5, prototipo navegable y capturas

@@ -1,14 +1,14 @@
-// Asistente de estudio con IA (Google Gemini).
+// Asistente de estudio con IA: Claude (API de Anthropic) a través del Worker de movil/servidor/.
 // Dos formas de conectarlo (ver movil/README.md):
-//  1) Servidor intermedio (recomendado para publicar): EXPO_PUBLIC_ASISTENTE_URL apunta al Worker de movil/servidor/,
-//     que guarda la clave de Gemini. La clave nunca viaja dentro de la app.
+//  1) Servidor intermedio (la forma oficial): EXPO_PUBLIC_ASISTENTE_URL apunta al Worker, que guarda la clave de Claude
+//     (y la de Gemini, solo para embeddings). Las claves nunca viajan dentro de la app.
 //  2) Directo, solo para probar en Expo Go: EXPO_PUBLIC_GEMINI_KEY en movil/.env (la clave queda dentro de la app).
 import { armarEstudio, Estudio, lexico } from '@/data/estudio';
 import { leerCita, textoCita } from '@/data/libros';
 
 const URL_SERVIDOR = process.env.EXPO_PUBLIC_ASISTENTE_URL ?? '';
 const CLAVE = process.env.EXPO_PUBLIC_GEMINI_KEY ?? '';
-export const MODELO = process.env.EXPO_PUBLIC_GEMINI_MODELO || 'gemini-flash-latest';
+export const MODELO = process.env.EXPO_PUBLIC_IA_MODELO || process.env.EXPO_PUBLIC_GEMINI_MODELO || (URL_SERVIDOR ? 'claude-sonnet-5-5' : 'gemini-flash-latest');
 export const asistenteDisponible = Boolean(URL_SERVIDOR || CLAVE);
 
 export type Mensaje = { rol: 'usuario' | 'asistente'; texto: string };

@@ -4,11 +4,12 @@
 // 2. Publica el intermediario tools/apibible-worker.js (Cloudflare Workers, gratis) con tu clave como secreto,
 //    para que la clave no quede a la vista en el sitio público. Pega aquí su dirección en «proxy».
 // 3. Agrega en «biblias» el id de cada Biblia (lo muestra API.Bible), un nombre y el idioma (es, en).
-// IA (pestañas Análisis y Preguntar): dirección del Worker de movil/servidor/asistente-worker.js (Gemini; la clave queda como secreto).
+// IA (pestañas Preguntar y Análisis): dirección del Worker de movil/servidor/asistente-worker.js. Conversa con Claude (API de Anthropic);
+// la clave queda como secreto del Worker. Los embeddings de Análisis usan Gemini.
 window.LECTOR_CONFIG = {
   ia: {
     proxy: "",            // por ejemplo "https://yada-asistente.TU-USUARIO.workers.dev"
-    modelo: "gemini-flash-latest",
+    modelo: "claude-sonnet-5-5",
     embeddings: "gemini-embedding-001"
   },
   apibible: {

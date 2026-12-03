@@ -1,6 +1,6 @@
 // Service worker del Lector: guarda la app y los estudios para usarlos sin conexión.
 // Al agregar o cambiar estudios, sube el número de VERSION para que los celulares descarguen lo nuevo.
-const VERSION = "lector-v30";
+const VERSION = "lector-v31";
 const BASE = ["./", "index.html", "diccionarios.js", "manifest.webmanifest", "mineria.js", "mineria-core.js", "mineria.css", "asistente.js", "asistente.css", "config.js",
   "iconos/icono-192.png", "iconos/icono-512.png", "iconos/icono-maskable-512.png",
   "iconos/apple-touch-icon.png", "iconos/favicon-32.png", "comparaciones/notas.json",
