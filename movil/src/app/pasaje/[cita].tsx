@@ -186,7 +186,6 @@ function HerramientasVerso({ cita, capitulo, nota, color }: { cita: string; capi
     ] : []),
     { k: 'comparar', nombre: 'Comparar', icono: 'columnas', on: () => router.push({ pathname: '/comparar/[cita]', params: { cita } }) },
     { k: 'asistente', nombre: 'Asistente', icono: 'chispa', on: () => router.push({ pathname: '/asistente', params: { cita } }) },
-    { k: 'analisis', nombre: 'Análisis', icono: 'mineria', on: () => router.navigate({ pathname: '/analisis', params: { q: cita.replace(/:\d+$/, '') } }) },
   ];
   return (
     <View style={{ gap: espacio.s }}>

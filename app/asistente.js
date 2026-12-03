@@ -264,6 +264,7 @@
   });
 
   window.YadaAsistente = { ver: ver };
+  window.YadaLibro = libro;
   function init() {
     if (init.hecho) return; init.hecho = true;
     raiz = $("asistente"); if (!raiz) return;

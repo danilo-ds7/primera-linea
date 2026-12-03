@@ -30,3 +30,19 @@ body.as-view .portada,body.as-view #inicio{display:none}
 .vistas button{min-width:0;overflow:hidden}
 .vistas button>span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
 @media (max-width:760px){.vistas-in .vistas .lg{display:none}.vistas-in .vistas button{padding:0 2px;font-size:.72rem}}
+/* Palabras del capítulo (palabras.js) */
+.pl-caja{margin:0 0 12px;border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden}
+.pl-caja summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;padding:14px 16px;font:700 .98rem var(--sans);color:var(--ink)}
+.pl-caja summary::-webkit-details-marker{display:none}
+.pl-caja summary::before{content:"▸";color:var(--accent)}
+.pl-caja[open] summary::before{content:"▾"}
+.pl-caja summary small{font-weight:500;color:var(--muted);font-size:.82rem}
+.pl-cuerpo{padding:0 16px 16px;display:grid;gap:14px}
+.pl-nube{line-height:1.5;text-align:center;font-family:var(--serif);color:var(--ink);overflow-wrap:anywhere}
+.pl-nube span{display:inline-block;margin:0 .25em}
+.pl-top{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.pl-top li{display:grid;grid-template-columns:minmax(0,7.5rem) 1fr auto;align-items:center;gap:8px;font-size:.9rem}
+.pl-top li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pl-top li i{display:block;height:8px;border-radius:4px;background:var(--accent);opacity:.75}
+.pl-top li b{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:700}
+.pl-nota{margin:0;font-size:.82rem;color:var(--muted)}
