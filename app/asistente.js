@@ -253,7 +253,7 @@
     if (!b) { b = document.createElement("div"); b.id = "ia-barra"; b.className = "as-acciones"; var c = $("cuatro"); if (c && c.parentNode === pas) pas.insertBefore(b, c.nextSibling); else pas.appendChild(b); }
     if (b.dataset.cita === cita) return;
     b.dataset.cita = cita;
-    b.innerHTML = '<span class="as-chispa" aria-hidden="true">✦</span><button type="button" class="mn-chip" data-ia="explicar">Explicar con IA</button><button type="button" class="mn-chip" data-ia="preguntar">Preguntar</button><button type="button" class="mn-chip" data-ia="investigar">Investigar</button>';
+    b.innerHTML = '<span class="as-chispa" aria-hidden="true">✦</span><button type="button" class="mn-chip" data-ia="explicar">Explicar</button><button type="button" class="mn-chip" data-ia="preguntar">Preguntar</button>';
   }
   document.addEventListener("click", function (e) {
     var b = e.target.closest("#ia-barra [data-ia]"); if (!b) return;

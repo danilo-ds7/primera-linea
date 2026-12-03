@@ -81,6 +81,8 @@ button{font:inherit;cursor:pointer;color:inherit}
 .bar a.home{font-weight:800;text-decoration:none;color:var(--ink);letter-spacing:-.02em;display:flex;align-items:center;gap:8px;min-height:44px}
 .bar a.home img{width:26px;height:26px;border-radius:7px}
 .bar .sp{flex:1}
+.bar-ic{width:40px;height:40px;border-radius:999px;border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;color:var(--ink);flex:none}
+.bar-ic svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .ibtn{border:1px solid var(--line);background:var(--surface);border-radius:999px;min-height:40px;padding:0 14px;font-weight:700;font-size:.88rem;display:inline-flex;align-items:center;gap:6px}
 a.ibtn{text-decoration:none;color:var(--accent)}
 .ibtn.acc{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
@@ -706,6 +708,8 @@ details.acc > .in{padding:0 16px 16px;display:grid;gap:10px}
   <span class="sp"></span>
   <button class="ibtn acc" id="instalar" type="button" hidden>Instalar</button>
   <button class="ibtn" id="volver" type="button" hidden>Estudios</button>
+  <a class="bar-ic" href="../diccionarios.html" aria-label="Léxicos y diccionarios" title="Léxicos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2zm0 0a2 2 0 0 0 2 2h12"/><path d="M9 8h5M9 12h5"/></svg></a>
+  <a class="bar-ic" href="../index.html" aria-label="Ir al sitio Conociendo" title="Sitio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></a>
   <div class="modos" role="group" aria-label="Modo de lectura">
     <button type="button" data-modo="noche" aria-pressed="false" title="Noche"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 15.5A7 7 0 0 1 8.5 5a7 7 0 1 0 7 10.5z" class="lleno"/><path d="M18 3.5v3M16.5 5h3M20.5 9.5v2M19.5 10.5h2"/></svg><span>Noche</span></button>
     <button type="button" data-modo="papel" aria-pressed="false" title="Papel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l3 3v15H6z"/><path d="M9 9h6M9 13h6M9 17h4"/></svg><span>Papel</span></button>
@@ -737,13 +741,6 @@ details.acc > .in{padding:0 16px 16px;display:grid;gap:10px}
         <button type="button" class="icb" id="vdia-sh" aria-label="Compartir el versículo del día"><svg viewBox="0 0 24 24"><path d="M12 3v13M7 8l5-5 5 5"/><path d="M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg></button>
       </div>
     </article>
-    <nav class="accesos" aria-label="Accesos rápidos">
-      <button type="button" data-a="elegir"><span class="bub"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>Elegir</button>
-      <button type="button" data-a="comparar"><span class="bub"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg></span>Comparar</button>
-      <button type="button" data-a="preguntar"><span class="bub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/></svg></span>Preguntar</button>
-      <a href="../diccionarios.html" data-a="dic"><span class="bub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M9 8h5M9 12h5"/></svg></span>Léxicos</a>
-      <a href="../index.html" data-a="sitio"><span class="bub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></span>Sitio</a>
-    </nav>
     <form class="inicio-in" id="f" autocomplete="off">
       <p class="saludo">¿Qué pasaje quieres estudiar?</p>
       <div class="pk" id="pk"></div>
@@ -1873,7 +1870,7 @@ details.acc > .in{padding:0 16px 16px;display:grid;gap:10px}
     var vs=Object.keys(E.capTxt).length, ncap=(IDX&&IDX[String(E.nl)]||[]).length;
     $("p-prev").disabled = E.cap1 ? (E.r.cap<=1) : (E.r.ver<=1 && E.r.cap<=1);
     $("p-next").disabled = E.cap1 ? (E.r.cap>=ncap) : (E.r.ver>=vs && E.r.cap>=ncap);
-    var c=el("button","icb","Comparar en el original"); c.type="button"; c.onclick=function(){ verComparar(); comparar(E.r.libro+" "+E.r.cap+":"+(E.cap1?1:E.r.ver)); }; acts.append(c);
+
     if(manuscritos(E.r).length){ var ms=el("button","icb","Manuscritos (imágenes)"); ms.type="button"; ms.onclick=function(){ verManuscritos(E.r, refPasaje(E)); }; acts.append(ms); }
     var sh=el("button","icb","Compartir"); sh.type="button"; sh.onclick=compartir; acts.append(sh);
     var a1=el("a","icb","Biblia Paralela"); a1.href=linkBP({bp:E.r.bp, cap:E.r.cap, ver:E.cap1?1:E.r.ver}); a1.target="_blank"; a1.rel="noopener"; acts.append(a1);
@@ -2137,7 +2134,8 @@ details.acc > .in{padding:0 16px 16px;display:grid;gap:10px}
     window.scrollTo(0,0);
   }
   function salirComparar(){ $("comparar").hidden=true; document.body.classList.remove("cmp-view"); marcarVista("estudio"); }
-  $("v-comparar").addEventListener("click", verComparar);
+  // Parsimonia: la pestaña Comparación abre el pasaje que se está estudiando (antes era un botón aparte)
+  $("v-comparar").addEventListener("click", function(){ var E=state.est; verComparar(); if(E && E.r){ var ref=E.r.libro+" "+E.r.cap+":"+(E.cap1?1:E.r.ver); if(!state.cmp || $("qc").value!==ref) comparar(ref); if(window.YadaSinc) window.YadaSinc.ir(ref); } });
   $("v-estudio").addEventListener("click", function(){
     salirComparar();
     if(location.hash==="#comparar"){ history.replaceState(null,"",location.pathname+location.search); }
