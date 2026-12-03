@@ -1,3 +1,4 @@
+// ALTERNATIVA. El servidor oficial es la función de Netlify netlify/functions/asistente.mjs (mismo patrón que el chat de DSDATA).
 // Servidor intermedio de la IA de Conociendo (Cloudflare Workers, plan gratuito).
 // La IA que conversa es Claude (API de Anthropic). Las claves quedan como secretos: ni la app móvil ni la web las llevan dentro.
 // Atiende: conversación y extracción en JSON (Claude, /v1/messages) y embeddings (Gemini, solo para la pestaña Análisis).
@@ -12,7 +13,7 @@
 //   - movil/.env como EXPO_PUBLIC_ASISTENTE_URL
 //   - app/config.js como ia.proxy (app web del sitio)
 
-const CLAUDE_POR_DEFECTO = 'claude-sonnet-5-5';
+const CLAUDE_POR_DEFECTO = 'claude-opus-5-5';
 const ORIGENES = ['https://danilo-ds7.github.io', 'http://localhost', 'http://127.0.0.1'];
 const MODELO_POR_DEFECTO = 'gemini-flash-latest';
 const EMB_POR_DEFECTO = 'gemini-embedding-001';

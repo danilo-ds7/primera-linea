@@ -1,0 +1,9 @@
+{
+  "name": "conociendo-asistente",
+  "private": true,
+  "type": "module",
+  "description": "Funciones de Netlify del asistente de IA de Conociendo (Claude). El sitio sigue en GitHub Pages.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.11.0"
+  }
+}

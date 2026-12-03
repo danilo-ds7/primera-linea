@@ -32,13 +32,13 @@ Sin esto la app funciona como invitado y guarda todo en el teléfono.
 
 ## Activar el asistente IA (Claude)
 
-La IA que conversa es **Claude** (API de Anthropic), a través del servidor intermedio de [`servidor/`](servidor/asistente-worker.js) (Cloudflare Workers). La clave queda como secreto del servidor; ni la app ni la web la llevan dentro.
+Igual que el chat de DSDATA: la IA es **Claude Opus 5.5** (API de Anthropic, esfuerzo bajo, caché del prompt y respaldo automático) en una función de Netlify, [`netlify/functions/asistente.mjs`](../netlify/functions/asistente.mjs) (`POST /api/asistente`). La clave queda en Netlify; ni la app ni la web la llevan dentro. El sitio sigue en GitHub Pages.
 
-1. Crea la clave en https://console.anthropic.com → API Keys (la API se paga por uso, aparte de la suscripción de Claude).
-2. En `movil/servidor`: `npx wrangler login`, `npx wrangler secret put ANTHROPIC_API_KEY`, `npx wrangler deploy`. Opcional, solo para los embeddings de la pestaña Análisis: `npx wrangler secret put GEMINI_KEY`.
-3. La dirección que entrega (`https://yada-asistente.<cuenta>.workers.dev`) va en `movil/.env` como `EXPO_PUBLIC_ASISTENTE_URL` y en `app/config.js → ia.proxy` (web).
+1. Clave: console.anthropic.com → API Keys (puede ser la misma de DSDATA). Fijar un límite de gasto mensual: el asistente es público.
+2. Netlify → «Add new site → Import from GitHub» → `danilo-ds7/primera-linea` (la configuración está en `netlify.toml`: solo publica la función, no renderiza Quarto). Variables: `ANTHROPIC_API_KEY` y, opcional para los embeddings de Análisis, `GEMINI_KEY`.
+3. La dirección `https://<sitio>.netlify.app/api/asistente` va en `app/config.js → ia.proxy` (web) y en `movil/.env` como `EXPO_PUBLIC_ASISTENTE_URL`.
 
-Modelo por defecto: `claude-sonnet-5-5` (se cambia con `EXPO_PUBLIC_IA_MODELO` o `ia.modelo`). El servidor solo responde a las páginas de `ORIGENES` (en `asistente-worker.js`). Sin servidor, `EXPO_PUBLIC_GEMINI_KEY` sigue sirviendo para probar con Gemini en Expo Go.
+Solo responde a las páginas de `ORIGENES` (en `asistente.mjs`). Alternativa: el Worker de Cloudflare de `servidor/`. Sin servidor, `EXPO_PUBLIC_GEMINI_KEY` sirve para probar con Gemini en Expo Go.
 
 ## Asistente de estudio (IA)
 

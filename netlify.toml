@@ -1,0 +1,9 @@
+# Netlify solo aloja la función del asistente de IA (POST /api/asistente), igual que el chat de DSDATA.
+# El sitio se sigue publicando en GitHub Pages con la Action «Publicar sitio»; aquí no se renderiza Quarto.
+[build]
+  base = "netlify"
+  command = "npm install --omit=dev"
+  publish = "publico"
+
+[functions]
+  node_bundler = "esbuild"

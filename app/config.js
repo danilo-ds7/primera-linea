@@ -4,12 +4,12 @@
 // 2. Publica el intermediario tools/apibible-worker.js (Cloudflare Workers, gratis) con tu clave como secreto,
 //    para que la clave no quede a la vista en el sitio público. Pega aquí su dirección en «proxy».
 // 3. Agrega en «biblias» el id de cada Biblia (lo muestra API.Bible), un nombre y el idioma (es, en).
-// IA (pestañas Preguntar y Análisis): dirección del Worker de movil/servidor/asistente-worker.js. Conversa con Claude (API de Anthropic);
-// la clave queda como secreto del Worker. Los embeddings de Análisis usan Gemini.
+// IA (pestañas Preguntar y Análisis): Claude (API de Anthropic) a través de la función de Netlify netlify/functions/asistente.mjs,
+// igual que el chat de DSDATA. La clave ANTHROPIC_API_KEY queda en Netlify. Los embeddings de Análisis usan Gemini (GEMINI_KEY).
 window.LECTOR_CONFIG = {
   ia: {
-    proxy: "",            // por ejemplo "https://yada-asistente.TU-USUARIO.workers.dev"
-    modelo: "claude-sonnet-5-5",
+    proxy: "",            // por ejemplo "https://conociendo-ia.netlify.app/api/asistente"
+    modelo: "claude-opus-5-5",
     embeddings: "gemini-embedding-001"
   },
   apibible: {

@@ -40,3 +40,5 @@ lineas/*/
 /.cache/
 
 __pycache__/
+
+netlify/node_modules/
