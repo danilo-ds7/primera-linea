@@ -19,6 +19,10 @@
     { k: "vulgate", n: "Vulgata Clementina", c: "la" }
   ];
   var CORTO = { orig: "Original", valera: "RV1909", vm: "VM 1929", rv1862: "RV1862", sse: "Oso 1569", kjv: "KJV", asv: "ASV", vulgate: "Vulgata" };
+  // Versiones con derechos (NVI, NTV, NBLA…) por API.Bible, a través del intermediario de config.js
+  var AB = ((window.LECTOR_CONFIG || {}).apibible) || {};
+  var USFM = "GEN EXO LEV NUM DEU JOS JDG RUT 1SA 2SA 1KI 2KI 1CH 2CH EZR NEH EST JOB PSA PRO ECC SNG ISA JER LAM EZK DAN HOS JOL AMO OBA JON MIC NAM HAB ZEP HAG ZEC MAL MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS 1PE 2PE 1JN 2JN 3JN JUD REV".split(" ");
+  if (AB.proxy && Array.isArray(AB.biblias)) AB.biblias.forEach(function (b, i) { var k = "ab:" + b.id; VERS.splice(2 + i, 0, { k: k, n: b.n, c: b.c || "es" }); CORTO[k] = b.corto || b.n; });
   var mem = {};
   function json(u) { if (!mem[u]) mem[u] = fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(function (e) { delete mem[u]; throw e; }); return mem[u]; }
   function limpio(t) { return String(t || "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim(); }
@@ -34,6 +38,14 @@
       var dir = nl <= 39 ? "morfo/he" : "morfo/sbl";
       return json(dir + "/g" + grupo(nl) + ".json").then(function (g) { return { orig: true, he: nl <= 39, d: ((g[nl] || {})[cap]) || {} }; });
     }
+    if (k.indexOf("ab:") === 0) {
+      var u = AB.proxy.replace(/\/$/, "") + "/v1/bibles/" + k.slice(3) + "/chapters/" + USFM[nl - 1] + "." + cap + "?content-type=text&include-notes=false&include-titles=false&include-chapter-numbers=false&include-verse-numbers=true&include-verse-spans=false";
+      return json(u).then(function (j) {
+        var t = ((j.data || {}).content || ""), d = {}, partes = t.split(/\[(\d+)\]/);
+        for (var i = 1; i < partes.length; i += 2) d[partes[i]] = partes[i + 1].replace(/\s+/g, " ").trim();
+        return { d: d, copy: (j.data || {}).copyright || "" };
+      });
+    }
     return json("biblias/" + k + "/g" + grupo(nl) + ".json").then(function (g) { return { d: ((g[nl] || {})[cap]) || {} }; });
   }
   function htmlCap(r) {
@@ -44,7 +56,7 @@
       if (r.orig) cuerpo = t.map(function (w) { var s = String(w[1] || "").replace(/[a-z]+$/, ""); return s ? '<button type="button" class="sn-w" data-s="' + s + '">' + esc(w[0]) + "</button>" : esc(w[0]); }).join(" ");
       else cuerpo = esc(limpio(t));
       return '<p class="sn-v" data-v="' + v + '"' + (r.orig && r.he ? ' dir="rtl" lang="he"' : r.orig ? ' lang="grc"' : "") + '><b class="sn-n">' + v + "</b> " + cuerpo + "</p>";
-    }).join("");
+    }).join("") + (r.copy ? '<p class="sn-copy">' + esc(r.copy) + " · API.Bible</p>" : "");
   }
 
   function pintar() {
