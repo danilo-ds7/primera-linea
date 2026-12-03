@@ -1408,6 +1408,11 @@ main h2 {
 .tex-filologia table, .estudio-tex table { font-size: .9rem; margin-bottom: 10px; }
 .tex-filologia td:first-child { white-space: nowrap; }
 .estudio-tex table td, .estudio-tex table th { vertical-align: top; padding: 7px 10px; }
+/* Filas de grupo de las tablas (\multicolumn «I. Ser», «II. Identidad»...): separador a todo el ancho, como en el PDF */
+.estudio-tex table tr:has(.fila-grupo) td { background: #f7f0de; border-top: 1px solid #e3cf9e; padding-top: 9px; }
+.estudio-tex table .fila-grupo { color: #8a6420; }
+/* Pie numerado de tablas y figuras («Tabla 1: ...»), con la letra del sitio */
+.estudio-tex .quarto-float-caption { font-size: .92rem; color: #5b6376; }
 
 .tex-verso {
   margin: 14px 0 20px; padding: 16px 22px 14px; border-radius: 14px;

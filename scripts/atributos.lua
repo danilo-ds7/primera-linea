@@ -73,7 +73,38 @@ local function fila_en_negrita(row)
   return #row.cells > 0
 end
 
+-- Filas de grupo (\multicolumn{n}{l}{I. Ser}): la tabla pipe no admite celdas que abarcan varias
+-- columnas; la fila se conserva con el rótulo en la primera celda (clase fila-grupo, ver styles.scss)
+-- y celdas vacías hasta completar el ancho, como separador visible igual que en el PDF.
+local function filas_de_grupo(el)
+  local ncols = #el.colspecs
+  for _, cuerpo in ipairs(el.bodies) do
+    for _, fila in ipairs(cuerpo.body) do
+      local celdas, total = pandoc.List(), 0
+      local unica = #fila.cells == 1 and fila.cells[1].col_span > 1
+      for _, c in ipairs(fila.cells) do
+        local span = c.col_span
+        if span > 1 then
+          if unica then
+            local inl = pandoc.utils.blocks_to_inlines(c.contents)
+            c.contents = pandoc.Blocks({ pandoc.Plain({ pandoc.Span(inl, { class = "fila-grupo" }) }) })
+          end
+          c.col_span = 1
+          celdas:insert(c)
+          for _ = 2, span do celdas:insert(pandoc.Cell({})) end
+        else
+          celdas:insert(c)
+        end
+        total = total + span
+      end
+      for _ = total + 1, ncols do celdas:insert(pandoc.Cell({})) end
+      fila.cells = celdas
+    end
+  end
+end
+
 function Table(el)
+  filas_de_grupo(el)
   if #el.head.rows == 0 and #el.bodies > 0 and #el.bodies[1].body > 0 then
     local primera = el.bodies[1].body[1]
     if fila_en_negrita(primera) then
@@ -87,12 +118,90 @@ function Table(el)
   return el
 end
 
--- Sin pie automático: el pie viene escrito en el propio texto (Figura N. ...)
+-- Figuras: si el PDF les pone pie numerado (\caption, «Figura N: ...»), la web lo conserva con la
+-- numeración cruzada de Quarto (id fig-...). Sin \caption, sin pie: el pie viene escrito en el texto.
+local function id_quarto(prefijo, id)
+  return prefijo .. "-" .. id:gsub("^%a+:", ""):gsub("[^%w_-]", "-")
+end
+
+local n_fig_sin_id = 0
 function Figure(el)
   local imgs = {}
   el.content:walk({ Image = function(i) table.insert(imgs, i) end })
+  local pie = pandoc.utils.blocks_to_inlines(el.caption.long or {})
+  if #imgs == 1 and #pie > 0 then
+    local id = el.identifier
+    if id == "" then n_fig_sin_id = n_fig_sin_id + 1; id = "fig:sin-rotulo-" .. n_fig_sin_id end
+    local out = pandoc.List({ pandoc.Div({ pandoc.Para({ imgs[1] }), pandoc.Para(pie) },
+                                         { id = id_quarto("fig", id) }) })
+    -- lo demás que trae la figura (la «Nota.») va debajo del pie, como en el PDF
+    for _, b in ipairs(el.content) do
+      local tiene_img = false
+      pandoc.walk_block(b, { Image = function() tiene_img = true end })
+      if not tiene_img then out:insert(b) end
+    end
+    return out
+  end
   if #imgs == 1 then return pandoc.Para({ imgs[1] }) end
   return el
+end
+
+-- Tablas con \caption (y \label{tab:x}): numeración cruzada de Quarto (::: {#tbl-x}), para que la web
+-- diga «Tabla 1: ...» igual que el PDF y \ref{tab:x} dé el mismo número. Quarto solo numera ids tbl-.
+local function tiene_pie(t)
+  return #pandoc.utils.blocks_to_inlines(t.caption.long or {}) > 0
+end
+
+local function tablas_numeradas(doc)
+  local ids = {}
+  doc = doc:walk({
+    Div = function(d)
+      if d.identifier:match("^tab:") and #d.content >= 1 and d.content[1].t == "Table" and tiene_pie(d.content[1]) then
+        d.identifier = id_quarto("tbl", d.identifier)
+        d.content[1].attributes["numerada"] = "1"
+        ids[d.identifier] = true
+        return d
+      end
+    end,
+  })
+  local n = 0
+  doc = doc:walk({
+    Table = function(t)
+      if t.attributes["numerada"] then
+        t.attributes["numerada"] = nil
+        return t
+      end
+      if tiene_pie(t) then
+        -- tabla con pie pero sin \label (o con el id puesto en la propia tabla): también numera en el PDF
+        local id = t.identifier
+        if id == "" then n = n + 1; id = "tab:sin-rotulo-" .. n end
+        t.identifier = ""
+        local d = pandoc.Div({ t }, { id = id_quarto("tbl", id) })
+        ids[d.identifier] = true
+        return d
+      end
+    end,
+  })
+  return doc, ids
+end
+
+-- \ref{tab:x} / \ref{fig:x} -> [-@tbl-x] (Quarto pone el número y el enlace; «Tabla» ya está en el texto).
+-- Si el destino no existe en la página, queda el número como texto, sin enlace roto.
+local function referencias_cruzadas(doc, ids)
+  doc:walk({ Div = function(d) if d.identifier:match("^fig%-") then ids[d.identifier] = true end end })
+  return doc:walk({
+    Link = function(l)
+      local ref = l.attributes["reference"]
+      if not (l.attributes["reference-type"] and ref) then return nil end
+      local prefijo = ref:match("^tab:") and "tbl" or (ref:match("^fig:") and "fig")
+      if not prefijo then return nil end
+      local id = id_quarto(prefijo, ref)
+      if ids[id] then
+        return pandoc.Cite({ pandoc.Str("[-@" .. id .. "]") }, { pandoc.Citation(id, "SuppressAuthor") })
+      end
+      return l.content
+    end,
+  })
 end
 
 -- Referencias: se ordenan alfabéticamente (APA) y quedan en una pestaña desplegable
@@ -154,6 +263,9 @@ local function plegable(bloques)
 end
 
 function Pandoc(doc)
+  local ids
+  doc, ids = tablas_numeradas(doc)
+  doc = referencias_cruzadas(doc, ids)
   local nuevos, i, b = pandoc.List(), 1, doc.blocks
   while i <= #b do
     local blk = b[i]

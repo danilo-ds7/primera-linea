@@ -265,6 +265,29 @@ def columnas(spec):
     return len(re.findall(r"[lcrXpmbLPCR](?:\{[^}]*\})?", spec)) or 1
 
 
+def alineacion(spec):
+    r"""Formato de un \multicolumn (@{}l, >{\bfseries}c, p{3cm}...) reducido a l, c o r."""
+    spec = re.sub(r"[@<>!]\{(?:[^{}]|\{[^{}]*\})*\}", "", spec)
+    m = re.search(r"[lcr]", re.sub(r"[pmbX](\{[^}]*\})?", "l", spec))
+    return m.group(0) if m else "l"
+
+
+def nombre_tabla(tex):
+    r"""Rótulo que el PDF pone a las tablas con \caption («Tabla 1:» o «Cuadro 1:»), para que la web diga lo mismo.
+    babel en español usa «Cuadro» salvo \setlocalecaption{spanish}{table}{...}, \renewcommand{\tablename}{...}
+    o la opción es-tabla. None: sin babel en español (queda el de Quarto)."""
+    tex = quitar_comentarios(tex).partition("\\begin{document}")[0]
+    m = re.search(r"\\setlocalecaption\{spanish\}\{table\}\{([^{}]*)\}", tex) \
+        or re.search(r"\\renewcommand\{?\\tablename\}?\{([^{}]*)\}", tex)
+    if m:
+        return texto_plano(m.group(1))
+    if "es-tabla" in tex:
+        return "Tabla"
+    if re.search(r"\\usepackage(\[[^\]]*\])?\{babel\}", tex) and "spanish" in tex:
+        return "Cuadro"
+    return None
+
+
 def preparar(tex, slug, carpeta_tex, destino_img):
     """Deja el cuerpo del .tex en una forma que pandoc entiende bien."""
     tex = quitar_comentarios(tex)
@@ -350,6 +373,20 @@ def preparar(tex, slug, carpeta_tex, destino_img):
     cuerpo = re.sub(r"\\begin\{tabularx\}\{[^}]*\}(\{(?:[^{}]|\{[^{}]*\})*\})",
                     lambda m: "\\begin{tabular}{" + "l" * columnas(m.group(1)[1:-1]) + "}", cuerpo)
     cuerpo = cuerpo.replace("\\end{tabularx}", "\\end{tabular}")
+    # \multicolumn{n}{@{}l}{...}: pandoc no entiende @{..}, >{..}, p{..} en su formato y deja la tabla
+    # entera como texto («llll **Atributo** & ...»). Se reduce el formato a una sola letra l/c/r.
+    cuerpo = reemplazar_comando(cuerpo, "multicolumn", lambda n, spec, c:
+                                f"\\multicolumn{{{n.strip()}}}{{{alineacion(spec)}}}{{{c}}}", nargs=3)
+    # Celdas de varias líneas: \makecell{a\\b} y \newline -> una sola línea (la web ajusta el ancho)
+    cuerpo = reemplazar_comando(cuerpo, "makecell",
+                                lambda c: re.sub(r"\\\\(\[[^\]]*\])?", " ", c))
+    cuerpo = re.sub(r"\\makecell\[[^\]]*\]", r"\\makecell", cuerpo)
+    cuerpo = re.sub(r"\\newline(?![A-Za-z@])", " ", cuerpo)
+    # Símbolos sueltos en modo matemático ($\approx$950): en la web, el carácter Unicode
+    # (evita MathJax y el separador `<!-- -->` que pandoc mete en las celdas)
+    for orden, car in (("approx", "≈"), ("sim", "∼"), ("rightarrow", "→"), ("leftarrow", "←"),
+                       ("leftrightarrow", "↔"), ("times", "×"), ("pm", "±"), ("geq", "≥"), ("leq", "≤")):
+        cuerpo = re.sub(r"\$\\" + orden + r"\$(\\,)?", lambda m: car + ("\u202f" if m.group(1) else ""), cuerpo)
 
     # Macros sencillas que pandoc sabe expandir
     macros = r"""
@@ -429,6 +466,8 @@ def escribir_pagina(estudio, md):
             continue
         descargas.append(f'<a class="btn {"primary" if not descargas else "ghost"}" href="pdf/{d["archivo"]}" download>'
                          f'{d["etiqueta"]}</a>')
+    # Tablas y figuras numeradas: mismo rótulo que el PDF («Cuadro 1:» / «Tabla 1:»)
+    crossref = f"crossref:\n  tbl-title: {yaml_str(e['tabla'])}\n" if e.get("tabla") else ""
     cabecera = f"""---
 title: {yaml_str(e["titulo"])}
 subtitle: {yaml_str(e["subtitulo"])}
@@ -441,7 +480,7 @@ body-classes: estudio-tex
 toc: true
 toc-title: "En este estudio"
 toc-depth: 2
----
+{crossref}---
 
 <!-- Página generada por scripts/atributos.py a partir de {e["fuente"]}. No editar: se reemplaza en cada publicación. -->
 
@@ -493,6 +532,7 @@ def procesar_estudio(carpeta, orden):
         "descripcion": descripcion, "orden": numero,
         "etiqueta_num": "Introducción" if numero == 0 else ("Conclusión" if carpeta.name == "21_Gloria" else f"{SERIE['etiqueta']} {numero}"),
         "fuente": str(capitulo.relative_to(RAIZ)), "pdfs": pdfs, "fecha": fecha(carpeta),
+        "tabla": nombre_tabla(tex),
     }
     escribir_pagina(estudio, md)
     log(f"página lista: {SERIE['salida']}/{slug_base}.qmd ({len(pdfs)} PDF)")
